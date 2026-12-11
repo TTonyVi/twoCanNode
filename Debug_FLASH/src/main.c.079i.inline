@@ -1,0 +1,322 @@
+IPA function summary for Delay.constprop/5 inlinable
+  global time:     55.545455
+  self size:       9
+  global size:     9
+  min size:       6
+  self stack:      0
+  global stack:    0
+    size:5.500000, time:49.000000
+    size:3.500000, time:6.545455,  executed if:(not inlined)
+  calls:
+
+IPA function summary for main/4 inlinable
+  global time:     2433.999813
+  self size:       9
+  global size:     9
+  min size:       7
+  self stack:      0
+  global stack:    0
+    size:2.000000, time:201.999984
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    Delay.constprop/5 function not considered for inlining
+      freq:101.00 loop depth: 1 size: 2 time: 11 callee size: 4 stack: 0
+       op0 is compile time invariant
+    Delay.constprop/5 function not considered for inlining
+      freq:101.00 loop depth: 1 size: 2 time: 11 callee size: 4 stack: 0
+       op0 is compile time invariant
+    RGB_LED_Init/3 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 1 time: 10 callee size:12 stack: 0
+
+IPA function summary for RGB_LED_Init/3 inlinable
+  global time:     23.000000
+  self size:       24
+  global size:     24
+  min size:       21
+  self stack:      0
+  global stack:    0
+    size:21.000000, time:21.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+
+
+Flattening functions:
+Overall time estimate: 2512.545269 weighted by profile: 0.000000
+
+Deciding on inlining of small functions.  Starting with size 0.
+Enqueueing calls in Delay.constprop/5.
+Enqueueing calls in main/4.
+Enqueueing calls in RGB_LED_Init/3.
+
+Considering Delay.constprop/5 with 9 size
+ to be inlined into main/4 in ../src/main.c:137
+ Estimated badness is -136.314675, frequency 101.00.
+
+Considering RGB_LED_Init/3 with 24 size
+ to be inlined into main/4 in ../src/main.c:121
+ Estimated badness is -0.082759, frequency 1.00.
+node context cache: 1 hits, 0 misses, 2 initializations
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+
+Deciding on functions to be inlined into all callers and removing useless speculations:
+
+Inlining Delay.constprop/5 size 9.
+ Called once from main/4 29 insns.
+ Inlined into main/4 which now has 33 size
+
+Inlining Delay.constprop/5 size 9.
+ Called once from main/4 33 insns.
+ Inlined into main/4 which now has 37 size
+Overall time estimate: 10120.999268 weighted by profile: 0.000000
+
+Why inlining failed?
+IPA function summary for main/4 inlinable
+  global time:     10120.999268
+  self size:       9
+  global size:     36
+  min size:       34
+  self stack:      0
+  global stack:    0
+    size:34.000000, time:10120.999268
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    Delay.constprop/5 inlined
+      freq:101.00
+      Stack frame offset 0, callee self size 0
+    Delay.constprop/6 inlined
+      freq:101.00
+      Stack frame offset 0, callee self size 0
+    RGB_LED_Init/3 inlined
+      freq:1.00
+      Stack frame offset 0, callee self size 0
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Delay.constprop.0/6 (Delay.constprop) @06f99380
+  Type: function definition analyzed
+  Visibility:
+  next sharing asm name: 5
+  References: 
+  Referring: 
+  Function Delay.constprop/6 is inline copy in main/4
+  Clone of Delay.constprop.0/5
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: main/4 (inlined) (1073741824 (estimated locally),101.00 per call) 
+  Calls: 
+Delay.constprop.0/5 (Delay.constprop) @06f99000
+  Type: function definition analyzed
+  Visibility:
+  previous sharing asm name: 6
+  References: 
+  Referring: 
+  Function Delay.constprop/5 is inline copy in main/4
+  Clone of Delay/2
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: main/4 (inlined) (1073741824 (estimated locally),101.00 per call) 
+  Calls: 
+main/4 (main) @06db4460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:10631108 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: Delay.constprop.0/5 (inlined) (1073741824 (estimated locally),101.00 per call) Delay.constprop.0/6 (inlined) (1073741824 (estimated locally),101.00 per call) RGB_LED_Init/3 (inlined) (10631108 (estimated locally),1.00 per call) 
+RGB_LED_Init/3 (RGB_LED_Init) @06db41c0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Function RGB_LED_Init/3 is inline copy in main/4
+  Availability: local
+  Function flags: count:10631108 (estimated locally) body local executed_once optimize_size
+  Called by: main/4 (inlined) (10631108 (estimated locally),1.00 per call) 
+  Calls: 
+Delay/2 (Delay) @06df02a0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+exit_code/0 (exit_code) @06a568b8
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+
+;; Function main (main, funcdef_no=3, decl_uid=6450, cgraph_uid=4, symbol_order=4) (executed once)
+
+
+Symbols to be put in SSA form
+{ D.6461 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 19
+Number of blocks to update: 18 ( 95%)
+
+
+Merging blocks 2 and 6
+Merging blocks 3 and 14
+Removing basic block 4
+Removing basic block 5
+Removing basic block 7
+Removing basic block 9
+Removing basic block 12
+Removing basic block 15
+Removing basic block 18
+Merging blocks 13 and 8
+;; 4 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 7 8
+;;
+;; Loop 1
+;;  header 3, latch 8
+;;  depth 1, outer 0
+;;  nodes: 3 8 6 7 5 4
+;;
+;; Loop 2
+;;  header 8, latch 7
+;;  depth 2, outer 1
+;;  nodes: 8 7
+;;
+;; Loop 3
+;;  header 5, latch 4
+;;  depth 2, outer 1
+;;  nodes: 5 4
+;; 2 succs { 3 }
+;; 3 succs { 5 }
+;; 4 succs { 5 }
+;; 5 succs { 4 6 }
+;; 6 succs { 8 }
+;; 7 succs { 8 }
+;; 8 succs { 7 3 }
+cyclic probability of bb 5 is 0.890000; turning freq 1.000000 to 9.090909
+cyclic probability of bb 8 is 0.890000; turning freq 1.000000 to 9.090909
+cyclic probability of bb 3 is 1.000000 (capped to 0.990099); turning freq 1.000000 to 100.999992
+cyclic probability of bb 5 is 0.890000; turning freq 100.999992 to 918.181751
+cyclic probability of bb 8 is 0.890000; turning freq 100.999992 to 918.181751
+main ()
+{
+  volatile uint32_t count;
+  volatile uint32_t count;
+  long unsigned int _8;
+  long unsigned int _9;
+  long unsigned int _10;
+  long unsigned int _11;
+  long unsigned int _12;
+  long unsigned int _13;
+  long unsigned int _14;
+  long unsigned int _15;
+  long unsigned int _16;
+  long unsigned int _17;
+  long unsigned int _18;
+  long unsigned int _19;
+  long unsigned int count.0_20;
+  long unsigned int _21;
+  long unsigned int count.0_22;
+  long unsigned int _23;
+
+  <bb 2> [local count: 1169422]:
+  # DEBUG BEGIN_STMT
+  # DEBUG INLINE_ENTRY RGB_LED_Init
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433694B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433692B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  _8 ={v} MEM[(volatile uint32_t *)1076429492B];
+  _9 = _8 & 4294967280;
+  MEM[(volatile uint32_t *)1076429492B] ={v} _9;
+  # DEBUG BEGIN_STMT
+  _10 ={v} MEM[(volatile uint32_t *)1076429496B];
+  _11 = _10 & 4294967280;
+  MEM[(volatile uint32_t *)1076429496B] ={v} _11;
+  # DEBUG BEGIN_STMT
+  _12 ={v} MEM[(volatile uint32_t *)1076429500B];
+  _13 = _12 & 4294967280;
+  MEM[(volatile uint32_t *)1076429500B] ={v} _13;
+  # DEBUG BEGIN_STMT
+  _14 ={v} MEM[(volatile uint32_t *)1076429492B];
+  _15 = _14 | 2097152;
+  MEM[(volatile uint32_t *)1076429492B] ={v} _15;
+  # DEBUG BEGIN_STMT
+  _16 ={v} MEM[(volatile uint32_t *)1076429496B];
+  _17 = _16 | 2097152;
+  MEM[(volatile uint32_t *)1076429496B] ={v} _17;
+  # DEBUG BEGIN_STMT
+  _18 ={v} MEM[(volatile uint32_t *)1076429500B];
+  _19 = _18 | 2097152;
+  MEM[(volatile uint32_t *)1076429500B] ={v} _19;
+
+  <bb 3> [local count: 118111600]:
+  # DEBUG count => NULL
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 1;
+  # DEBUG BEGIN_STMT
+  # DEBUG INLINE_ENTRY Delay
+  count ={v} 5000000;
+  # DEBUG count => count
+  goto <bb 5>; [100.00%]
+
+  <bb 4> [local count: 955630224]:
+  # DEBUG BEGIN_STMT
+  __asm__ __volatile__("nop");
+
+  <bb 5> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  count.0_22 ={v} count;
+  _23 = count.0_22 + 4294967295;
+  count ={v} _23;
+  if (count.0_22 != 0)
+    goto <bb 4>; [89.00%]
+  else
+    goto <bb 6>; [11.00%]
+
+  <bb 6> [local count: 118111600]:
+  # DEBUG count => NULL
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG INLINE_ENTRY Delay
+  count ={v} 5000000;
+  # DEBUG count => count
+  goto <bb 8>; [100.00%]
+
+  <bb 7> [local count: 955630224]:
+  # DEBUG BEGIN_STMT
+  __asm__ __volatile__("nop");
+
+  <bb 8> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  count.0_20 ={v} count;
+  _21 = count.0_20 + 4294967295;
+  count ={v} _21;
+  if (count.0_20 != 0)
+    goto <bb 7>; [89.00%]
+  else
+    goto <bb 3>; [11.00%]
+
+}
+
+

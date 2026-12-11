@@ -1,0 +1,214 @@
+
+Analyzing function: main/4
+;; 2 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4
+;;
+;; Loop 1
+;;  header 3, latch 4
+;;  depth 1, outer 0
+;;  nodes: 3 4
+;; 2 succs { 3 }
+;; 3 succs { 4 }
+;; 4 succs { 3 }
+
+Analyzing function body size: main/4
+
+IPA function summary for main/4 inlinable
+  global time:     2433.999813
+  self size:       9
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:2.000000, time:201.999984
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    Delay/2 function not considered for inlining
+      freq:101.00 loop depth: 1 size: 2 time: 11
+       op0 is compile time invariant
+    Delay/2 function not considered for inlining
+      freq:101.00 loop depth: 1 size: 2 time: 11
+       op0 is compile time invariant
+    RGB_LED_Init/3 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 1 time: 10
+
+
+Analyzing function: RGB_LED_Init/3
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2
+;; 2 succs { 1 }
+
+Analyzing function body size: RGB_LED_Init/3
+
+IPA function summary for RGB_LED_Init/3 inlinable
+  global time:     23.000000
+  self size:       24
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:21.000000, time:21.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+
+
+Analyzing function: Delay/2
+;; 2 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5
+;;
+;; Loop 1
+;;  header 4, latch 3
+;;  depth 1, outer 0
+;;  nodes: 4 3
+;; 2 succs { 4 }
+;; 3 succs { 4 }
+;; 4 succs { 3 5 }
+;; 5 succs { 1 }
+
+Analyzing function body size: Delay/2
+
+IPA function summary for Delay/2 inlinable
+  global time:     55.545455
+  self size:       9
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:5.500000, time:49.000000
+    size:3.500000, time:6.545455,  executed if:(not inlined)
+  calls:
+
+Symbol table:
+
+Delay.constprop.0/5 (Delay.constprop) @06f99000
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Clone of Delay/2
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local optimize_size
+  Called by: main/4 (1073741824 (estimated locally),101.00 per call) main/4 (1073741824 (estimated locally),101.00 per call) 
+  Calls: 
+main/4 (main) @06db4460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:10631108 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: Delay.constprop.0/5 (1073741824 (estimated locally),101.00 per call) Delay.constprop.0/5 (1073741824 (estimated locally),101.00 per call) RGB_LED_Init/3 (10631108 (estimated locally),1.00 per call) 
+RGB_LED_Init/3 (RGB_LED_Init) @06db41c0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local executed_once optimize_size
+  Called by: main/4 (10631108 (estimated locally),1.00 per call) 
+  Calls: 
+Delay/2 (Delay) @06df02a0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+exit_code/0 (exit_code) @06a568b8
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+main ()
+{
+  <bb 2> [local count: 10631108]:
+  # DEBUG BEGIN_STMT
+  RGB_LED_Init ();
+
+  <bb 3> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 1;
+  # DEBUG BEGIN_STMT
+  Delay (5000000);
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  Delay (5000000);
+  # DEBUG BEGIN_STMT
+
+  <bb 4> [local count: 1073741824]:
+  goto <bb 3>; [100.00%]
+
+}
+
+
+RGB_LED_Init ()
+{
+  long unsigned int _1;
+  long unsigned int _2;
+  long unsigned int _3;
+  long unsigned int _4;
+  long unsigned int _5;
+  long unsigned int _6;
+  long unsigned int _7;
+  long unsigned int _8;
+  long unsigned int _9;
+  long unsigned int _10;
+  long unsigned int _11;
+  long unsigned int _12;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433694B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433693B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  MEM[(volatile uint8_t *)1076433692B] ={v} 0;
+  # DEBUG BEGIN_STMT
+  _1 ={v} MEM[(volatile uint32_t *)1076429492B];
+  _2 = _1 & 4294967280;
+  MEM[(volatile uint32_t *)1076429492B] ={v} _2;
+  # DEBUG BEGIN_STMT
+  _3 ={v} MEM[(volatile uint32_t *)1076429496B];
+  _4 = _3 & 4294967280;
+  MEM[(volatile uint32_t *)1076429496B] ={v} _4;
+  # DEBUG BEGIN_STMT
+  _5 ={v} MEM[(volatile uint32_t *)1076429500B];
+  _6 = _5 & 4294967280;
+  MEM[(volatile uint32_t *)1076429500B] ={v} _6;
+  # DEBUG BEGIN_STMT
+  _7 ={v} MEM[(volatile uint32_t *)1076429492B];
+  _8 = _7 | 2097152;
+  MEM[(volatile uint32_t *)1076429492B] ={v} _8;
+  # DEBUG BEGIN_STMT
+  _9 ={v} MEM[(volatile uint32_t *)1076429496B];
+  _10 = _9 | 2097152;
+  MEM[(volatile uint32_t *)1076429496B] ={v} _10;
+  # DEBUG BEGIN_STMT
+  _11 ={v} MEM[(volatile uint32_t *)1076429500B];
+  _12 = _11 | 2097152;
+  MEM[(volatile uint32_t *)1076429500B] ={v} _12;
+  return;
+
+}
+
+

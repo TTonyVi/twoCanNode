@@ -1,0 +1,7 @@
+Callgraph clone;Delay;2;../src/main.c;87;13;Delay.constprop.0;5;../src/main.c;87;13;constprop
+Callgraph clone;RGB_LED_Init;3;../src/main.c;98;13;main;4;../src/main.c;119;5;inlining to
+Callgraph clone;Delay.constprop.0;5;../src/main.c;87;13;main;4;../src/main.c;119;5;inlining to
+Callgraph clone;Delay.constprop.0;5;../src/main.c;87;13;main;4;../src/main.c;119;5;inlining to
+Callgraph removal;Delay;2;../src/main.c;87;13
+Callgraph removal;RGB_LED_Init;3;../src/main.c;98;13
+Callgraph removal;Delay.constprop.0;5;../src/main.c;87;13

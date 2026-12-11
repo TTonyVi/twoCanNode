@@ -1,0 +1,155 @@
+
+Marking local functions: RGB_LED_Init/3 Delay/2
+
+
+Marking externally visible functions: main/4
+
+
+Marking externally visible variables: exit_code/0
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+main/4 (main) @06db4460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Delay/2 Delay/2 RGB_LED_Init/3 
+RGB_LED_Init/3 (RGB_LED_Init) @06db41c0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: main/4 
+  Calls: 
+Delay/2 (Delay) @06df02a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: main/4 main/4 
+  Calls: 
+exit_code/0 (exit_code) @06a568b8
+  Type: variable definition analyzed
+  Visibility: force_output externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+main ()
+{
+  int D.6457;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  RGB_LED_Init ();
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = 1076433693B;
+  *_1 = 1;
+  # DEBUG BEGIN_STMT
+  Delay (5000000);
+  # DEBUG BEGIN_STMT
+  _2 = 1076433693B;
+  *_2 = 0;
+  # DEBUG BEGIN_STMT
+  Delay (5000000);
+  # DEBUG BEGIN_STMT
+  goto <bb 3>; [INV]
+
+}
+
+
+RGB_LED_Init ()
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = 1076433694B;
+  *_1 = 0;
+  # DEBUG BEGIN_STMT
+  _2 = 1076433693B;
+  *_2 = 0;
+  # DEBUG BEGIN_STMT
+  _3 = 1076433692B;
+  *_3 = 0;
+  # DEBUG BEGIN_STMT
+  _4 = 1076429492B;
+  _5 = *_4;
+  _6 = 1076429492B;
+  _7 = _5 & 4294967280;
+  *_6 = _7;
+  # DEBUG BEGIN_STMT
+  _8 = 1076429496B;
+  _9 = *_8;
+  _10 = 1076429496B;
+  _11 = _9 & 4294967280;
+  *_10 = _11;
+  # DEBUG BEGIN_STMT
+  _12 = 1076429500B;
+  _13 = *_12;
+  _14 = 1076429500B;
+  _15 = _13 & 4294967280;
+  *_14 = _15;
+  # DEBUG BEGIN_STMT
+  _16 = 1076429492B;
+  _17 = *_16;
+  _18 = 1076429492B;
+  _19 = _17 | 2097152;
+  *_18 = _19;
+  # DEBUG BEGIN_STMT
+  _20 = 1076429496B;
+  _21 = *_20;
+  _22 = 1076429496B;
+  _23 = _21 | 2097152;
+  *_22 = _23;
+  # DEBUG BEGIN_STMT
+  _24 = 1076429500B;
+  _25 = *_24;
+  _26 = 1076429500B;
+  _27 = _25 | 2097152;
+  *_26 = _27;
+  return;
+
+}
+
+
+Delay (volatile uint32_t count)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  __asm__ __volatile__("nop");
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  count.0_1 = count;
+  count.1_2 = count.0_1;
+  _3 = count.1_2 + 4294967295;
+  count = _3;
+  if (count.1_2 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 5> :
+  return;
+
+}
+
+
