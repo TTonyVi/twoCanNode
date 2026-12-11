@@ -1,4 +1,0 @@
-Callgraph clone;Platform_Ipw_InitIntCtrl;12;../RTD/src/Platform_Ipw.c;57;23;Platform_Ipw_InitIntCtrl.isra.0;21;../RTD/src/Platform_Ipw.c;57;23;isra
-Callgraph clone;Platform_Ipw_InitIntCtrl.isra.0;21;../RTD/src/Platform_Ipw.c;57;23;Platform_Ipw_Init;13;../RTD/src/Platform_Ipw.c;91;6;inlining to
-Callgraph removal;Platform_Ipw_InitIntCtrl;12;../RTD/src/Platform_Ipw.c;57;23
-Callgraph removal;Platform_Ipw_InitIntCtrl.isra.0;21;../RTD/src/Platform_Ipw.c;57;23

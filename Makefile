@@ -8,6 +8,9 @@
 #   make clean                  clean both roles
 #   make check NODE=...         compile-only check of src/ with arm-none-eabi-gcc
 #   make test                   host unit tests of pure modules (needs a host gcc)
+#   make gui-test               Python GUI unit tests (parser + model)
+#   make roles                  TC13: check each .elf holds only its role's app/peripheral code
+#   make gui PORT=COM8          start the laptop GUI (PORT optional)
 #
 # The real build is done by S32DS (CDT managed build) in headless mode, so the
 # project stays importable/buildable from the IDE. Each role is a separate S32DS
@@ -46,7 +49,7 @@ HEADLESS    := "$(ECLIPSEC)" -nosplash --launcher.suppressErrors \
                -application org.eclipse.cdt.managedbuilder.core.headlessbuild \
                -data "$(WORKSPACE)"
 
-.PHONY: build all clean check test help
+.PHONY: build all clean check test gui-test gui roles help
 
 # -cleanBuild (not -build): Eclipse cleans through its own resource API, so the build works
 # even after the output folder was deleted outside Eclipse (rm -rf, make clean, Explorer).
@@ -94,6 +97,24 @@ test:
 	PATH="$(dir $(HOST_CC)):$$PATH" "$(HOST_CC)" -std=c99 -Wall -Wextra -Werror -DAPP_NODE_ROLE=1 -Itests/host/stub -Isrc \
 	    tests/host/test_speed_signal.c src/service/SpeedSignalService.c -o $(TEST_OUT)/test_speed_signal.exe
 	PATH="$(dir $(HOST_CC)):$$PATH" $(TEST_OUT)/test_speed_signal.exe
+	PATH="$(dir $(HOST_CC)):$$PATH" "$(HOST_CC)" -std=c99 -Wall -Wextra -Werror -DAPP_NODE_ROLE=2 -Itests/host/stub -Isrc \
+	    tests/host/test_can_frame.c src/service/SpeedFrameCodec.c src/service/SpeedRxMonitor.c -o $(TEST_OUT)/test_can_frame.exe
+	PATH="$(dir $(HOST_CC)):$$PATH" $(TEST_OUT)/test_can_frame.exe
+	PATH="$(dir $(HOST_CC)):$$PATH" "$(HOST_CC)" -std=c99 -Wall -Wextra -Werror -DAPP_NODE_ROLE=2 -Itests/host/stub -Isrc \
+	    tests/host/test_uart_protocol.c src/service/UartProtocol.c -o $(TEST_OUT)/test_uart_protocol.exe
+	PATH="$(dir $(HOST_CC)):$$PATH" $(TEST_OUT)/test_uart_protocol.exe
+
+# Python GUI (python_gui/, needs: pip install -r python_gui/requirements.txt)
+# First python on PATH that is not the Windows Store alias (WindowsApps stubs cannot run from msys).
+PYTHON     ?= $(or $(firstword $(filter-out %WindowsApps/python %WindowsApps/python3,$(shell which -a python python3 2>/dev/null))),python)
+gui-test:
+	cd python_gui && $(PYTHON) -m unittest discover -s tests
+
+gui:
+	cd python_gui && $(PYTHON) app.py $(if $(PORT),--port $(PORT))
+
+roles:
+	bash tools/check_role_images.sh
 
 help:
 	@sed -n '2,20p' Makefile

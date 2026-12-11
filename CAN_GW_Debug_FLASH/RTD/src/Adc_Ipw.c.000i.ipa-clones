@@ -1,8 +1,0 @@
-Callgraph clone;Adc_Ipw_CalculateLastChan;2;../RTD/src/Adc_Ipw.c;460;41;Adc_Ipw_GetChanResultNoInt;3;../RTD/src/Adc_Ipw.c;601;30;inlining to
-Callgraph clone;Adc_Ipw_PrepareGroupStart;5;../RTD/src/Adc_Ipw.c;1414;20;Adc_Ipw_StartNormalConversion;9;../RTD/src/Adc_Ipw.c;1732;6;inlining to
-Callgraph clone;Adc_Ipw_ReadGroupNoInt;4;../RTD/src/Adc_Ipw.c;807;30;Adc_Ipw_ReadGroup;11;../RTD/src/Adc_Ipw.c;2757;16;inlining to
-Callgraph clone;Adc_Ipw_GetChanResultNoInt;3;../RTD/src/Adc_Ipw.c;601;30;Adc_Ipw_ReadGroup;11;../RTD/src/Adc_Ipw.c;2757;16;inlining to
-Callgraph removal;Adc_Ipw_PrepareGroupStart;5;../RTD/src/Adc_Ipw.c;1414;20
-Callgraph removal;Adc_Ipw_ReadGroupNoInt;4;../RTD/src/Adc_Ipw.c;807;30
-Callgraph removal;Adc_Ipw_GetChanResultNoInt;3;../RTD/src/Adc_Ipw.c;601;30
-Callgraph removal;Adc_Ipw_CalculateLastChan;2;../RTD/src/Adc_Ipw.c;460;41

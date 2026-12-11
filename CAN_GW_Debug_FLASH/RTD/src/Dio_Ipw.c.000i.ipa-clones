@@ -1,5 +1,0 @@
-Callgraph clone;Dio_Ipw_ReadChannelValue;1;../RTD/src/Dio_Ipw.c;238;22;Dio_Ipw_ReadChannel;2;../RTD/src/Dio_Ipw.c;272;15;inlining to
-Callgraph clone;Dio_Ipw_ReverseBits;0;../RTD/src/Dio_Ipw.c;208;26;Dio_Ipw_WriteChannelGroup;7;../RTD/src/Dio_Ipw.c;543;6;inlining to
-Callgraph clone;Dio_Ipw_ReverseBits;0;../RTD/src/Dio_Ipw.c;208;26;Dio_Ipw_ReadChannelGroup;6;../RTD/src/Dio_Ipw.c;496;19;inlining to
-Callgraph removal;Dio_Ipw_ReadChannelValue;1;../RTD/src/Dio_Ipw.c;238;22
-Callgraph removal;Dio_Ipw_ReverseBits;0;../RTD/src/Dio_Ipw.c;208;26

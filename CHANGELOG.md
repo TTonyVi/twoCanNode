@@ -1,5 +1,80 @@
 # CHANGELOG
 
+## 2026-12-11 — Project cleanup
+
+- **Removed** the 4 original template configurations (`Debug_FLASH`, `Debug_RAM`, `Release_FLASH`, `Release_RAM`) from
+  `.cproject` (configuration + scanner entries), `.settings/language.settings.xml`, `.settings/org.eclipse.cdt.core.prefs`,
+  and their 4 PEmicro launch files. Only the two role configurations remain. `make all` after the change: 0 errors /
+  0 warnings for both roles.
+- **Added** `.gitignore` (build output folders, `tests/host/build/`, Python caches); build outputs removed from the git
+  index (files stay on disk).
+- Docs: CDT `-cleanBuild` "No rule to make target 'clean'" line explained (harmless) in BUILD_AND_FLASH.md §6.
+
+## 2026-12-11 — Phase 6: integration, README
+
+- **Added** `README.md` (goal, system diagram, layers, hardware + J15 wiring, build/flash, GUI, test commands,
+  TC01–TC14 result table with evidence, known issues).
+- **Added** `tools/check_role_images.sh` + `make roles` (TC13 via symbol table; a swapped-image run fails as
+  expected). `tools/uart_monitor.ps1` now exits with an error when the port cannot be opened (it looped before).
+- Regression: `make test` 14/14 + 50/50 + 11/11, `make gui-test` 9/9, `make check` both roles,
+  `make all` (S32DS headless) 0 errors / 0 warnings for both roles, `make roles` pass on the official .elf files.
+  E2E on COM8: 201 lines / 20 s, 0 bad; GUI smoke CONNECTED/VALID, 49 lines, 0 bad.
+
+## 2026-12-11 — Phase 5: Python GUI
+
+- **Added** `python_gui/` (Python 3 + Tkinter + pyserial 3.5, `requirements.txt`, README):
+  `protocol/parser.py` (format/checksum/range validation, line framer with 128-byte limit),
+  `model/speed_model.py` (VALID / NO DATA / CAN TIMEOUT / INVALID FRAME, 1 s timeout, overspeed = speed_x10 > 1500
+  on integer 0.1 km/h), `communication/serial_worker.py` (reader thread → queue, auto-reconnect every 1 s),
+  `gui/main_window.py` (Canvas gauge 0–200 with red zone > 150, overspeed banner + optional beep, port/baud
+  selection, Connect/Disconnect, counter, last valid update, ok/bad line counts), `app.py` (`--port`, `--smoke`).
+- **Added** Makefile targets `gui-test`, `gui PORT=...`; `PYTHON` skips the Windows Store alias.
+- Result: 9/9 Python unit tests (incl. TC04–TC07 thresholds, TC09/TC10). Smoke run against ECU 2 (COM8):
+  CONNECTED, VALID, 59 lines in ~6 s, 0 bad. Missing port: DISCONNECTED with reason, no crash.
+  Visual test by the user pending.
+
+## 2026-12-11 — Phase 4: UART gateway (ECU 2)
+
+- **Added** `src/service/UartProtocol` (line `$SPD,<speed>,<counter>,<OK|STALE|INVALID>*CS\n`, speed with one
+  decimal from speed x10 without float/printf, CS = XOR between `$` and `*` as 2 uppercase hex digits;
+  NO_DATA is sent as `0.0,0,STALE`; speed/counter only meaningful when status is OK) and
+  `src/ecual/UartCommunication` (RTD `Uart_AsyncSend`, interrupt driven, non-blocking, busy check via
+  `Uart_GetStatus`, static copy buffer; CAN_GW only).
+- **Changed** `CanGatewayApp`: `Uart_Init` + one line every `UART_TX_PERIOD_MS`, also without CAN data.
+- **Added** `tests/host/test_uart_protocol.c` (11 checks; expected checksums computed independently in Python).
+- **Added** `tools/uart_monitor.ps1`: reads a COM port, validates format + checksum, logs status/speed changes.
+- Result: `make test` 14/14 + 50/50 + 11/11; both roles build, 0 new warnings; SPEED_TX image contains no
+  application UART code.
+- **Hardware (two boards, ECU 2 on COM8):** 601 lines / 60 s and 451 lines / 45 s (10.0 lines/s), 0 format
+  or checksum errors. Pot min → `0.0`, max → `199.9`. CAN wire unplugged → `OK → STALE` and lines keep
+  coming; re-plugged → `STALE → OK`, counter continued 30 → 31 (ECU 1 frame was held in its TX mailbox
+  while there was no ACK). Phase 4 exit criterion met.
+
+## 2026-12-11 — Phase 3: CAN speed frame (ECU 1 TX, ECU 2 RX + validation)
+
+- **Added** `src/service/SpeedFrameCodec` (pack/unpack of ID 0x100 per spec 7.1, ID/DLC/range/status
+  checks, rolling-counter classification with 255→0 wrap) and `src/service/SpeedRxMonitor` (ECU 2:
+  duplicate/lost-frame counting, `CAN_RX_TIMEOUT_MS` supervision, status NO_DATA/OK/STALE/INVALID).
+- **Changed** `SpeedSensorApp`: speed frame every `CAN_TX_PERIOD_MS`; invalid ADC → speed 0 + status bit 0
+  cleared; counter advances only for frames the driver accepted. `CanGatewayApp`: consumes RX frames,
+  exposes `CanGatewayApp_Debug`. `CanCommunication`: bus-off recovery (`CanCommunication_MainFunction`,
+  every `CAN_BUSOFF_RECOVERY_MS`, restart STOPPED → STARTED) and bus-off counter.
+- **Added** `tests/host/test_can_frame.c` (50 checks) to `make test`.
+- Result: `make test` 14/14 + 50/50; both roles compile, 0 new warnings (verification build).
+  Hardware, single board (ECU 1): frame bytes `CE 07 01 01 00 00 00 00` (199.8 km/h, counter 1, valid);
+  without a second node no ACK → `txOk = 1`, `txFail` grows, no bus-off — expected. CAN_GW image boots,
+  status NO_DATA.
+- **Two-board hardware test passed** (user, ECU 2 in S32DS debugger, `CanGatewayApp_Debug`):
+  - Link up: `rxStatus` OK, `speedX10` 1998 with ECU 1 pot at max, `framesOk` 24 = counter 0..23, no loss.
+  - TC08: CANH (J15-1) unplugged → `rxStatus` STALE, speed kept. Re-plugged → OK, speed 1642 (pot moved).
+  - TC12: counter wrapped 255 → 0 several times, `framesRejected` / `duplicates` / `busOffCount` = 0.
+  - 30 s free run: `framesOk` +306 (≈10 frames/s, full rate). `lostFrames` grew only while ECU 2 was
+    suspended by the debugger (its FlexCAN still ACKs, software does not run); accepted + lost always
+    equals the counter advance (e.g. 306 + 123 = 429).
+  - Phase 3 exit criterion met: ECU 2 receives the speed set by ECU 1's potentiometer.
+- Phase 2 hardware result (user, ECU 1): potentiometer min → `speedX10` 0, max → 1999 (pot does not
+  reach ADC full scale 16383; 0.05 % of range, accepted). TC01–TC03 passed.
+
 ## 2026-12-11 — Fix: debugger lost after Port_Init
 
 - **Fixed** `check.mex` (regenerated headless): RESET_B (PTA5) and JTAG/SWD pins (PTA4, PTA10, PTC4, PTC5) added to

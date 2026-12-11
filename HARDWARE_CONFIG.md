@@ -1,6 +1,6 @@
 # HARDWARE_CONFIG.md — Dual ECU CAN Speed Monitor
 
-Trạng thái: **cấu hình RTD đã hoàn tất và build được cả hai role** (xem mục 6, 7). Chưa test trên board thật.
+Trạng thái: **cấu hình RTD hoàn tất, cả hai role đã chạy trên board thật** (ADC, CAN 500 kbit/s giữa hai board, LPUART6 → VCOM). Kết quả test: README.md mục 5.
 Cập nhật: 2026-12-11.
 
 ## 1. Board và tài liệu
@@ -78,7 +78,9 @@ Thiếu danh sách này thì debugger mất kết nối ngay khi chạy qua `Por
 
 - LPUART6 (PTA15/PTA16) → OpenSDA (K26) → USB-C J11 → Virtual COM trên laptop.
   Enabled mặc định (UM12406 Table 1, §6.3). JP11 1-2 (mặc định) cấp nguồn OpenSDA.
-- **Chưa xác minh** COM port xuất hiện trên laptop (cần cắm board ECU 2).
+- **Đã xác minh (2026-12-11):** mỗi board hiện một cổng `OpenSDA - CDC Serial Port` trên Windows (máy test:
+  COM8 = ECU 2, COM9 = ECU 1). Số COM phụ thuộc máy/cổng USB → **không hard-code**, chọn trong GUI.
+- Thông số: 115200 baud (thực tế 115942, sai số 0.6 %), 8N1, không flow control. Chỉ ECU 2 gửi.
 
 ## 5. Bitrate, clock
 
