@@ -1,7 +1,0 @@
-Callgraph clone;DevAssert;0;C:/NXP/S32DS.3.4/S32DS/software/PlatformSDK_S32K3_2022_03/SW32K3_RTD_4_4_2_0_0_D2203/Base_TS_T40D34M20I0R0/include/Devassert.h;85;20;Siul2_Port_Ip_SetPullSel;9;../RTD/src/Siul2_Port_Ip.c;596;6;inlining to
-Callgraph clone;Siul2_Port_Ip_WriteIMCRConfiguration;6;../RTD/src/Siul2_Port_Ip.c;396;20;Siul2_Port_Ip_PinInit;4;../RTD/src/Siul2_Port_Ip.c;263;13;inlining to
-Callgraph clone;Siul2_Port_Ip_WriteDCMConfiguration;5;../RTD/src/Siul2_Port_Ip.c;361;20;Siul2_Port_Ip_PinInit;4;../RTD/src/Siul2_Port_Ip.c;263;13;inlining to
-Callgraph clone;Siul2_Port_Ip_GetMSCRConfiguration;7;../RTD/src/Siul2_Port_Ip.c;462;20;Siul2_Port_Ip_GetPinConfiguration;14;../RTD/src/Siul2_Port_Ip.c;863;6;inlining to
-Callgraph removal;Siul2_Port_Ip_WriteDCMConfiguration;5;../RTD/src/Siul2_Port_Ip.c;361;20
-Callgraph removal;Siul2_Port_Ip_WriteIMCRConfiguration;6;../RTD/src/Siul2_Port_Ip.c;396;20
-Callgraph removal;Siul2_Port_Ip_GetMSCRConfiguration;7;../RTD/src/Siul2_Port_Ip.c;462;20

@@ -1,8 +1,0 @@
-Callgraph clone;Platform_Ipw_SetIrqPriority;9;../RTD/include/Platform_Ipw.h;102;20;Platform_SetIrqPriority;14;../RTD/src/Platform.c;223;16;inlining to
-Callgraph removal;Platform_Ipw_SetIrqPriority;9;../RTD/include/Platform_Ipw.h;102;20
-Callgraph clone;Platform_Ipw_GetIrqPriority;10;../RTD/include/Platform_Ipw.h;111;21;Platform_GetIrqPriority;15;../RTD/src/Platform.c;248;16;inlining to
-Callgraph removal;Platform_Ipw_GetIrqPriority;10;../RTD/include/Platform_Ipw.h;111;21
-Callgraph clone;Platform_Ipw_InstallIrqHandler;11;../RTD/include/Platform_Ipw.h;120;20;Platform_InstallIrqHandler;16;../RTD/src/Platform.c;278;16;inlining to
-Callgraph removal;Platform_Ipw_InstallIrqHandler;11;../RTD/include/Platform_Ipw.h;120;20
-Callgraph clone;Platform_Ipw_SetIrq;8;../RTD/include/Platform_Ipw.h;86;20;Platform_SetIrq;13;../RTD/src/Platform.c;199;16;inlining to
-Callgraph removal;Platform_Ipw_SetIrq;8;../RTD/include/Platform_Ipw.h;86;20

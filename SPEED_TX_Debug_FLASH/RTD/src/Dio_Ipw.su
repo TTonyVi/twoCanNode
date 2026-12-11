@@ -1,6 +1,0 @@
-../RTD/src/Dio_Ipw.c:272:15:Dio_Ipw_ReadChannel	0	static
-../RTD/src/Dio_Ipw.c:315:6:Dio_Ipw_WriteChannel	0	static
-../RTD/src/Dio_Ipw.c:426:19:Dio_Ipw_ReadPort	0	static
-../RTD/src/Dio_Ipw.c:465:6:Dio_Ipw_WritePort	0	static
-../RTD/src/Dio_Ipw.c:496:19:Dio_Ipw_ReadChannelGroup	16	static
-../RTD/src/Dio_Ipw.c:543:6:Dio_Ipw_WriteChannelGroup	12	static

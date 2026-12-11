@@ -15,12 +15,12 @@ Trạng thái: cấu hình RTD xong, build configurations theo role xong; `make 
 ## 2. Project S32DS
 
 - Một project duy nhất: `twoCanNode`. Source folders: `src`, `generate`, `board`, `RTD`, `Project_Settings`.
-- Mã ứng dụng trong `src/` theo lớp: `src/common`, `src/app`, (sau này) `src/service`, `src/ecual`.
+- Mã ứng dụng trong `src/` theo lớp: `src/common`, `src/app`, `src/service`, `src/ecual`.
   Include dạng `#include "app/SpeedSensorApp.h"` → chỉ cần một include path `${ProjDirPath}/src`.
 - Linker: `Project_Settings/Linker_Files/linker_flash_s32k344.ld`; startup: `Project_Settings/Startup_Code/`.
-- Thư mục `Debug_FLASH/` cũ là output của project khác tên `check` → bỏ qua / xóa được.
-- Configuration gốc `Debug_FLASH` (không có `APP_NODE_ROLE`) sẽ **cố ý báo lỗi**
-  `#error "APP_NODE_ROLE is not defined"` — chỉ build qua 2 configuration theo role.
+- Chỉ có 2 configuration: `SPEED_TX_Debug_FLASH` và `CAN_GW_Debug_FLASH` (mục 8). Build không có `APP_NODE_ROLE`
+  sẽ **cố ý báo lỗi** `#error "APP_NODE_ROLE is not defined"`.
+- Thư mục `Debug_FLASH/` cũ là output của project khác tên `check`, đã nằm trong `.gitignore` và có thể xóa.
 
 ## 3. Build commands
 
@@ -82,11 +82,58 @@ Chỉ cắm **một** board khi flash để PEmicro không chọn nhầm probe.
    - Hết phía kia: `adcRaw` gần 16383, `speedX10` gần 2000 = 200.0 km/h (TC03).
    Nếu chiều xoay ngược với mong muốn, báo lại (đảo trong SpeedSignalService, không đổi phần cứng).
 
+### Kiểm tra Phase 3 (CAN, cần hai board)
+
+1. Nối J15 hai board: chân 1 CANH–CANH, chân 2 CANL–CANL, chân 3 GND–GND. Không thêm điện trở
+   (mỗi board đã có split termination 2 × 60.4 Ω, xem HARDWARE_CONFIG.md §3).
+2. Flash ECU 1 bằng `twoCanNode_SPEED_TX_Debug_FLASH_PNE`, ECU 2 bằng `twoCanNode_CAN_GW_Debug_FLASH_PNE`
+   (cắm từng board một khi flash). Cấp nguồn cả hai.
+3. Debug ECU 2, thêm `CanGatewayApp_Debug`, Resume → Suspend để đọc. Kỳ vọng:
+   - `rxStatus` = 1 (OK), `framesOk` tăng ~10/s, `framesRejected` = 0, `duplicates` = 0.
+   - `speedX10` theo biến trở ECU 1; `counter` tăng, 255 → 0 không làm tăng `lostFrames` (TC12).
+   - Rút dây CAN (hoặc reset ECU 1) > 500 ms: `rxStatus` = 2 (STALE), `speedX10` giữ giá trị cuối (TC08).
+   - Cắm lại: về 1 (OK). `lostFrames` tăng theo số frame bị mất là bình thường.
+4. Trên ECU 1 (`SpeedSensorApp_Debug`): `txOk` tăng ~10/s, `txFail` không tăng khi có ECU 2.
+   Chỉ một board trên bus: `txFail` tăng (không ai ACK) — bình thường.
+
+`rxStatus`: 0 NO_DATA, 1 OK, 2 STALE, 3 INVALID. `lastReject`: 1 ID, 2 DLC, 3 RANGE, 4 NOT_VALID.
+
+### Kiểm tra Phase 4 (UART, ECU 2)
+
+1. Flash ECU 2 (CAN_GW). Tìm cổng: Device Manager → Ports → `OpenSDA - CDC Serial Port (COMx)`
+   (cắm hai board thì có hai cổng; cổng của ECU 2 là cổng có dữ liệu).
+2. Mở terminal bất kỳ (PuTTY, Tera Term, Terminal của S32DS) 115200 8N1. Kỳ vọng 10 dòng/s:
+   `$SPD,164.3,43,OK*41`. Checksum = XOR các ký tự giữa `$` và `*`, 2 chữ số hex hoa.
+3. Rút CAN: sau ~0.5 s dòng đổi sang `...,STALE*xx` và vẫn gửi đều; cắm lại → `OK`.
+4. Kiểm tra tự động (PowerShell, không cần Python):
+   `powershell -ExecutionPolicy Bypass -File tools/uart_monitor.ps1 -Port COM8 -Seconds 60`
+   — kiểm tra format + checksum từng dòng, đếm dòng/s, in các lần đổi trạng thái/tốc độ.
+
+### Chạy GUI và kiểm tra Phase 5
+
+```
+pip install -r python_gui/requirements.txt
+make gui PORT=COM8            # hoặc: cd python_gui && python app.py, rồi chọn cổng
+make gui-test                 # unit test parser + model (9 test)
+```
+
+| TC | Thao tác | Kỳ vọng trên GUI |
+|---|---|---|
+| TC01–03 | Xoay biến trở min → max | Kim và số 0.0 → ~199.9, không nhảy bất thường |
+| TC04/05 | Dừng ở 149.x / 150.0 | Không có banner đỏ |
+| TC06 | > 150.0 | Banner đỏ `OVERSPEED`, kim/số đỏ |
+| TC07 | Giảm về ≤ 150.0 | Banner tắt |
+| TC08 | Rút dây CAN | `NO DATA (CAN TIMEOUT)`, kim ẩn, số `---` (không hiển thị 0) |
+| TC09 | Rút cáp USB của ECU 2 | `DISCONNECTED`; cắm lại → tự kết nối lại trong ~1 s |
+| TC14 | Mở GUI khi chưa cắm board | GUI chạy, báo `DISCONNECTED`, không lỗi |
+
 ## 6. Lỗi build thường gặp
 
 | Lỗi | Nguyên nhân / xử lý |
 |---|---|
-| `APP_NODE_ROLE is not defined` | đang build configuration gốc (`Debug_FLASH`…) → dùng configuration theo role |
+| `APP_NODE_ROLE is not defined` | build không qua configuration theo role (ví dụ tự gọi gcc) → thêm `-DAPP_NODE_ROLE=1` hoặc `2` |
+| Log headless có `No rule to make target 'clean'` / `Build Failed. 1 errors` (~0.1 s) giữa clean và build | Hành vi của CDT `-cleanBuild`: lần clean thứ nhất xóa luôn `makefile`, lần clean thứ hai không còn makefile nên báo lỗi. Bước build ngay sau đó tạo lại makefile. Vô hại: `make` kiểm tra `.elf` mới có được tạo hay không |
+| `rm: cannot remove ...: Device or resource busy` khi clean | File output đang bị chương trình khác mở (IDE, antivirus). Bị bỏ qua (`Error 1 (ignored)`) |
 | `fatal error: common/AppConfig.h: No such file` | thiếu include path `${ProjDirPath}/src` trong configuration |
 | `fatal error: ecual/EcuInit.h: No such file` (và tương tự) | đang build `Debug_FLASH` gốc → chọn `SPEED_TX_Debug_FLASH` / `CAN_GW_Debug_FLASH` (nút búa ▾ hoặc Build Configurations → Set Active) |
 | headless build báo workspace in use | đóng S32DS GUI |
@@ -109,5 +156,8 @@ thay cho biến `${PLATFORMSDK_S32K3_2022_03_S32K344_M7_2.0.0_PATH}`: biến đ�
 chạy GUI, còn khi build headless nó rỗng (→ thiếu `Std_Types.h`). Giá trị thay thế cho cùng thư mục.
 
 Bản sao lưu `.cproject` trước khi sửa: `.config_backup/2026-12-11_before_config/.cproject`.
-Các configuration gốc (`Debug_FLASH`, `Release_*`, `*_RAM`) vẫn còn nhưng cố ý báo `#error` vì không có role.
-Thư mục `Debug_FLASH/` là output cũ của project "check", có thể xóa.
+**2026-12-11:** 4 configuration gốc (`Debug_FLASH`, `Debug_RAM`, `Release_FLASH`, `Release_RAM`) đã được xóa khỏi
+`.cproject`, `.settings/language.settings.xml`, `.settings/org.eclipse.cdt.core.prefs`, cùng 4 file launch của chúng.
+Project chỉ còn 2 configuration theo role. Sau khi xóa, `make all` vẫn 0 lỗi / 0 cảnh báo.
+Thư mục `Debug_FLASH/` là output cũ, đã được đưa vào `.gitignore` và có thể xóa.
+Các output build (`*_Debug_FLASH/`, `tests/host/build/`) không được git theo dõi (`.gitignore`).

@@ -1,6 +1,0 @@
-Callgraph clone;Can_Ipw_ParseData;5;../RTD/src/Can_Ipw.c;562;13;Can_Ipw_ParseData.constprop.0;53;../RTD/src/Can_Ipw.c;562;13;constprop
-Callgraph clone;Can_Ipw_SetControlerErrorInit;10;../RTD/src/Can_Ipw.c;1209;23;Can_Ipw_SetControllerToStartMode;11;../RTD/src/Can_Ipw.c;1240;16;inlining to
-Callgraph clone;Can_Ipw_InitBaudrate;7;../RTD/src/Can_Ipw.c;816;13;Can_Ipw_SetControllerToStartMode;11;../RTD/src/Can_Ipw.c;1240;16;inlining to
-Callgraph removal;Can_Ipw_ParseData;5;../RTD/src/Can_Ipw.c;562;13
-Callgraph removal;Can_Ipw_InitBaudrate;7;../RTD/src/Can_Ipw.c;816;13
-Callgraph removal;Can_Ipw_SetControlerErrorInit;10;../RTD/src/Can_Ipw.c;1209;23

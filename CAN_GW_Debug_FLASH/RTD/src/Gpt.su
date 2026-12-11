@@ -1,4 +1,0 @@
-../RTD/src/Gpt.c:1256:6:Gpt_Init	24	static
-../RTD/src/Gpt.c:1638:6:Gpt_StartTimer	32	static
-../RTD/src/Gpt.c:1715:6:Gpt_StopTimer	32	static
-../RTD/src/Gpt.c:2178:6:Gpt_ProcessCommonInterrupt	0	static

@@ -1,6 +1,0 @@
-../RTD/src/Gpt_Ipw.c:304:6:Gpt_Ipw_InitInstances	16	static
-../RTD/src/Gpt_Ipw.c:362:6:Gpt_Ipw_Init	0	static
-../RTD/src/Gpt_Ipw.c:416:16:Gpt_Ipw_StartTimer	8	static
-../RTD/src/Gpt_Ipw.c:480:15:Gpt_Ipw_GetTimeElapsed	16	static
-../RTD/src/Gpt_Ipw.c:533:6:Gpt_Ipw_StopTimer	0	static
-../RTD/src/Gpt_Ipw.c:587:6:Gpt_Ipw_EnableInterrupt	0	static

@@ -1,3 +1,0 @@
-../RTD/src/Adc_Ipw_Irq.c:606:23:Adc_Ipw_CheckNotification	0	static
-../RTD/src/Adc_Ipw_Irq.c:638:20:Adc_Ipw_UpdateQueue	16	static
-../RTD/src/Adc_Ipw_Irq.c:1836:6:Adc_Ipw_Adc0EndNormalChainNotification	88	static

@@ -1,6 +1,0 @@
-../RTD/src/Dio.c:602:15:Dio_ReadChannel	0	static
-../RTD/src/Dio.c:638:6:Dio_WriteChannel	0	static
-../RTD/src/Dio.c:718:19:Dio_ReadPort	0	static
-../RTD/src/Dio.c:752:6:Dio_WritePort	0	static
-../RTD/src/Dio.c:785:19:Dio_ReadChannelGroup	0	static
-../RTD/src/Dio.c:853:6:Dio_WriteChannelGroup	0	static
