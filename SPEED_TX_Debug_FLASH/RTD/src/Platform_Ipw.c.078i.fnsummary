@@ -1,0 +1,298 @@
+
+Analyzing function: Platform_Ipw_InitNonCore/14
+;; 2 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 6 3 4 5
+;;
+;; Loop 1
+;;  header 4, latch 3
+;;  depth 1, outer 0
+;;  nodes: 4 3
+;; 2 succs { 6 5 }
+;; 6 succs { 4 }
+;; 3 succs { 4 }
+;; 4 succs { 3 5 }
+;; 5 succs { 1 }
+
+Analyzing function body size: Platform_Ipw_InitNonCore/14
+
+IPA function summary for Platform_Ipw_InitNonCore/14 inlinable
+  global time:     234.345457
+  self size:       28
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:0.500000, time:0.500000,  executed if:(not inlined),  nonconst if:(op0[ref offset: 0] changed) && (not inlined)
+    size:2.500000, time:2.500000,  nonconst if:(op0[ref offset: 0] changed)
+    size:1.000000, time:6.013636,  executed if:(op0[ref offset: 0] != 0B) && (not inlined)
+    size:14.000000, time:81.740910,  executed if:(op0[ref offset: 0] != 0B)
+  calls:
+    IntCtrl_Ip_InstallHandler/20 function body not available
+      freq:5.66 loop depth: 1 size: 4 time: 13 predicate: (op0[ref offset: 0] != 0B)
+       op2 is compile time invariant
+    IntCtrl_Ip_SetTargetCores/19 function body not available
+      freq:5.66 loop depth: 1 size: 3 time: 12 predicate: (op0[ref offset: 0] != 0B)
+
+
+Analyzing function: Platform_Ipw_Init/13
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4
+;; 2 succs { 3 4 }
+;; 3 succs { 4 }
+;; 4 succs { 1 }
+
+Analyzing function body size: Platform_Ipw_Init/13
+
+IPA function summary for Platform_Ipw_Init/13 inlinable
+  global time:     10.881700
+  self size:       8
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:0.500000, time:0.500000,  executed if:(not inlined),  nonconst if:(op0[ref offset: 0] changed) && (not inlined)
+    size:2.500000, time:2.500000,  nonconst if:(op0[ref offset: 0] changed)
+  calls:
+    Platform_Ipw_InitIntCtrl/12 function not considered for inlining
+      freq:0.53 loop depth: 0 size: 2 time: 11 predicate: (op0[ref offset: 0] != 0B)
+
+
+Analyzing function: Platform_Ipw_InitIntCtrl/12
+;; 2 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 7 8
+;;
+;; Loop 1
+;;  header 7, latch 6
+;;  depth 1, outer 0
+;;  nodes: 7 6 4 5 3
+;; 2 succs { 7 }
+;; 3 succs { 4 5 }
+;; 4 succs { 6 }
+;; 5 succs { 6 }
+;; 6 succs { 7 }
+;; 7 succs { 3 8 }
+;; 8 succs { 1 }
+
+Analyzing function body size: Platform_Ipw_InitIntCtrl/12
+
+IPA function summary for Platform_Ipw_InitIntCtrl/12 inlinable
+  global time:     425.727276
+  self size:       31
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:17.000000, time:131.954547
+    size:5.000000, time:18.681818,  executed if:(not inlined)
+  calls:
+    IntCtrl_Ip_DisableIrq/18 function body not available
+      freq:4.05 loop depth: 1 size: 2 time: 11
+    IntCtrl_Ip_EnableIrq/17 function body not available
+      freq:4.05 loop depth: 1 size: 2 time: 11
+    IntCtrl_Ip_SetPriority/16 function body not available
+      freq:8.09 loop depth: 1 size: 3 time: 12
+    IntCtrl_Ip_ClearPending/15 function body not available
+      freq:8.09 loop depth: 1 size: 2 time: 11
+
+Symbol table:
+
+Platform_Ipw_InitIntCtrl.isra.0/21 (Platform_Ipw_InitIntCtrl.isra) @0730a0e0
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Clone of Platform_Ipw_InitIntCtrl/12
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local optimize_size
+  Called by: Platform_Ipw_Init/13 (574129753 (estimated locally),0.53 per call) 
+  Calls: IntCtrl_Ip_ClearPending/15 (955630225 (estimated locally),8.09 per call) IntCtrl_Ip_SetPriority/16 (955630225 (estimated locally),8.09 per call) IntCtrl_Ip_EnableIrq/17 (477815112 (estimated locally),4.05 per call) IntCtrl_Ip_DisableIrq/18 (477815112 (estimated locally),4.05 per call) 
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06d92e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 (955630226 (estimated locally),5.66 per call) 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06d92d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 (955630226 (estimated locally),5.66 per call) 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06d92b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (477815112 (estimated locally),4.05 per call) 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06d92a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (477815112 (estimated locally),4.05 per call) 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06d929a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (955630225 (estimated locally),8.09 per call) 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06d928c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (955630225 (estimated locally),8.09 per call) 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06d922a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:168730857 (estimated locally) body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 (955630226 (estimated locally),5.66 per call) IntCtrl_Ip_SetTargetCores/19 (955630226 (estimated locally),5.66 per call) 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06d92000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl.isra.0/21 (574129753 (estimated locally),0.53 per call) 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06d8ae00
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_InitNonCore (const struct Platform_Ipw_NonCoreConfigType * pConfig)
+{
+  uint32 irqIdx;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _1;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _2;
+  long unsigned int _3;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _4;
+  <unnamed type> _5;
+  unsigned char _6;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _7;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _8;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _9;
+  <unnamed type> _10;
+  void (*<T51f>) (void) _11;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _12;
+  long unsigned int _13;
+
+  <bb 2> [local count: 168730857]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_18(D)->pIntRouteConfig;
+  if (_1 != 0B)
+    goto <bb 6>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 6> [local count: 118111600]:
+  goto <bb 4>; [100.00%]
+
+  <bb 3> [local count: 955630226]:
+  # DEBUG BEGIN_STMT
+  _2 = _12->aIrqConfig;
+  _3 = irqIdx_14 * 12;
+  _4 = _2 + _3;
+  _5 = _4->eIrqNumber;
+  _6 = _4->u8TargetCores;
+  IntCtrl_Ip_SetTargetCores (_5, _6);
+  # DEBUG BEGIN_STMT
+  _7 = pConfig_18(D)->pIntRouteConfig;
+  _8 = _7->aIrqConfig;
+  _9 = _8 + _3;
+  _10 = _9->eIrqNumber;
+  _11 = _9->pfHandler;
+  IntCtrl_Ip_InstallHandler (_10, _11, 0B);
+  # DEBUG BEGIN_STMT
+  irqIdx_21 = irqIdx_14 + 1;
+  # DEBUG irqIdx => irqIdx_21
+
+  <bb 4> [local count: 1073741824]:
+  # irqIdx_14 = PHI <irqIdx_21(3), 0(6)>
+  # DEBUG irqIdx => irqIdx_14
+  # DEBUG BEGIN_STMT
+  _12 = pConfig_18(D)->pIntRouteConfig;
+  _13 = _12->u32ConfigIrqCount;
+  if (_13 > irqIdx_14)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 5>; [11.00%]
+
+  <bb 5> [local count: 168730857]:
+  return;
+
+}
+
+
+Platform_Ipw_Init (const struct Platform_Ipw_ConfigType * pConfig)
+{
+  const struct IntCtrl_Ip_CtrlConfigType * _1;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ret => 0
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_4(D)->pIntCtrlConfig;
+  if (_1 != 0B)
+    goto <bb 3>; [53.47%]
+  else
+    goto <bb 4>; [46.53%]
+
+  <bb 3> [local count: 574129753]:
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_InitIntCtrl (_1);
+  # DEBUG ret => NULL
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+

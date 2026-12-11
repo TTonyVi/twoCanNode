@@ -1,0 +1,5 @@
+../RTD/src/Power_Ip_MC_RGM.c:233:13:Power_Ip_MC_RGM_ClearFesResetFlags	32	static
+../RTD/src/Power_Ip_MC_RGM.c:274:13:Power_Ip_MC_RGM_ClearDesResetFlags.part.0	32	static
+../RTD/src/Power_Ip_MC_RGM.c:353:6:Power_Ip_MC_RGM_ResetInit	16	static
+../RTD/src/Power_Ip_MC_RGM.c:497:20:Power_Ip_MC_RGM_GetResetReason	24	static
+../RTD/src/Power_Ip_MC_RGM.c:561:23:Power_Ip_MC_RGM_GetResetRawValue	24	static

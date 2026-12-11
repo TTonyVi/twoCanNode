@@ -1,0 +1,192 @@
+Dump after hash based groups
+Congruence classes: 16 with total: 16 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:     16
+Dump after WPA based types groups
+Congruence classes: 16 with total: 16 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:     16
+Worklist has been filled with: 0
+Address reference subdivision created: 0 new classes.
+Dump after callgraph-based congruence reduction
+Congruence classes: 16 with total: 16 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:     16
+Init called for 0 items (0.00%).
+Dump after full equality comparison of groups
+Congruence classes: 16 with total: 16 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:     16
+Worklist has been filled with: 0
+Address reference subdivision created: 0 new classes.
+Congruence classes: 16 with total: 16 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:     16
+
+Item count: 16
+Congruent classes before: 16, after: 16
+Average class size before: 1.00, after: 1.00
+Average non-singular class size: 0.00, count: 0
+Equal symbols: 0
+Totally needed symbols: 0, fraction of loaded symbols: 0.00%
+
+CAN5_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (5, 0, 31, 0);
+  return;
+
+}
+
+
+CAN5_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (5);
+  return;
+
+}
+
+
+CAN4_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (4, 0, 31, 0);
+  return;
+
+}
+
+
+CAN4_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (4);
+  return;
+
+}
+
+
+CAN3_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (3, 0, 31, 0);
+  return;
+
+}
+
+
+CAN3_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (3);
+  return;
+
+}
+
+
+CAN2_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (2, 32, 63, 0);
+  return;
+
+}
+
+
+CAN2_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (2, 0, 31, 0);
+  return;
+
+}
+
+
+CAN2_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (2);
+  return;
+
+}
+
+
+CAN1_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (1, 32, 63, 0);
+  return;
+
+}
+
+
+CAN1_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (1, 0, 31, 0);
+  return;
+
+}
+
+
+CAN1_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (1);
+  return;
+
+}
+
+
+CAN0_ORED_64_95_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 64, 95, 0);
+  return;
+
+}
+
+
+CAN0_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 32, 63, 0);
+  return;
+
+}
+
+
+CAN0_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 0, 31, 1);
+  return;
+
+}
+
+
+CAN0_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (0);
+  return;
+
+}
+
+

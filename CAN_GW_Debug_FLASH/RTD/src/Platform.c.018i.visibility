@@ -1,0 +1,427 @@
+
+Marking local functions: Platform_Ipw_InstallIrqHandler/11 Platform_Ipw_GetIrqPriority/10 Platform_Ipw_SetIrqPriority/9 Platform_Ipw_SetIrq/8
+
+
+Marking externally visible functions: Platform_InstallIrqHandler/16 Platform_GetIrqPriority/15 Platform_SetIrqPriority/14 Platform_SetIrq/13 Platform_Init/12
+
+
+Marking externally visible variables:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+IntCtrl_Ip_InstallHandler/25 (IntCtrl_Ip_InstallHandler) @06ea1700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InstallIrqHandler/11 
+  Calls: 
+IntCtrl_Ip_GetPriority/24 (IntCtrl_Ip_GetPriority) @06ea1460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_GetIrqPriority/10 
+  Calls: 
+IntCtrl_Ip_SetPriority/23 (IntCtrl_Ip_SetPriority) @06ea11c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_SetIrqPriority/9 
+  Calls: 
+IntCtrl_Ip_DisableIrq/22 (IntCtrl_Ip_DisableIrq) @06e9b540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_SetIrq/8 
+  Calls: 
+IntCtrl_Ip_EnableIrq/21 (IntCtrl_Ip_EnableIrq) @06e9b2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_SetIrq/8 
+  Calls: 
+Platform_Ipw_Init/20 (Platform_Ipw_Init) @06e9be00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Init/12 
+  Calls: 
+Platform_Ipw_InitNonCore/19 (Platform_Ipw_InitNonCore) @06e9bd20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Init/12 
+  Calls: 
+Platform_Config/18 (Platform_Config) @072a88b8
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Platform_Init/12 (read) Platform_Init/12 (read) 
+  Availability: not_available
+  Varpool flags: read-only
+Det_ReportError/17 (Det_ReportError) @06e9bc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_InstallIrqHandler/16 Platform_GetIrqPriority/15 Platform_GetIrqPriority/15 Platform_SetIrqPriority/14 Platform_SetIrq/13 Platform_Init/12 
+  Calls: 
+Platform_InstallIrqHandler/16 (Platform_InstallIrqHandler) @06e9b700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InstallIrqHandler/11 Det_ReportError/17 
+Platform_GetIrqPriority/15 (Platform_GetIrqPriority) @06e9b460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_GetIrqPriority/10 Det_ReportError/17 Det_ReportError/17 
+Platform_SetIrqPriority/14 (Platform_SetIrqPriority) @06e9b1c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_SetIrqPriority/9 Det_ReportError/17 
+Platform_SetIrq/13 (Platform_SetIrq) @072a7d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_SetIrq/8 Det_ReportError/17 
+Platform_Init/12 (Platform_Init) @072a7ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Platform_Config/18 (read) Platform_Config/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_Init/20 Platform_Ipw_InitNonCore/19 Det_ReportError/17 
+Platform_Ipw_InstallIrqHandler/11 (Platform_Ipw_InstallIrqHandler) @072a70e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Platform_InstallIrqHandler/16 
+  Calls: IntCtrl_Ip_InstallHandler/25 
+Platform_Ipw_GetIrqPriority/10 (Platform_Ipw_GetIrqPriority) @072a4ee0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Platform_GetIrqPriority/15 
+  Calls: IntCtrl_Ip_GetPriority/24 
+Platform_Ipw_SetIrqPriority/9 (Platform_Ipw_SetIrqPriority) @072a4c40
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Platform_SetIrqPriority/14 
+  Calls: IntCtrl_Ip_SetPriority/23 
+Platform_Ipw_SetIrq/8 (Platform_Ipw_SetIrq) @072a49a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Platform_SetIrq/13 
+  Calls: IntCtrl_Ip_DisableIrq/22 IntCtrl_Ip_EnableIrq/21 
+Platform_InstallIrqHandler (IRQn_Type eIrqNumber, void (*Platform_IrqHandlerType) (void) pfNewHandler, void (*Platform_IrqHandlerType) (void) * const pfOldHandler)
+{
+  Std_ReturnType RetValue;
+  Std_ReturnType D.9268;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  RetValue = 0;
+  # DEBUG BEGIN_STMT
+  eIrqNumber.3_1 = (unsigned int) eIrqNumber;
+  if (eIrqNumber.3_1 > 212)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 36, 2);
+  # DEBUG BEGIN_STMT
+  RetValue = 1;
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_InstallIrqHandler (eIrqNumber, pfNewHandler, pfOldHandler);
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.9268 = RetValue;
+  return D.9268;
+
+}
+
+
+Platform_GetIrqPriority (IRQn_Type eIrqNumber, uint8 * u8Priority)
+{
+  Std_ReturnType RetValue;
+  Std_ReturnType D.9261;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  RetValue = 0;
+  # DEBUG BEGIN_STMT
+  eIrqNumber.2_1 = (unsigned int) eIrqNumber;
+  if (eIrqNumber.2_1 > 212)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 35, 2);
+  # DEBUG BEGIN_STMT
+  RetValue = 1;
+  goto <bb 7>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  if (u8Priority == 0B)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 35, 1);
+  # DEBUG BEGIN_STMT
+  RetValue = 1;
+  goto <bb 7>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  _2 = Platform_Ipw_GetIrqPriority (eIrqNumber);
+  *u8Priority = _2;
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  D.9261 = RetValue;
+  return D.9261;
+
+}
+
+
+Platform_SetIrqPriority (IRQn_Type eIrqNumber, uint8 u8Priority)
+{
+  Std_ReturnType RetValue;
+  Std_ReturnType D.9253;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  RetValue = 0;
+  # DEBUG BEGIN_STMT
+  eIrqNumber.1_1 = (unsigned int) eIrqNumber;
+  if (eIrqNumber.1_1 > 212)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 3>; [INV]
+
+  <bb 3> :
+  if (u8Priority > 15)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 34, 2);
+  # DEBUG BEGIN_STMT
+  RetValue = 1;
+  goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_SetIrqPriority (eIrqNumber, u8Priority);
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  D.9253 = RetValue;
+  return D.9253;
+
+}
+
+
+Platform_SetIrq (IRQn_Type eIrqNumber, boolean bEnable)
+{
+  Std_ReturnType RetValue;
+  Std_ReturnType D.9244;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  RetValue = 0;
+  # DEBUG BEGIN_STMT
+  eIrqNumber.0_1 = (unsigned int) eIrqNumber;
+  if (eIrqNumber.0_1 > 212)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 33, 2);
+  # DEBUG BEGIN_STMT
+  RetValue = 1;
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_SetIrq (eIrqNumber, bEnable);
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.9244 = RetValue;
+  return D.9244;
+
+}
+
+
+Platform_Init (const struct Platform_ConfigType * pConfig)
+{
+  uint8 u8CoreId;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  u8CoreId = 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  if (pConfig != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Det_ReportError (255, 0, 32, 1);
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) u8CoreId;
+  _2 = Platform_Config[_1];
+  _3 = _2->pIpwNonCoreConfig;
+  Platform_Ipw_InitNonCore (_3);
+  # DEBUG BEGIN_STMT
+  _4 = (int) u8CoreId;
+  _5 = Platform_Config[_4];
+  _6 = _5->pIpwConfig;
+  Platform_Ipw_Init (_6);
+
+  <bb 5> :
+  return;
+
+}
+
+
+Platform_Ipw_InstallIrqHandler (IRQn_Type eIrqNumber, void (*IntCtrl_Ip_IrqHandlerType) (void) pfNewHandler, void (*IntCtrl_Ip_IrqHandlerType) (void) * const pfOldHandler)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  IntCtrl_Ip_InstallHandler (eIrqNumber, pfNewHandler, pfOldHandler);
+  return;
+
+}
+
+
+Platform_Ipw_GetIrqPriority (IRQn_Type eIrqNumber)
+{
+  uint8 D.9263;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  D.9263 = IntCtrl_Ip_GetPriority (eIrqNumber);
+  return D.9263;
+
+}
+
+
+Platform_Ipw_SetIrqPriority (IRQn_Type eIrqNumber, uint8 u8Priority)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  IntCtrl_Ip_SetPriority (eIrqNumber, u8Priority);
+  return;
+
+}
+
+
+Platform_Ipw_SetIrq (IRQn_Type eIrqNumber, boolean bEnable)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  if (bEnable != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  IntCtrl_Ip_EnableIrq (eIrqNumber);
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  IntCtrl_Ip_DisableIrq (eIrqNumber);
+
+  <bb 5> :
+  return;
+
+}
+
+

@@ -1,0 +1,146 @@
+
+Analyzing function: Adc_Sar_2_Isr/2
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2
+;; 2 succs { 1 }
+
+Analyzing function body size: Adc_Sar_2_Isr/2
+
+IPA function summary for Adc_Sar_2_Isr/2 inlinable
+  global time:     13.000000
+  self size:       5
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_Sar_Ip_IRQHandler/3 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+       op0 is compile time invariant
+
+
+Analyzing function: Adc_Sar_1_Isr/1
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2
+;; 2 succs { 1 }
+
+Analyzing function body size: Adc_Sar_1_Isr/1
+
+IPA function summary for Adc_Sar_1_Isr/1 inlinable
+  global time:     13.000000
+  self size:       5
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_Sar_Ip_IRQHandler/3 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+       op0 is compile time invariant
+
+
+Analyzing function: Adc_Sar_0_Isr/0
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2
+;; 2 succs { 1 }
+
+Analyzing function body size: Adc_Sar_0_Isr/0
+
+IPA function summary for Adc_Sar_0_Isr/0 inlinable
+  global time:     13.000000
+  self size:       5
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_Sar_Ip_IRQHandler/3 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+       op0 is compile time invariant
+
+Symbol table:
+
+Adc_Sar_Ip_IRQHandler/3 (Adc_Sar_Ip_IRQHandler) @05da1e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Sar_2_Isr/2 (1073741824 (estimated locally),1.00 per call) Adc_Sar_1_Isr/1 (1073741824 (estimated locally),1.00 per call) Adc_Sar_0_Isr/0 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Sar_2_Isr/2 (Adc_Sar_2_Isr) @05da19a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_IRQHandler/3 (1073741824 (estimated locally),1.00 per call) 
+Adc_Sar_1_Isr/1 (Adc_Sar_1_Isr) @05da1700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_IRQHandler/3 (1073741824 (estimated locally),1.00 per call) 
+Adc_Sar_0_Isr/0 (Adc_Sar_0_Isr) @05da1460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_IRQHandler/3 (1073741824 (estimated locally),1.00 per call) 
+Adc_Sar_2_Isr ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_IRQHandler (2);
+  return;
+
+}
+
+
+Adc_Sar_1_Isr ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_IRQHandler (1);
+  return;
+
+}
+
+
+Adc_Sar_0_Isr ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_IRQHandler (0);
+  return;
+
+}
+
+

@@ -1,0 +1,152 @@
+IPA function summary for main/1 inlinable
+  global time:     352.899979
+  self size:       9
+  global size:     9
+  min size:       7
+  self stack:      0
+  global stack:    0
+    size:2.000000, time:2.000000
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    SpeedSensorApp_MainFunction/5 function body not available
+      freq:33.33 loop depth: 1 size: 1 time: 10
+    SpeedSensorApp_Init/4 function body not available
+      freq:0.33 loop depth: 0 size: 1 time: 10
+    TimeBase_Init/3 function body not available
+      freq:0.33 loop depth: 0 size: 1 time: 10
+    EcuInit_Init/2 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+
+
+Flattening functions:
+Overall time estimate: 352.899979 weighted by profile: 0.000000
+
+Deciding on inlining of small functions.  Starting with size 0.
+Enqueueing calls in main/1.
+node context cache: 0 hits, 0 misses, 0 initializations
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+
+Deciding on functions to be inlined into all callers and removing useless speculations:
+Overall time estimate: 352.899979 weighted by profile: 0.000000
+
+Why inlining failed?
+function body not available                       :        4 calls, 34.989998 freq, 0 count
+IPA function summary for main/1 inlinable
+  global time:     352.899979
+  self size:       9
+  global size:     9
+  min size:       7
+  self stack:      0
+  global stack:    0
+    size:2.000000, time:2.000000
+    size:2.000000, time:0.000000,  executed if:(not inlined)
+  calls:
+    SpeedSensorApp_MainFunction/5 function body not available
+      freq:33.33 loop depth: 1 size: 1 time: 10
+    SpeedSensorApp_Init/4 function body not available
+      freq:0.33 loop depth: 0 size: 1 time: 10
+    TimeBase_Init/3 function body not available
+      freq:0.33 loop depth: 0 size: 1 time: 10
+    EcuInit_Init/2 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+
+Symbol table:
+
+SpeedSensorApp_MainFunction/5 (SpeedSensorApp_MainFunction) @05e3a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (528857910 (estimated locally),33.33 per call) 
+  Calls: 
+SpeedSensorApp_Init/4 (SpeedSensorApp_Init) @05e3a8c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+TimeBase_Init/3 (TimeBase_Init) @05e3a7e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+EcuInit_Init/2 (EcuInit_Init) @05e3a700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (15867325 (estimated locally),1.00 per call) 
+  Calls: 
+main/1 (main) @05e3a2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:15867325 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: SpeedSensorApp_MainFunction/5 (528857910 (estimated locally),33.33 per call) SpeedSensorApp_Init/4 (5236217 (estimated locally),0.33 per call) TimeBase_Init/3 (5236217 (estimated locally),0.33 per call) EcuInit_Init/2 (15867325 (estimated locally),1.00 per call) 
+App_NodeRoleName/0 (App_NodeRoleName) @05e36828
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized read-only const-value-known
+
+;; Function main (main, funcdef_no=0, decl_uid=5549, cgraph_uid=1, symbol_order=1) (executed once)
+
+main ()
+{
+  unsigned char _1;
+
+  <bb 2> [local count: 15867325]:
+  # DEBUG BEGIN_STMT
+  _1 = EcuInit_Init ();
+  if (_1 != 0)
+    goto <bb 6>; [67.00%]
+  else
+    goto <bb 4>; [33.00%]
+
+  <bb 6> [local count: 10631108]:
+
+  <bb 3> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+
+  <bb 7> [local count: 1073741824]:
+  goto <bb 3>; [100.00%]
+
+  <bb 4> [local count: 5236217]:
+  # DEBUG BEGIN_STMT
+  TimeBase_Init ();
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Init ();
+
+  <bb 5> [local count: 528857910]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_MainFunction ();
+  # DEBUG BEGIN_STMT
+
+  <bb 8> [local count: 528857910]:
+  goto <bb 5>; [100.00%]
+
+}
+
+

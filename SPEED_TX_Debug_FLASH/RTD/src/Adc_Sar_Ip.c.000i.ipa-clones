@@ -1,0 +1,44 @@
+Callgraph clone;Adc_Sar_ResetWdogCWSELR;4;../RTD/include/Adc_Sar_Ip_HwAccess.h;365;20;Adc_Sar_ResetWdog;19;../RTD/src/Adc_Sar_Ip.c;910;13;inlining to
+Callgraph clone;Adc_Sar_WriteThresholds;3;../RTD/include/Adc_Sar_Ip_HwAccess.h;166;20;Adc_Sar_ResetWdog;19;../RTD/src/Adc_Sar_Ip.c;910;13;inlining to
+Callgraph removal;Adc_Sar_WriteThresholds;3;../RTD/include/Adc_Sar_Ip_HwAccess.h;166;20
+Callgraph removal;Adc_Sar_ResetWdogCWSELR;4;../RTD/include/Adc_Sar_Ip_HwAccess.h;365;20
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetADCLKSELValue;14;../RTD/src/Adc_Sar_Ip.c;530;22;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_ConfigChannels;16;../RTD/src/Adc_Sar_Ip.c;675;20;inlining to
+Callgraph clone;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22;Adc_Sar_ConfigChannels;16;../RTD/src/Adc_Sar_Ip.c;675;20;inlining to
+Callgraph removal;Adc_Sar_GetValueFromBool;26;../RTD/src/Adc_Sar_Ip.c;1334;22
+Callgraph clone;Adc_Sar_Powerup;0;../RTD/include/Adc_Sar_Ip_HwAccess.h;127;20;Adc_Sar_Ip_Powerup;42;../RTD/src/Adc_Sar_Ip.c;2332;23;inlining to
+Callgraph removal;Adc_Sar_Powerup;0;../RTD/include/Adc_Sar_Ip_HwAccess.h;127;20
+Callgraph clone;Adc_Sar_Powerdown;1;../RTD/include/Adc_Sar_Ip_HwAccess.h;138;20;Adc_Sar_Ip_Powerdown;43;../RTD/src/Adc_Sar_Ip.c;2406;23;inlining to
+Callgraph removal;Adc_Sar_Powerdown;1;../RTD/include/Adc_Sar_Ip_HwAccess.h;138;20
+Callgraph clone;Adc_Sar_GetADCLKSELValue;14;../RTD/src/Adc_Sar_Ip.c;530;22;Adc_Sar_Ip_DoCalibration;41;../RTD/src/Adc_Sar_Ip.c;2194;23;inlining to
+Callgraph clone;Adc_Sar_GetADCLKSELValue;14;../RTD/src/Adc_Sar_Ip.c;530;22;Adc_Sar_Ip_SetClockMode;46;../RTD/src/Adc_Sar_Ip.c;2663;23;inlining to
+Callgraph removal;Adc_Sar_GetADCLKSELValue;14;../RTD/src/Adc_Sar_Ip.c;530;22
+Callgraph clone;Adc_Sar_Ip_SetPresamplingSource;51;../RTD/src/Adc_Sar_Ip.c;2863;6;Adc_Sar_Ip_SetPresamplingSource.part.0;147;../RTD/src/Adc_Sar_Ip.c;2863;6;part
+Callgraph clone;Adc_Sar_GetIsrFlags;13;../RTD/src/Adc_Sar_Ip.c;498;22;Adc_Sar_Ip_GetStatusFlags;34;../RTD/src/Adc_Sar_Ip.c;1858;8;inlining to
+Callgraph clone;Adc_Sar_GetResolution;10;../RTD/src/Adc_Sar_Ip.c;394;21;Adc_Sar_GetMaskedResult;11;../RTD/src/Adc_Sar_Ip.c;415;22;inlining to
+Callgraph clone;Adc_CheckAndCallAllChannelNotification;21;../RTD/src/Adc_Sar_Ip.c;1079;20;Adc_Sar_Ip_IRQHandler;23;../RTD/src/Adc_Sar_Ip.c;1231;6;inlining to
+Callgraph clone;Adc_Sar_EnableHighSpeed;2;../RTD/include/Adc_Sar_Ip_HwAccess.h;150;20;Adc_Sar_Ip_SetClockMode;46;../RTD/src/Adc_Sar_Ip.c;2663;23;inlining to
+Callgraph clone;Adc_Sar_GetMsrFlags;12;../RTD/src/Adc_Sar_Ip.c;465;22;Adc_Sar_Ip_GetStatusFlags;34;../RTD/src/Adc_Sar_Ip.c;1858;8;inlining to
+Callgraph clone;Adc_Sar_EnableHighSpeed;2;../RTD/include/Adc_Sar_Ip_HwAccess.h;150;20;Adc_Sar_Ip_Init;27;../RTD/src/Adc_Sar_Ip.c;1351;23;inlining to
+Callgraph clone;Adc_Sar_CheckAndCallNotification;20;../RTD/src/Adc_Sar_Ip.c;972;20;Adc_Sar_Ip_IRQHandler;23;../RTD/src/Adc_Sar_Ip.c;1231;6;inlining to
+Callgraph clone;Adc_Sar_CheckSelfTestProgress;17;../RTD/src/Adc_Sar_Ip.c;755;37;Adc_Sar_Ip_SelfTest;36;../RTD/src/Adc_Sar_Ip.c;1923;23;inlining to
+Callgraph clone;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22;Adc_Sar_Ip_Init;27;../RTD/src/Adc_Sar_Ip.c;1351;23;inlining to
+Callgraph clone;Adc_Sar_ResetWdog;19;../RTD/src/Adc_Sar_Ip.c;910;13;Adc_Sar_Ip_Deinit;28;../RTD/src/Adc_Sar_Ip.c;1517;23;inlining to
+Callgraph clone;Adc_Sar_ConfigChannels;16;../RTD/src/Adc_Sar_Ip.c;675;20;Adc_Sar_Ip_Init;27;../RTD/src/Adc_Sar_Ip.c;1351;23;inlining to
+Callgraph clone;Adc_Sar_Ip_SetPresamplingSource.part.0;147;../RTD/src/Adc_Sar_Ip.c;2863;6;Adc_Sar_Ip_SetPresamplingSource;51;../RTD/src/Adc_Sar_Ip.c;2863;6;inlining to
+Callgraph removal;Adc_Sar_GetResolution;10;../RTD/src/Adc_Sar_Ip.c;394;21
+Callgraph removal;Adc_Sar_CheckAndCallNotification;20;../RTD/src/Adc_Sar_Ip.c;972;20
+Callgraph removal;Adc_CheckAndCallAllChannelNotification;21;../RTD/src/Adc_Sar_Ip.c;1079;20
+Callgraph removal;Adc_Sar_GetIsrFlags;13;../RTD/src/Adc_Sar_Ip.c;498;22
+Callgraph removal;Adc_Sar_GetMsrFlags;12;../RTD/src/Adc_Sar_Ip.c;465;22
+Callgraph removal;Adc_Sar_CheckSelfTestProgress;17;../RTD/src/Adc_Sar_Ip.c;755;37
+Callgraph removal;Adc_Sar_Ip_SetPresamplingSource.part.0;147;../RTD/src/Adc_Sar_Ip.c;2863;6
+Callgraph removal;Adc_Sar_CollectMcrMasks;15;../RTD/src/Adc_Sar_Ip.c;561;22
+Callgraph removal;Adc_Sar_EnableHighSpeed;2;../RTD/include/Adc_Sar_Ip_HwAccess.h;150;20
+Callgraph removal;Adc_Sar_ConfigChannels;16;../RTD/src/Adc_Sar_Ip.c;675;20
+Callgraph removal;Adc_Sar_ResetWdog;19;../RTD/src/Adc_Sar_Ip.c;910;13

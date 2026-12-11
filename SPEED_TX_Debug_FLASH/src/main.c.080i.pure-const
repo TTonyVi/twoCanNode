@@ -1,0 +1,208 @@
+
+
+ local analysis of main/1
+   scanning: _1 = EcuInit_Init ();
+  scanning: if (_1 != 0)
+  scanning: TimeBase_Init ();
+  scanning: SpeedSensorApp_Init ();
+  scanning: SpeedSensorApp_MainFunction ();
+;; 3 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 6 3 7 4 5 8
+;;
+;; Loop 2
+;;  header 3, latch 7
+;;  depth 1, outer 0
+;;  nodes: 3 7
+;;
+;; Loop 1
+;;  header 5, latch 8
+;;  depth 1, outer 0
+;;  nodes: 5 8
+;; 2 succs { 6 4 }
+;; 6 succs { 3 }
+;; 3 succs { 7 }
+;; 7 succs { 3 }
+;; 4 succs { 5 }
+;; 5 succs { 8 }
+;; 8 succs { 5 }
+    cannot prove finiteness of loop 2
+Function is locally looping.
+Function is locally const.
+callgraph:
+
+SpeedSensorApp_MainFunction/5 (SpeedSensorApp_MainFunction) @05e3a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (528857910 (estimated locally),33.33 per call) 
+  Calls: 
+SpeedSensorApp_Init/4 (SpeedSensorApp_Init) @05e3a8c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+TimeBase_Init/3 (TimeBase_Init) @05e3a7e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+EcuInit_Init/2 (EcuInit_Init) @05e3a700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (15867325 (estimated locally),1.00 per call) 
+  Calls: 
+main/1 (main) @05e3a2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @044f39d8
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:15867325 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: SpeedSensorApp_MainFunction/5 (528857910 (estimated locally),33.33 per call) SpeedSensorApp_Init/4 (5236217 (estimated locally),0.33 per call) TimeBase_Init/3 (5236217 (estimated locally),0.33 per call) EcuInit_Init/2 (15867325 (estimated locally),1.00 per call) 
+
+
+ ordered call graph: reduced for nothrow
+main/1 (main) @05e3a2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @044f39d8
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:15867325 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: SpeedSensorApp_MainFunction/5 (528857910 (estimated locally),33.33 per call) SpeedSensorApp_Init/4 (5236217 (estimated locally),0.33 per call) TimeBase_Init/3 (5236217 (estimated locally),0.33 per call) EcuInit_Init/2 (15867325 (estimated locally),1.00 per call) 
+
+
+
+MALLOC LATTICE Initial:
+main/1: malloc_bottom
+
+
+MALLOC LATTICE after propagation:
+main/1: malloc_bottom
+callgraph:
+
+SpeedSensorApp_MainFunction/5 (SpeedSensorApp_MainFunction) @05e3a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (528857910 (estimated locally),33.33 per call) 
+  Calls: 
+SpeedSensorApp_Init/4 (SpeedSensorApp_Init) @05e3a8c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+TimeBase_Init/3 (TimeBase_Init) @05e3a7e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (5236217 (estimated locally),0.33 per call) 
+  Calls: 
+EcuInit_Init/2 (EcuInit_Init) @05e3a700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: main/1 (15867325 (estimated locally),1.00 per call) 
+  Calls: 
+main/1 (main) @05e3a2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @044f3998
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:15867325 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: SpeedSensorApp_MainFunction/5 (528857910 (estimated locally),33.33 per call) SpeedSensorApp_Init/4 (5236217 (estimated locally),0.33 per call) TimeBase_Init/3 (5236217 (estimated locally),0.33 per call) EcuInit_Init/2 (15867325 (estimated locally),1.00 per call) 
+
+
+ ordered call graph: reduced
+main/1 (main) @05e3a2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @044f3998
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:15867325 (estimated locally) body only_called_at_startup executed_once optimize_size
+  Called by: 
+  Calls: SpeedSensorApp_MainFunction/5 (528857910 (estimated locally),33.33 per call) SpeedSensorApp_Init/4 (5236217 (estimated locally),0.33 per call) TimeBase_Init/3 (5236217 (estimated locally),0.33 per call) EcuInit_Init/2 (15867325 (estimated locally),1.00 per call) 
+
+Function found to be looping pure: main/1
+Declaration updated to be looping pure: main/1
+main ()
+{
+  unsigned char _1;
+
+  <bb 2> [local count: 15867325]:
+  # DEBUG BEGIN_STMT
+  _1 = EcuInit_Init ();
+  if (_1 != 0)
+    goto <bb 6>; [67.00%]
+  else
+    goto <bb 4>; [33.00%]
+
+  <bb 6> [local count: 10631108]:
+
+  <bb 3> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+
+  <bb 7> [local count: 1073741824]:
+  goto <bb 3>; [100.00%]
+
+  <bb 4> [local count: 5236217]:
+  # DEBUG BEGIN_STMT
+  TimeBase_Init ();
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Init ();
+
+  <bb 5> [local count: 528857910]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_MainFunction ();
+  # DEBUG BEGIN_STMT
+
+  <bb 8> [local count: 528857910]:
+  goto <bb 5>; [100.00%]
+
+}
+
+

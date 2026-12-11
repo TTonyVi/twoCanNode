@@ -1,0 +1,5 @@
+../src/service/SpeedSignalService.c:19:6:SpeedSignalService_Init	8	static
+../src/service/SpeedSignalService.c:31:6:SpeedSignalService_AddSample	8	static
+../src/service/SpeedSignalService.c:43:8:SpeedSignalService_GetFilteredRaw	0	static
+../src/service/SpeedSignalService.c:53:8:SpeedSignalService_RawToSpeedX10	0	static
+../src/service/SpeedSignalService.c:77:8:SpeedSignalService_GetSpeedX10	8	static

@@ -1,0 +1,10 @@
+../RTD/src/Mcu_Ipw.c:653:6:Mcu_Ipw_ClockNotificationsCallback	0	static
+../RTD/src/Mcu_Ipw.c:337:6:Mcu_Ipw_Init	8	static
+../RTD/src/Mcu_Ipw.c:425:6:Mcu_Ipw_InitClock	0	static
+../RTD/src/Mcu_Ipw.c:443:6:Mcu_Ipw_DistributePllClock	0	static
+../RTD/src/Mcu_Ipw.c:465:19:Mcu_Ipw_GetPllStatus	8	static
+../RTD/src/Mcu_Ipw.c:526:6:Mcu_Ipw_SetMode	0	static
+../RTD/src/Mcu_Ipw.c:569:15:Mcu_Ipw_GetResetReason	0	static
+../RTD/src/Mcu_Ipw.c:590:18:Mcu_Ipw_GetResetRawValue	0	static
+../RTD/src/Mcu_Ipw.c:645:6:Mcu_Ipw_DisableCmu	0	static
+../RTD/src/Mcu_Ipw.c:836:6:Mcu_Ipw_SleepOnExit	0	static

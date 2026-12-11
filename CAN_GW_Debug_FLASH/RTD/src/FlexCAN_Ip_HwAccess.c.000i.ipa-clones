@@ -1,0 +1,32 @@
+Callgraph clone;FlexCAN_ComputePayloadSize;51;../RTD/src/FlexCAN_Ip_HwAccess.c;382;7;FlexCAN_ComputePayloadSize.part.0;108;../RTD/src/FlexCAN_Ip_HwAccess.c;382;7;part
+Callgraph clone;FlexCAN_IsFDEnabled;26;../RTD/include/FlexCAN_Ip_HwAccess.h;1209;23;FlexCAN_SetPayloadSize;61;../RTD/src/FlexCAN_Ip_HwAccess.c;873;6;inlining to
+Callgraph removal;FlexCAN_IsFDEnabled;26;../RTD/include/FlexCAN_Ip_HwAccess.h;1209;23
+Callgraph clone;FlexCAN_SetSelfReception;25;../RTD/include/FlexCAN_Ip_HwAccess.h;1198;20;FlexCAN_SetOperationMode;74;../RTD/src/FlexCAN_Ip_HwAccess.c;1640;6;inlining to
+Callgraph removal;FlexCAN_SetSelfReception;25;../RTD/include/FlexCAN_Ip_HwAccess.h;1198;20
+Callgraph clone;FlexCAN_SetEdgeFilter;34;../RTD/include/FlexCAN_Ip_HwAccess.h;1325;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetEdgeFilter;34;../RTD/include/FlexCAN_Ip_HwAccess.h;1325;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetRemoteReqStore;32;../RTD/include/FlexCAN_Ip_HwAccess.h;1304;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetRemoteReqStore;32;../RTD/include/FlexCAN_Ip_HwAccess.h;1304;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetBusOffAutorecovery;33;../RTD/include/FlexCAN_Ip_HwAccess.h;1314;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetBusOffAutorecovery;33;../RTD/include/FlexCAN_Ip_HwAccess.h;1314;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_CanBitSampling;35;../RTD/include/FlexCAN_Ip_HwAccess.h;1336;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_CanBitSampling;35;../RTD/include/FlexCAN_Ip_HwAccess.h;1336;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetProtocolException;31;../RTD/include/FlexCAN_Ip_HwAccess.h;1292;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetProtocolException;31;../RTD/include/FlexCAN_Ip_HwAccess.h;1292;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetEntireFrameArbitrationFieldComparison;30;../RTD/include/FlexCAN_Ip_HwAccess.h;1281;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetEntireFrameArbitrationFieldComparison;30;../RTD/include/FlexCAN_Ip_HwAccess.h;1281;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetIsoCan;29;../RTD/include/FlexCAN_Ip_HwAccess.h;1268;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph clone;FlexCAN_SetIsoCan;29;../RTD/include/FlexCAN_Ip_HwAccess.h;1268;20;FlexCAN_ConfigCtrlOptions;82;../RTD/src/FlexCAN_Ip_HwAccess.c;2433;6;inlining to
+Callgraph removal;FlexCAN_SetIsoCan;29;../RTD/include/FlexCAN_Ip_HwAccess.h;1268;20
+Callgraph removal;FlexCAN_SetEntireFrameArbitrationFieldComparison;30;../RTD/include/FlexCAN_Ip_HwAccess.h;1281;20
+Callgraph removal;FlexCAN_SetProtocolException;31;../RTD/include/FlexCAN_Ip_HwAccess.h;1292;20
+Callgraph removal;FlexCAN_CanBitSampling;35;../RTD/include/FlexCAN_Ip_HwAccess.h;1336;20
+Callgraph removal;FlexCAN_SetBusOffAutorecovery;33;../RTD/include/FlexCAN_Ip_HwAccess.h;1314;20
+Callgraph removal;FlexCAN_SetRemoteReqStore;32;../RTD/include/FlexCAN_Ip_HwAccess.h;1304;20
+Callgraph removal;FlexCAN_SetEdgeFilter;34;../RTD/include/FlexCAN_Ip_HwAccess.h;1325;20
+Callgraph clone;FlexCAN_ComputeDLCValue;49;../RTD/src/FlexCAN_Ip_HwAccess.c;246;14;FlexCAN_SetTxMsgBuff;72;../RTD/src/FlexCAN_Ip_HwAccess.c;1447;6;inlining to
+Callgraph clone;FlexCAN_ComputePayloadSize.part.0;108;../RTD/src/FlexCAN_Ip_HwAccess.c;382;7;FlexCAN_ComputePayloadSize;51;../RTD/src/FlexCAN_Ip_HwAccess.c;382;7;inlining to
+Callgraph clone;FlexCAN_ClearRAM;50;../RTD/src/FlexCAN_Ip_HwAccess.c;291;13;FlexCAN_Init;59;../RTD/src/FlexCAN_Ip_HwAccess.c;719;23;inlining to
+Callgraph removal;FlexCAN_ComputePayloadSize.part.0;108;../RTD/src/FlexCAN_Ip_HwAccess.c;382;7
+Callgraph removal;FlexCAN_ClearRAM;50;../RTD/src/FlexCAN_Ip_HwAccess.c;291;13
+Callgraph removal;FlexCAN_ComputeDLCValue;49;../RTD/src/FlexCAN_Ip_HwAccess.c;246;14

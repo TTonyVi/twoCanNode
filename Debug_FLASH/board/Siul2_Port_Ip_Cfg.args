@@ -9,9 +9,9 @@
 -DCPU_S32K344
 -DCPU_CORTEX_M7
 -I../RTD/include
--IC:/NXP/workspace/check/generate/include
--IC:/NXP/workspace/check/RTD/include
--I"C:/NXP/workspace/check/board"
+-IC:/NXP/workspace/twoCanNode/generate/include
+-IC:/NXP/workspace/twoCanNode/RTD/include
+-I"C:/NXP/workspace/twoCanNode/board"
 -I"C:/NXP/S32DS.3.4/S32DS/software/PlatformSDK_S32K3_2022_03/SW32K3_RTD_4_4_2_0_0_D2203/Base_TS_T40D34M20I0R0/header"
 -I"C:/NXP/S32DS.3.4/S32DS/software/PlatformSDK_S32K3_2022_03/SW32K3_RTD_4_4_2_0_0_D2203/Base_TS_T40D34M20I0R0/include"
 -I"C:/NXP/S32DS.3.4/S32DS/software/PlatformSDK_S32K3_2022_03/SW32K3_RTD_4_4_2_0_0_D2203/Platform_TS_T40D34M20I0R0/include"

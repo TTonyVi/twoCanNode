@@ -248,7 +248,7 @@ extern "C"{
 /**
 *   @brief      Number Of HardwareObject Config
 */
-#define CAN_HWOBJECT_CONFIG_COUNT    ((Can_HwHandleType)1U)
+#define CAN_HWOBJECT_CONFIG_COUNT    ((Can_HwHandleType)2U)
 
 /**
 *   @brief      Symbolic Name generated for Can Controller
@@ -258,6 +258,7 @@ extern "C"{
 *   @brief      Symbolic Name generated for Can HardwareObject
 */
 #define CanHardwareObject_0    ((Can_HwHandleType)0U)
+#define CanHardwareObject_1    ((Can_HwHandleType)1U)
 /**
 *   @brief      Enable/Disable support  Can_CheckWakeup API
 */

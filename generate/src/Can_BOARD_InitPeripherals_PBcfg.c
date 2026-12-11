@@ -175,9 +175,10 @@ extern "C"{
 /**
 *   @brief  Hardware Buffer Address of CanController_0
 */
-static const uint32 Can_au32HwBufferAddr_Ctrl0[1U] =
+static const uint32 Can_au32HwBufferAddr_Ctrl0[2U] =
 {
-    (FLEXCAN_0_BASE + (uint32)0x80U)
+    (FLEXCAN_0_BASE + (uint32)0x80U),
+    (FLEXCAN_0_BASE + (uint32)0x90U)
 };
 
 /**
@@ -185,8 +186,8 @@ static const uint32 Can_au32HwBufferAddr_Ctrl0[1U] =
 */
 static const Can_HwFilterType Can_aHwFilter_Object0=
 {
-    (uint32)0x0U,
-    (uint32)0xc0000000U
+    (uint32)0x100U,
+    (uint32)0xdffc0000U
 };
 
 #define CAN_STOP_SEC_CONFIG_DATA_32
@@ -212,6 +213,7 @@ static const uint8 Can_aCtrlOffsetToCtrlIDMap[CAN_HWCONTROLLER_SUPPORT]=
 */
 static const uint8 Can_aHwObjIDToCtrlIDMap[CAN_HWOBJECT_CONFIG_COUNT]=
 {
+    (uint8)0U,
     (uint8)0U
 };
 
@@ -236,7 +238,7 @@ static const Can_HwObjectConfigType Can_aHwObjectConfig[CAN_HWOBJECT_CONFIG_COUN
         /* Hardware Object handle type */
         CAN_RECEIVE,
         /* ID Message type */
-        CAN_EXTENDED,
+        CAN_STANDARD,
         /* Object uses polling */
         (boolean)FALSE,
         /* Object enable trigger transmit */
@@ -259,6 +261,37 @@ static const Can_HwObjectConfigType Can_aHwObjectConfig[CAN_HWOBJECT_CONFIG_COUN
         (uint8)0U,
         /* Message buffer address */
         &Can_au32HwBufferAddr_Ctrl0[0U]
+    },
+    /* CanHardwareObject_1 of CanController_0 */
+    {
+        /* Hardware Object ID */
+        (Can_HwHandleType)1U,
+        /* Hardware Object handle type */
+        CAN_TRANSMIT,
+        /* ID Message type */
+        CAN_STANDARD,
+        /* Object uses polling */
+        (boolean)FALSE,
+        /* Object enable trigger transmit */
+        (boolean)FALSE,
+        /* Number of Hw Object used in one Hoh */
+        (uint8)1U,
+        /* MainFunction RW period reference */
+        (uint8)0xFFU,
+        /* Data Payload length */
+        (uint8)8U,
+        /* Padding value */
+        (uint8)0U,
+        /* Hardware Filter Count */
+        (uint8)0U,
+        /* Hw Filter Config */
+        NULL_PTR,
+        /* Message Buffer is Type */
+        CAN_TX_NORMAL,
+        /* Buffer Index in Message buffer ram */
+        (uint8)1U,
+        /* Message buffer address */
+        &Can_au32HwBufferAddr_Ctrl0[1U]
     }
 };
 
@@ -280,9 +313,9 @@ static const Can_BaudrateConfigType Can_aBaudrateConfig_Ctrl0[1U]=
         {
             (uint8)4U,
             (uint8)4U,
-            (uint8)5U,
+            (uint8)4U,
             /* BaudratePrescaler -Can_u16Prescaler  */
-            (uint16)9U,
+            (uint16)19U,
         #if (CAN_DUAL_CLOCK_MODE == STD_ON)
             /* Alternative Baudrate Prescaler  Can_u16PrescalerAlternate*/
             (uint16)9U,
@@ -301,7 +334,7 @@ static const Can_BaudrateConfigType Can_aBaudrateConfig_Ctrl0[1U]=
             (uint8)0U
         },
         /* Tx Arbitration Start delay - Can_u8TxArbitrationStartDelay */
-        (uint8)12U,
+        (uint8)0U,
         /*Transmiter Delay Compensation Enable */
         (boolean)FALSE,
         /*Specifies the Transmiter Delay Compensation Offset - Can_u8TrcvDelayCompOffset */
@@ -311,9 +344,10 @@ static const Can_BaudrateConfigType Can_aBaudrateConfig_Ctrl0[1U]=
 /**
 *   @brief  HwObjects pointer structure of CanController_0
 */
-static const Can_HwObjectConfigType * const Can_apHwObject_Ctrl0[1U]=
+static const Can_HwObjectConfigType * const Can_apHwObject_Ctrl0[2U]=
 {
-    &Can_aHwObjectConfig[0U]
+    &Can_aHwObjectConfig[0U],
+    &Can_aHwObjectConfig[1U]
 };
 
 CAN_IPW_EXT
@@ -367,7 +401,7 @@ static const Can_ControllerConfigType Can_aControllerConfig[CAN_CONTROLLER_CONFI
     /* Pointer to IPW structure to IP config */
     &CanIpwHwChannelConfig_BOARD_InitPeripherals0,
     /* Hw Object reference count */
-    (uint8)1U,
+    (uint8)2U,
     /* Pointer point to Group of Hw Object that refer to Controller */
         Can_apHwObject_Ctrl0
     }

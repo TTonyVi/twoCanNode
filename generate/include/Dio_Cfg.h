@@ -225,6 +225,22 @@ extern "C" {
 * @brief          Symbolic name for the port DioPort_0.
 */
 #define DioConf_DioPort_DioPort_0  ((uint8)0x00U)
+/* ---------- DioPort_PTC_16_31 ---------- */
+
+/**
+* @brief          Symbolic name for the port DioPort_PTC_16_31.
+*/
+#define DioConf_DioPort_DioPort_PTC_16_31  ((uint8)0x05U)
+/**
+* @brief          Symbolic name for the channel CAN0_STB.
+*
+*/
+#define DioConf_DioChannel_CAN0_STB  ((uint16)0x0054U)
+/**
+* @brief          Symbolic name for the channel CAN0_EN.
+*
+*/
+#define DioConf_DioChannel_CAN0_EN  ((uint16)0x0055U)
 
 /*=================================================================================================
 *                                             ENUMS

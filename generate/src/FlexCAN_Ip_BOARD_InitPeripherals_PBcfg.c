@@ -127,7 +127,7 @@ const Flexcan_Ip_ConfigType Flexcan_aCtrlConfigPB_BOARD_InitPeripherals[1U]=
     /* Can Hardware Channel FLEXCAN_0 */
     {
         /* Number Of Message Buffer used .max_num_mb */
-        (uint8)1U,
+        (uint8)2U,
         /*Can Hw filter count* .num_id_filters */
         (Flexcan_Ip_RxFifoIdFilterNumType)0U,
         /* Legacy FIFO ENABLED .is_rx_fifo_needed */
@@ -162,8 +162,8 @@ const Flexcan_Ip_ConfigType Flexcan_aCtrlConfigPB_BOARD_InitPeripherals[1U]=
         {
             (uint8)4U, /* Prop Seg */
             (uint8)4U, /* Phase Seg 1 */
-            (uint8)5U, /* Phase Seg 2 */
-            (uint16)9U, /* Prescaller */
+            (uint8)4U, /* Phase Seg 2 */
+            (uint16)19U, /* Prescaller */
             (uint8)0U /* Resync Jump Width */
         },
         /* Values for CBT baudrate .bitrate_cbt */

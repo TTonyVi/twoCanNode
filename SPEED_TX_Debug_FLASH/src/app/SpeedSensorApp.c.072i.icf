@@ -1,0 +1,146 @@
+Dump after hash based groups
+Congruence classes: 2 with total: 2 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:      2
+Dump after WPA based types groups
+Congruence classes: 2 with total: 2 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:      2
+Worklist has been filled with: 0
+Address reference subdivision created: 0 new classes.
+Dump after callgraph-based congruence reduction
+Congruence classes: 2 with total: 2 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:      2
+Init called for 0 items (0.00%).
+Dump after full equality comparison of groups
+Congruence classes: 2 with total: 2 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:      2
+Worklist has been filled with: 0
+Address reference subdivision created: 0 new classes.
+Congruence classes: 2 with total: 2 items (in a non-singular class: 0)
+Class size histogram [number of members]: number of classes
+     1:      2
+
+Item count: 2
+Congruent classes before: 2, after: 2
+Average class size before: 1.00, after: 1.00
+Average non-singular class size: 0.00, count: 0
+Equal symbols: 0
+Totally needed symbols: 0, fraction of loaded symbols: 0.00%
+
+SpeedSensorApp_MainFunction ()
+{
+  uint32 now;
+  uint16 raw;
+  _Bool _1;
+  _Bool _2;
+  _Bool _3;
+  short unsigned int raw.1_4;
+  short unsigned int raw.2_5;
+  short unsigned int _6;
+  short unsigned int _7;
+  long unsigned int _8;
+  long unsigned int _9;
+  long unsigned int s_lastNewSampleMs.3_10;
+  long unsigned int _11;
+  _Bool _12;
+
+  <bb 2> [local count: 1073741823]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = TimeBase_PeriodElapsed (&s_lastSampleMs, 10);
+  if (_1 != 0)
+    goto <bb 3>; [33.00%]
+  else
+    goto <bb 7>; [67.00%]
+
+  <bb 3> [local count: 354334800]:
+  # DEBUG BEGIN_STMT
+  now_18 = TimeBase_GetMs ();
+  # DEBUG now => now_18
+  # DEBUG BEGIN_STMT
+  _2 = Potentiometer_MainFunction ();
+  if (_2 != 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 6>; [67.00%]
+
+  <bb 4> [local count: 116930483]:
+  _3 = Potentiometer_GetRaw (&raw);
+  if (_3 != 0)
+    goto <bb 5>; [33.00%]
+  else
+    goto <bb 6>; [67.00%]
+
+  <bb 5> [local count: 38587059]:
+  # DEBUG BEGIN_STMT
+  raw.1_4 = raw;
+  SpeedSignalService_AddSample (raw.1_4);
+  # DEBUG BEGIN_STMT
+  s_lastNewSampleMs = now_18;
+  # DEBUG BEGIN_STMT
+  raw.2_5 = raw;
+  SpeedSensorApp_Debug.adcRaw ={v} raw.2_5;
+  # DEBUG BEGIN_STMT
+  _6 = SpeedSignalService_GetFilteredRaw ();
+  SpeedSensorApp_Debug.adcFiltered ={v} _6;
+  # DEBUG BEGIN_STMT
+  _7 = SpeedSignalService_GetSpeedX10 (16383);
+  SpeedSensorApp_Debug.speedX10 ={v} _7;
+  # DEBUG BEGIN_STMT
+  _8 ={v} SpeedSensorApp_Debug.sampleCount;
+  _9 = _8 + 1;
+  SpeedSensorApp_Debug.sampleCount ={v} _9;
+
+  <bb 6> [local count: 354334800]:
+  # DEBUG BEGIN_STMT
+  s_lastNewSampleMs.3_10 = s_lastNewSampleMs;
+  _11 = now_18 - s_lastNewSampleMs.3_10;
+  _12 = _11 <= 50;
+  SpeedSensorApp_Debug.adcValid ={v} _12;
+
+  <bb 7> [local count: 1073741824]:
+  raw ={v} {CLOBBER};
+  return;
+
+}
+
+
+SpeedSensorApp_Init ()
+{
+  unsigned char _1;
+  _Bool _2;
+  long unsigned int _3;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Debug.adcRaw ={v} 0;
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Debug.adcFiltered ={v} 0;
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Debug.speedX10 ={v} 0;
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Debug.adcValid ={v} 0;
+  # DEBUG BEGIN_STMT
+  SpeedSensorApp_Debug.sampleCount ={v} 0;
+  # DEBUG BEGIN_STMT
+  _1 = Potentiometer_Init ();
+  _2 = _1 == 0;
+  SpeedSensorApp_Debug.adcCalibOk ={v} _2;
+  # DEBUG BEGIN_STMT
+  SpeedSignalService_Init ();
+  # DEBUG BEGIN_STMT
+  CanCommunication_Init ();
+  # DEBUG BEGIN_STMT
+  _3 = TimeBase_GetMs ();
+  s_lastSampleMs = _3;
+  # DEBUG BEGIN_STMT
+  s_lastNewSampleMs = _3;
+  return;
+
+}
+
+

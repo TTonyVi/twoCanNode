@@ -1,0 +1,8 @@
+Callgraph clone;System_Ip_ClearWriteAbortFlagPrivileged;3;../RTD/src/System_Ip.c;169;20;System_Ip_ClearWriteAbortFlag;7;../RTD/src/System_Ip.c;246;6;inlining to
+Callgraph removal;System_Ip_ClearWriteAbortFlagPrivileged;3;../RTD/src/System_Ip.c;169;20
+Callgraph clone;System_Ip_GetPlatformRevisionPrivileged;4;../RTD/src/System_Ip.c;181;22;System_Ip_GetPlatformRevision;8;../RTD/src/System_Ip.c;265;8;inlining to
+Callgraph removal;System_Ip_GetPlatformRevisionPrivileged;4;../RTD/src/System_Ip.c;181;22
+Callgraph clone;System_Ip_SetAhbSlavePriorityPrivileged;1;../RTD/src/System_Ip.c;121;21;System_Ip_SetAhbSlavePriority;5;../RTD/src/System_Ip.c;206;7;inlining to
+Callgraph clone;System_Ip_ConfigIrqPrivileged;2;../RTD/src/System_Ip.c;139;20;System_Ip_ConfigIrq;6;../RTD/src/System_Ip.c;227;6;inlining to
+Callgraph removal;System_Ip_SetAhbSlavePriorityPrivileged;1;../RTD/src/System_Ip.c;121;21
+Callgraph removal;System_Ip_ConfigIrqPrivileged;2;../RTD/src/System_Ip.c;139;20

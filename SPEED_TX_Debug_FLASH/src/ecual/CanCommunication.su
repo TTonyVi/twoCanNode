@@ -1,0 +1,8 @@
+../src/ecual/CanCommunication.c:33:16:CanCommunication_Init	8	static
+../src/ecual/CanCommunication.c:48:16:CanCommunication_Send	40	static
+../src/ecual/CanCommunication.c:74:9:CanCommunication_GetRxFrame	16	static
+../src/ecual/CanCommunication.c:100:9:CanCommunication_IsBusOff	0	static
+../src/ecual/CanCommunication.c:108:6:CanIf_RxIndication	16	static
+../src/ecual/CanCommunication.c:128:6:CanIf_TxConfirmation	0	static
+../src/ecual/CanCommunication.c:133:6:CanIf_ControllerBusOff	0	static
+../src/ecual/CanCommunication.c:139:6:CanIf_ControllerModeIndication	0	static

@@ -1,0 +1,4 @@
+../RTD/src/System_Ip.c:206:7:System_Ip_SetAhbSlavePriority	0	static
+../RTD/src/System_Ip.c:227:6:System_Ip_ConfigIrq	8	static
+../RTD/src/System_Ip.c:246:6:System_Ip_ClearWriteAbortFlag	0	static
+../RTD/src/System_Ip.c:265:8:System_Ip_GetPlatformRevision	0	static

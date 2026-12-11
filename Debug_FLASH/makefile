@@ -8,6 +8,9 @@ RM := rm -rf
 
 # All of the sources participating in the build are defined here
 -include sources.mk
+-include src/service/subdir.mk
+-include src/ecual/subdir.mk
+-include src/app/subdir.mk
 -include src/subdir.mk
 -include generate/src/subdir.mk
 -include board/subdir.mk
@@ -26,23 +29,23 @@ endif
 
 # Add inputs and outputs from these tool invocations to the build variables 
 SECONDARY_SIZE += \
-check.siz \
+twoCanNode.siz \
 
 
 # All Target
-all: check.elf secondary-outputs
+all: twoCanNode.elf secondary-outputs
 
 # Tool invocations
-check.elf: $(OBJS) C:/NXP/workspace/check/Project_Settings/Linker_Files/linker_flash_s32k344.ld $(USER_OBJS)
+twoCanNode.elf: $(OBJS) C:/NXP/workspace/twoCanNode/Project_Settings/Linker_Files/linker_flash_s32k344.ld $(USER_OBJS)
 	@echo 'Building target: $@'
 	@echo 'Invoking: Standard S32DS C Linker'
-	arm-none-eabi-gcc -o "check.elf" "@check.args"  $(USER_OBJS)
+	arm-none-eabi-gcc -o "twoCanNode.elf" "@twoCanNode.args"  $(USER_OBJS)
 	@echo 'Finished building target: $@'
 	@echo ' '
 
-check.siz: check.elf
+twoCanNode.siz: twoCanNode.elf
 	@echo 'Invoking: Standard S32DS Print Size'
-	arm-none-eabi-size --format=berkeley check.elf
+	arm-none-eabi-size --format=berkeley twoCanNode.elf
 	@echo 'Finished building: $@'
 	@echo ' '
 

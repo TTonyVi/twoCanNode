@@ -1,0 +1,2 @@
+../src/app/CanGatewayApp.c:14:6:CanGatewayApp_Init	0	static
+../src/app/CanGatewayApp.c:20:6:CanGatewayApp_MainFunction	0	static

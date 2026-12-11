@@ -1,0 +1,741 @@
+Trivially needed symbols: Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_au32BaseAdresses/1
+
+
+Initial Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @01981040
+  References: Siul2_Dio_Ip_au32BaseAdresses/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 Siul2_Dio_Ip_Rev_Bit_16/2 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06223000
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061abb60
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061ab620
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061ab0e0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061abd20
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061aba80
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061ab7e0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @061ab540
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 DevAssert/0 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061ab7e0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: public
+  Aux: @061ab2a0
+  References: 
+  Referring: Siul2_Dio_Ip_MaskedWritePins/11 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061ab540
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: public
+  References: Siul2_Dio_Ip_au32BaseAdresses/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 Siul2_Dio_Ip_Rev_Bit_16/2 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 DevAssert/0 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Siul2_Dio_Ip_MaskedWritePins/11 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+
+
+Initial Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: public
+  References: Siul2_Dio_Ip_au32BaseAdresses/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 Siul2_Dio_Ip_Rev_Bit_16/2 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 DevAssert/0 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Siul2_Dio_Ip_MaskedWritePins/11 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: public
+  References: Siul2_Dio_Ip_au32BaseAdresses/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 Siul2_Dio_Ip_Rev_Bit_16/2 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 DevAssert/0 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 DevAssert/0 DevAssert/0 DevAssert/0 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_MaskedWritePins/11 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Siul2_Dio_Ip_MaskedWritePins/11 (read) 
+  Availability: not-ready
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPin/10 Siul2_Dio_Ip_ReadPins/9 Siul2_Dio_Ip_TogglePins/8 Siul2_Dio_Ip_ClearPins/7 Siul2_Dio_Ip_SetPins/6 Siul2_Dio_Ip_GetPinsOutput/5 Siul2_Dio_Ip_WritePins/4 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 Siul2_Dio_Ip_WritePin/3 
+  Calls: 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Siul2_Dio_Ip_WritePin/3 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Siul2_Dio_Ip_au32BaseAdresses/1 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Siul2_Dio_Ip_Rev_Bit_16/2 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (1073741824 (estimated locally),1.00 per call) SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) DevAssert/0 (1073741824 (estimated locally),1.00 per call) 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:119292720 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Siul2_Dio_Ip_MaskedWritePins/11 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_MaskedWritePins/11 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ReadPin/10 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ReadPins/9 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_TogglePins/8 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ClearPins/7 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_SetPins/6 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_GetPinsOutput/5 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_WritePins/4 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Siul2_Dio_Ip_MaskedWritePins/11 (read) 
+  Availability: available
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:21262216 (estimated locally) body local optimize_size
+  Called by: Siul2_Dio_Ip_ReadPin/10 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ReadPin/10 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ReadPins/9 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_TogglePins/8 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_ClearPins/7 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_SetPins/6 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_GetPinsOutput/5 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_WritePins/4 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_WritePin/3 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_WritePin/3 (1073741824 (estimated locally),1.00 per call) Siul2_Dio_Ip_WritePin/3 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Materializing clones
+Materialization Call site updates done.
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Trivially needed variables: Siul2_Dio_Ip_au32BaseAdresses/1
+Removing variables:
+
+Final Symbol table:
+
+SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01/13 (SchM_Exit_Dio_DIO_EXCLUSIVE_AREA_01) @06223540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01/12 (SchM_Enter_Dio_DIO_EXCLUSIVE_AREA_01) @06223460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_MaskedWritePins/11 (Siul2_Dio_Ip_MaskedWritePins) @06223000
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_ReadPin/10 (Siul2_Dio_Ip_ReadPin) @061abb60
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_ReadPins/9 (Siul2_Dio_Ip_ReadPins) @061ab620
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_TogglePins/8 (Siul2_Dio_Ip_TogglePins) @061ab0e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_ClearPins/7 (Siul2_Dio_Ip_ClearPins) @061abd20
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_SetPins/6 (Siul2_Dio_Ip_SetPins) @061aba80
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_GetPinsOutput/5 (Siul2_Dio_Ip_GetPinsOutput) @061ab7e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_WritePins/4 (Siul2_Dio_Ip_WritePins) @061ab540
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_WritePin/3 (Siul2_Dio_Ip_WritePin) @061ab2a0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_Rev_Bit_16/2 (Siul2_Dio_Ip_Rev_Bit_16) @061ab000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly asm_written
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:119292720 (estimated locally) local nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Siul2_Dio_Ip_au32BaseAdresses/1 (Siul2_Dio_Ip_au32BaseAdresses) @061a6750
+  Type: variable definition analyzed
+  Visibility: externally_visible asm_written public
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags: initialized
+DevAssert/0 (DevAssert) @05e9bc40
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly asm_written
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:21262216 (estimated locally) local optimize_size
+  Called by: 
+  Calls: 

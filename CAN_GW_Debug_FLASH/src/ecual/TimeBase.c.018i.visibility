@@ -1,0 +1,211 @@
+
+Marking local functions:
+
+
+Marking externally visible functions: TimeBase_PeriodElapsed/6 TimeBase_GetMs/5 TimeBase_Init/4
+
+
+Marking externally visible variables:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+OsIf_GetElapsed/9 (OsIf_GetElapsed) @05fc89a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: TimeBase_GetMs/5 
+  Calls: 
+OsIf_GetCounter/8 (OsIf_GetCounter) @05fc8700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: TimeBase_Init/4 
+  Calls: 
+OsIf_MicrosToTicks/7 (OsIf_MicrosToTicks) @05fc8620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: TimeBase_Init/4 
+  Calls: 
+TimeBase_PeriodElapsed/6 (TimeBase_PeriodElapsed) @05fc81c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: TimeBase_GetMs/5 
+TimeBase_GetMs/5 (TimeBase_GetMs) @05fb0ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: s_refTicks/0 (addr) s_pendingTicks/1 (read) s_pendingTicks/1 (write) s_pendingTicks/1 (read) s_ticksPerMs/2 (read) s_ms/3 (read) s_ms/3 (write) s_pendingTicks/1 (read) s_ticksPerMs/2 (read) s_pendingTicks/1 (write) s_ms/3 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: TimeBase_PeriodElapsed/6 
+  Calls: OsIf_GetElapsed/9 
+TimeBase_Init/4 (TimeBase_Init) @05fb0e00
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: s_ticksPerMs/2 (write) s_ticksPerMs/2 (read) s_ticksPerMs/2 (write) s_refTicks/0 (write) s_pendingTicks/1 (write) s_ms/3 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: OsIf_GetCounter/8 OsIf_MicrosToTicks/7 
+s_ms/3 (s_ms) @05fb3678
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: TimeBase_Init/4 (write) TimeBase_GetMs/5 (read) TimeBase_GetMs/5 (write) TimeBase_GetMs/5 (read) 
+  Availability: available
+  Varpool flags: initialized
+s_ticksPerMs/2 (s_ticksPerMs) @05fb35e8
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: TimeBase_Init/4 (write) TimeBase_Init/4 (read) TimeBase_Init/4 (write) TimeBase_GetMs/5 (read) TimeBase_GetMs/5 (read) 
+  Availability: available
+  Varpool flags: initialized
+s_pendingTicks/1 (s_pendingTicks) @05fb3558
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: TimeBase_Init/4 (write) TimeBase_GetMs/5 (read) TimeBase_GetMs/5 (write) TimeBase_GetMs/5 (read) TimeBase_GetMs/5 (read) TimeBase_GetMs/5 (write) 
+  Availability: available
+  Varpool flags: initialized
+s_refTicks/0 (s_refTicks) @05fb34c8
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: TimeBase_Init/4 (write) TimeBase_GetMs/5 (addr) 
+  Availability: available
+  Varpool flags: initialized
+TimeBase_PeriodElapsed (uint32 * lastMs, uint32 periodMs)
+{
+  uint32 now;
+  boolean elapsed;
+  boolean D.5747;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  elapsed = 0;
+  # DEBUG BEGIN_STMT
+  now = TimeBase_GetMs ();
+  # DEBUG BEGIN_STMT
+  if (lastMs != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 3> :
+  _1 = *lastMs;
+  _2 = now - _1;
+  if (periodMs <= _2)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _3 = *lastMs;
+  _4 = periodMs + _3;
+  *lastMs = _4;
+  # DEBUG BEGIN_STMT
+  _5 = *lastMs;
+  _6 = now - _5;
+  if (periodMs <= _6)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  *lastMs = now;
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  elapsed = 1;
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  D.5747 = elapsed;
+  return D.5747;
+
+}
+
+
+TimeBase_GetMs ()
+{
+  uint32 D.5739;
+  long unsigned int D.5738;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  D.5738 = OsIf_GetElapsed (&s_refTicks, 1);
+  s_pendingTicks.1_1 = s_pendingTicks;
+  _2 = D.5738 + s_pendingTicks.1_1;
+  s_pendingTicks = _2;
+  # DEBUG BEGIN_STMT
+  s_pendingTicks.2_3 = s_pendingTicks;
+  s_ticksPerMs.3_4 = s_ticksPerMs;
+  _5 = s_pendingTicks.2_3 / s_ticksPerMs.3_4;
+  s_ms.4_6 = s_ms;
+  _7 = _5 + s_ms.4_6;
+  s_ms = _7;
+  # DEBUG BEGIN_STMT
+  s_pendingTicks.5_8 = s_pendingTicks;
+  s_ticksPerMs.6_9 = s_ticksPerMs;
+  _10 = s_pendingTicks.5_8 % s_ticksPerMs.6_9;
+  s_pendingTicks = _10;
+  # DEBUG BEGIN_STMT
+  D.5739 = s_ms;
+  return D.5739;
+
+}
+
+
+TimeBase_Init ()
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = OsIf_MicrosToTicks (1000, 1);
+  s_ticksPerMs = _1;
+  # DEBUG BEGIN_STMT
+  s_ticksPerMs.0_2 = s_ticksPerMs;
+  if (s_ticksPerMs.0_2 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  s_ticksPerMs = 1;
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _3 = OsIf_GetCounter (1);
+  s_refTicks = _3;
+  # DEBUG BEGIN_STMT
+  s_pendingTicks = 0;
+  # DEBUG BEGIN_STMT
+  s_ms = 0;
+  return;
+
+}
+
+

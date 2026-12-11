@@ -1,0 +1,8 @@
+Callgraph clone;Gpt_ConvertChannelIndexToChannel;5;../RTD/src/Gpt.c;1042;31;Gpt_ConvertChannelIndexToChannel.constprop.0;18;../RTD/src/Gpt.c;1042;31;constprop
+Callgraph clone;Gpt_ValidateChannelStatus;4;../RTD/src/Gpt.c;591;30;Gpt_ValidateChannelStatus.constprop.0;19;../RTD/src/Gpt.c;591;30;constprop
+Callgraph clone;Gpt_ConvertChannelIndexToChannel.constprop.0;18;../RTD/src/Gpt.c;1042;31;Gpt_Init;6;../RTD/src/Gpt.c;1256;6;inlining to
+Callgraph clone;Gpt_ValidateChannelStatus.constprop.0;19;../RTD/src/Gpt.c;591;30;Gpt_StartTimer;7;../RTD/src/Gpt.c;1638;6;inlining to
+Callgraph removal;Gpt_ConvertChannelIndexToChannel;5;../RTD/src/Gpt.c;1042;31
+Callgraph removal;Gpt_ValidateChannelStatus;4;../RTD/src/Gpt.c;591;30
+Callgraph removal;Gpt_ConvertChannelIndexToChannel.constprop.0;18;../RTD/src/Gpt.c;1042;31
+Callgraph removal;Gpt_ValidateChannelStatus.constprop.0;19;../RTD/src/Gpt.c;591;30

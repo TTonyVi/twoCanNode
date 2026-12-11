@@ -1,0 +1,88 @@
+EcuInit_Init ()
+{
+  uint32 polls;
+  Std_ReturnType result;
+  unsigned char _1;
+  <unnamed type> _2;
+  <unnamed type> _3;
+  Std_ReturnType _23;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  result_8 = 0;
+  # DEBUG result => result_8
+  # DEBUG BEGIN_STMT
+  polls_9 = 0;
+  # DEBUG polls => polls_9
+  # DEBUG BEGIN_STMT
+  Mcu_Init (&Mcu_Config_BOARD_InitPeripherals);
+  # DEBUG BEGIN_STMT
+  _1 = Mcu_InitClock (0);
+  if (_1 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 9>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  polls_15 = polls_5 + 1;
+  # DEBUG polls => polls_15
+
+  <bb 4> :
+  # polls_5 = PHI <polls_9(2), polls_15(3)>
+  # DEBUG polls => polls_5
+  # DEBUG BEGIN_STMT
+  _2 = Mcu_GetPllStatus ();
+  if (_2 != 51)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  if (polls_5 <= 99999)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  _3 = Mcu_GetPllStatus ();
+  if (_3 == 51)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  Mcu_DistributePllClock ();
+  goto <bb 10>; [INV]
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  result_17 = 1;
+  # DEBUG result => result_17
+  goto <bb 10>; [INV]
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  result_13 = 1;
+  # DEBUG result => result_13
+
+  <bb 10> :
+  # result_4 = PHI <result_17(8), result_13(9), result_8(7)>
+  # DEBUG result => result_4
+  # DEBUG BEGIN_STMT
+  Mcu_SetMode (0);
+  # DEBUG BEGIN_STMT
+  Port_Init (0B);
+  # DEBUG BEGIN_STMT
+  Platform_Init (0B);
+  # DEBUG BEGIN_STMT
+  OsIf_Init (0B);
+  # DEBUG BEGIN_STMT
+  _23 = result_4;
+  return _23;
+
+}
+
+

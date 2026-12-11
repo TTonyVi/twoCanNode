@@ -1,0 +1,6 @@
+../RTD/src/Power_Ip_MC_ME.c:227:20:Power_Ip_MC_ME_WriteControlKeys	0	static
+../RTD/src/Power_Ip_MC_ME.c:329:13:Power_Ip_MC_ME_ConfigurePartitionClock	32	static
+../RTD/src/Power_Ip_MC_ME.c:535:6:Power_Ip_MC_ME_ConfigCoreCOFBClock	64	static
+../RTD/src/Power_Ip_MC_ME.c:580:6:Power_Ip_MC_ME_EnablePartitionClock	16	static
+../RTD/src/Power_Ip_MC_ME.c:613:6:Power_Ip_MC_ME_DisablePartitionClock	16	static
+../RTD/src/Power_Ip_MC_ME.c:644:6:Power_Ip_MC_ME_SocTriggerResetEvent	0	static

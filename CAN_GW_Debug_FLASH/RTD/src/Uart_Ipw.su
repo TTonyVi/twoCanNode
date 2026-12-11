@@ -1,0 +1,14 @@
+../RTD/src/Uart_Ipw.c:221:6:Uart_Ipw_Init	0	static
+../RTD/src/Uart_Ipw.c:259:6:Uart_Ipw_Deinit	16	static
+../RTD/src/Uart_Ipw.c:299:16:Uart_Ipw_SetBaudrate	8	static
+../RTD/src/Uart_Ipw.c:343:6:Uart_Ipw_GetBaudrate	0	static
+../RTD/src/Uart_Ipw.c:371:16:Uart_Ipw_AbortSendingData	8	static
+../RTD/src/Uart_Ipw.c:408:16:Uart_Ipw_AbortReceivingData	8	static
+../RTD/src/Uart_Ipw.c:443:6:Uart_Ipw_SetTxBuffer	0	static
+../RTD/src/Uart_Ipw.c:468:6:Uart_Ipw_SetRxBuffer	0	static
+../RTD/src/Uart_Ipw.c:501:16:Uart_Ipw_SyncSend	8	static
+../RTD/src/Uart_Ipw.c:569:16:Uart_Ipw_SyncReceive	8	static
+../RTD/src/Uart_Ipw.c:635:16:Uart_Ipw_AsyncReceive	8	static
+../RTD/src/Uart_Ipw.c:679:16:Uart_Ipw_AsyncSend	8	static
+../RTD/src/Uart_Ipw.c:728:17:Uart_Ipw_GetTransmitStatus	8	static
+../RTD/src/Uart_Ipw.c:772:17:Uart_Ipw_GetReceiveStatus	8	static

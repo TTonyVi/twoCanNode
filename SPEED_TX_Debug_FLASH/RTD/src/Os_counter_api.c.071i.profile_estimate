@@ -1,0 +1,32 @@
+Histogram:
+
+========== IPA-profile speculative targets: ==========
+
+Summary for node GetElapsedValue/1:
+
+Summary for node GetCounterValue/0:
+
+
+GetElapsedValue (CounterType ctrId, TickType * valueRef, TickType * tickRef)
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return 0;
+
+}
+
+
+GetCounterValue (CounterType ctrId, TickType * tickRef)
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return 0;
+
+}
+
+

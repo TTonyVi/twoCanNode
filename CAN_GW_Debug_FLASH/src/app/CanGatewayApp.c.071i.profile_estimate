@@ -1,0 +1,28 @@
+Histogram:
+
+========== IPA-profile speculative targets: ==========
+
+Summary for node CanGatewayApp_MainFunction/1:
+
+Summary for node CanGatewayApp_Init/0:
+
+
+CanGatewayApp_MainFunction ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+CanGatewayApp_Init ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  CanCommunication_Init ();
+  return;
+
+}
+
+

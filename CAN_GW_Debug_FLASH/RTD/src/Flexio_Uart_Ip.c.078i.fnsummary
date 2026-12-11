@@ -1,0 +1,16 @@
+Symbol table:
+
+Flexio_Uart_Ip_apUserConfig/2 (Flexio_Uart_Ip_apUserConfig) @05ff2048
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+Flexio_Uart_Ip_apStateStructure/1 (Flexio_Uart_Ip_apStateStructure) @05feff30
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

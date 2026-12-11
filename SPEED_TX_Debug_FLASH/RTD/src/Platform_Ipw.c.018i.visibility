@@ -1,0 +1,259 @@
+
+Marking local functions: Platform_Ipw_InitIntCtrl/12
+
+
+Marking externally visible functions: Platform_Ipw_InitNonCore/14 Platform_Ipw_Init/13
+
+
+Marking externally visible variables:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06d92e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06d92d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06d92b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06d92a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06d929a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06d928c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06d922a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 IntCtrl_Ip_SetTargetCores/19 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06d92000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl/12 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06d8ae00
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Platform_Ipw_Init/13 
+  Calls: IntCtrl_Ip_DisableIrq/18 IntCtrl_Ip_EnableIrq/17 IntCtrl_Ip_SetPriority/16 IntCtrl_Ip_ClearPending/15 
+Platform_Ipw_InitNonCore (const struct Platform_Ipw_NonCoreConfigType * pConfig)
+{
+  uint32 irqIdx;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = pConfig->pIntRouteConfig;
+  if (_1 != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  irqIdx = 0;
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _2 = pConfig->pIntRouteConfig;
+  _3 = _2->aIrqConfig;
+  _4 = irqIdx * 12;
+  _5 = _3 + _4;
+  _6 = _5->eIrqNumber;
+  _7 = pConfig->pIntRouteConfig;
+  _8 = _7->aIrqConfig;
+  _9 = irqIdx * 12;
+  _10 = _8 + _9;
+  _11 = _10->u8TargetCores;
+  IntCtrl_Ip_SetTargetCores (_6, _11);
+  # DEBUG BEGIN_STMT
+  _12 = pConfig->pIntRouteConfig;
+  _13 = _12->aIrqConfig;
+  _14 = irqIdx * 12;
+  _15 = _13 + _14;
+  _16 = _15->eIrqNumber;
+  _17 = pConfig->pIntRouteConfig;
+  _18 = _17->aIrqConfig;
+  _19 = irqIdx * 12;
+  _20 = _18 + _19;
+  _21 = _20->pfHandler;
+  IntCtrl_Ip_InstallHandler (_16, _21, 0B);
+  # DEBUG BEGIN_STMT
+  irqIdx = irqIdx + 1;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _22 = pConfig->pIntRouteConfig;
+  _23 = _22->u32ConfigIrqCount;
+  if (irqIdx < _23)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 6> :
+  return;
+
+}
+
+
+Platform_Ipw_Init (const struct Platform_Ipw_ConfigType * pConfig)
+{
+  Std_ReturnType ret;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  ret = 0;
+  # DEBUG BEGIN_STMT
+  _1 = pConfig->pIntCtrlConfig;
+  if (_1 != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _2 = pConfig->pIntCtrlConfig;
+  ret = Platform_Ipw_InitIntCtrl (_2);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Platform_Ipw_InitIntCtrl (const struct IntCtrl_Ip_CtrlConfigType * pIntCtrlCtrlConfig)
+{
+  uint32 irqIdx;
+  Std_ReturnType D.9222;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  irqIdx = 0;
+  goto <bb 7>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _1 = pIntCtrlCtrlConfig->aIrqConfig;
+  _2 = irqIdx * 8;
+  _3 = _1 + _2;
+  _4 = _3->eIrqNumber;
+  IntCtrl_Ip_ClearPending (_4);
+  # DEBUG BEGIN_STMT
+  _5 = pIntCtrlCtrlConfig->aIrqConfig;
+  _6 = irqIdx * 8;
+  _7 = _5 + _6;
+  _8 = _7->eIrqNumber;
+  _9 = pIntCtrlCtrlConfig->aIrqConfig;
+  _10 = irqIdx * 8;
+  _11 = _9 + _10;
+  _12 = _11->u8IrqPriority;
+  IntCtrl_Ip_SetPriority (_8, _12);
+  # DEBUG BEGIN_STMT
+  _13 = pIntCtrlCtrlConfig->aIrqConfig;
+  _14 = irqIdx * 8;
+  _15 = _13 + _14;
+  _16 = _15->bIrqEnabled;
+  if (_16 != 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _17 = pIntCtrlCtrlConfig->aIrqConfig;
+  _18 = irqIdx * 8;
+  _19 = _17 + _18;
+  _20 = _19->eIrqNumber;
+  IntCtrl_Ip_EnableIrq (_20);
+  goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _21 = pIntCtrlCtrlConfig->aIrqConfig;
+  _22 = irqIdx * 8;
+  _23 = _21 + _22;
+  _24 = _23->eIrqNumber;
+  IntCtrl_Ip_DisableIrq (_24);
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  irqIdx = irqIdx + 1;
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  _25 = pIntCtrlCtrlConfig->u32ConfigIrqCount;
+  if (irqIdx < _25)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  D.9222 = 0;
+  return D.9222;
+
+}
+
+

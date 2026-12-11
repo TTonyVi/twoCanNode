@@ -1,0 +1,311 @@
+
+Marking local functions:
+
+
+Marking externally visible functions: Power_Ip_DisableSleepOnExit/7 Power_Ip_EnableSleepOnExit/6 Power_Ip_InstallNotificationsCallback/5 Power_Ip_Init/4 Power_Ip_GetResetRawValue/3 Power_Ip_GetResetReason/2 Power_Ip_SetMode/1
+
+
+Marking externally visible variables: Power_Ip_pfReportErrorsCallback/0
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Power_Ip_CM7_DisableSleepOnExit/19 (Power_Ip_CM7_DisableSleepOnExit) @061bfa80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_DisableSleepOnExit/7 
+  Calls: 
+Power_Ip_CM7_EnableSleepOnExit/18 (Power_Ip_CM7_EnableSleepOnExit) @061bf8c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_EnableSleepOnExit/6 
+  Calls: 
+Power_Ip_DCM_GPR_GlobalPadkeepingConfig/17 (Power_Ip_DCM_GPR_GlobalPadkeepingConfig) @061bf620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_Init/4 
+  Calls: 
+Power_Ip_PMC_PowerInit/16 (Power_Ip_PMC_PowerInit) @061bf540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_Init/4 
+  Calls: 
+Power_Ip_MC_RGM_ResetInit/15 (Power_Ip_MC_RGM_ResetInit) @061bf460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_Init/4 
+  Calls: 
+Power_Ip_MC_RGM_GetResetRawValue/14 (Power_Ip_MC_RGM_GetResetRawValue) @061bf2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_GetResetRawValue/3 
+  Calls: 
+Power_Ip_MC_RGM_GetResetReason/13 (Power_Ip_MC_RGM_GetResetReason) @061bf0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_GetResetReason/2 
+  Calls: 
+Power_Ip_MC_ME_SocTriggerResetEvent/12 (Power_Ip_MC_ME_SocTriggerResetEvent) @061bd8c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_SetMode/1 
+  Calls: 
+Power_Ip_MC_ME_DisablePartitionClock/11 (Power_Ip_MC_ME_DisablePartitionClock) @061bd620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_SetMode/1 
+  Calls: 
+Power_Ip_MC_ME_ConfigCoreCOFBClock/10 (Power_Ip_MC_ME_ConfigCoreCOFBClock) @061bd380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_SetMode/1 
+  Calls: 
+Power_Ip_MC_ME_EnablePartitionClock/9 (Power_Ip_MC_ME_EnablePartitionClock) @061bd0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Power_Ip_SetMode/1 
+  Calls: 
+Power_Ip_ReportPowerErrorsEmptyCallback/8 (Power_Ip_ReportPowerErrorsEmptyCallback) @061bdb60
+  Type: function
+  Visibility: external public
+  Address is taken.
+  References: 
+  Referring: Power_Ip_pfReportErrorsCallback/0 (addr) 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Power_Ip_DisableSleepOnExit/7 (Power_Ip_DisableSleepOnExit) @061bda80
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_CM7_DisableSleepOnExit/19 
+Power_Ip_EnableSleepOnExit/6 (Power_Ip_EnableSleepOnExit) @061bd7e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_CM7_EnableSleepOnExit/18 
+Power_Ip_InstallNotificationsCallback/5 (Power_Ip_InstallNotificationsCallback) @061bd540
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Power_Ip_pfReportErrorsCallback/0 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Power_Ip_Init/4 (Power_Ip_Init) @061bd2a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_DCM_GPR_GlobalPadkeepingConfig/17 Power_Ip_PMC_PowerInit/16 Power_Ip_MC_RGM_ResetInit/15 
+Power_Ip_GetResetRawValue/3 (Power_Ip_GetResetRawValue) @061bd000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_MC_RGM_GetResetRawValue/14 
+Power_Ip_GetResetReason/2 (Power_Ip_GetResetReason) @061b2b60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_MC_RGM_GetResetReason/13 
+Power_Ip_SetMode/1 (Power_Ip_SetMode) @061b2d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_MC_ME_SocTriggerResetEvent/12 Power_Ip_MC_ME_DisablePartitionClock/11 Power_Ip_MC_ME_ConfigCoreCOFBClock/10 Power_Ip_MC_ME_EnablePartitionClock/9 
+Power_Ip_pfReportErrorsCallback/0 (Power_Ip_pfReportErrorsCallback) @061b3c18
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: Power_Ip_ReportPowerErrorsEmptyCallback/8 (addr) 
+  Referring: Power_Ip_InstallNotificationsCallback/5 (write) 
+  Availability: available
+  Varpool flags: initialized
+Power_Ip_DisableSleepOnExit ()
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_CM7_DisableSleepOnExit ();
+  return;
+
+}
+
+
+Power_Ip_EnableSleepOnExit ()
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_CM7_EnableSleepOnExit ();
+  return;
+
+}
+
+
+Power_Ip_InstallNotificationsCallback (void (*Power_Ip_ReportErrorsCallbackType) (Power_Ip_ReportErrorType, uint8) ReportErrorsCallback)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  Power_Ip_pfReportErrorsCallback = ReportErrorsCallback;
+  return;
+
+}
+
+
+Power_Ip_Init (const struct Power_Ip_HwIPsConfigType * HwIPsConfigPtr)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = HwIPsConfigPtr->McRgmConfigPtr;
+  Power_Ip_MC_RGM_ResetInit (_1);
+  # DEBUG BEGIN_STMT
+  _2 = HwIPsConfigPtr->PMCConfigPtr;
+  Power_Ip_PMC_PowerInit (_2);
+  # DEBUG BEGIN_STMT
+  Power_Ip_DCM_GPR_GlobalPadkeepingConfig (1);
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Power_Ip_GetResetRawValue ()
+{
+  Power_Ip_RawResetType ResetReason;
+  Power_Ip_RawResetType D.6160;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  ResetReason = Power_Ip_MC_RGM_GetResetRawValue ();
+  # DEBUG BEGIN_STMT
+  D.6160 = ResetReason;
+  return D.6160;
+
+}
+
+
+Power_Ip_GetResetReason ()
+{
+  Power_Ip_ResetType ResetReason;
+  Power_Ip_ResetType D.6158;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  ResetReason = 27;
+  # DEBUG BEGIN_STMT
+  ResetReason = Power_Ip_MC_RGM_GetResetReason ();
+  # DEBUG BEGIN_STMT
+  D.6158 = ResetReason;
+  return D.6158;
+
+}
+
+
+Power_Ip_SetMode (const struct Power_Ip_ModeConfigType * ModeConfigPtr)
+{
+  Power_Ip_PowerModeType PowerMode;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  PowerMode = ModeConfigPtr->PowerMode;
+  # DEBUG BEGIN_STMT
+  _1 = ModeConfigPtr->McMeModeConfigPtr;
+  Power_Ip_MC_ME_EnablePartitionClock (_1);
+  # DEBUG BEGIN_STMT
+  _2 = ModeConfigPtr->McMeModeConfigPtr;
+  Power_Ip_MC_ME_ConfigCoreCOFBClock (_2);
+  # DEBUG BEGIN_STMT
+  _3 = ModeConfigPtr->McMeModeConfigPtr;
+  Power_Ip_MC_ME_DisablePartitionClock (_3);
+  # DEBUG BEGIN_STMT
+  if (PowerMode <= 1)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_MC_ME_SocTriggerResetEvent (PowerMode);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+

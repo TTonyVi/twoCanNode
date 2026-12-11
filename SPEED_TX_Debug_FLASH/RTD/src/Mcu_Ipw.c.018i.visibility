@@ -1,0 +1,363 @@
+
+Marking local functions:
+
+
+Marking externally visible functions: Mcu_Ipw_SleepOnExit/9 Mcu_Ipw_ClockNotificationsCallback/8 Mcu_Ipw_DisableCmu/7 Mcu_Ipw_GetResetRawValue/6 Mcu_Ipw_GetResetReason/5 Mcu_Ipw_SetMode/4 Mcu_Ipw_GetPllStatus/3 Mcu_Ipw_DistributePllClock/2 Mcu_Ipw_InitClock/1 Mcu_Ipw_Init/0
+
+
+Marking externally visible variables:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Power_Ip_EnableSleepOnExit/20 (Power_Ip_EnableSleepOnExit) @0635da80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_SleepOnExit/9 
+  Calls: 
+Power_Ip_DisableSleepOnExit/19 (Power_Ip_DisableSleepOnExit) @0635d9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_SleepOnExit/9 
+  Calls: 
+Clock_Ip_DisableClockMonitor/18 (Clock_Ip_DisableClockMonitor) @0635d700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_DisableCmu/7 
+  Calls: 
+Power_Ip_GetResetRawValue/17 (Power_Ip_GetResetRawValue) @0635d540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_GetResetRawValue/6 
+  Calls: 
+Power_Ip_GetResetReason/16 (Power_Ip_GetResetReason) @0635d380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_GetResetReason/5 
+  Calls: 
+Power_Ip_SetMode/15 (Power_Ip_SetMode) @0635d1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_SetMode/4 
+  Calls: 
+Clock_Ip_GetPllStatus/14 (Clock_Ip_GetPllStatus) @0635d000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_GetPllStatus/3 
+  Calls: 
+Clock_Ip_DistributePll/13 (Clock_Ip_DistributePll) @06358380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_DistributePllClock/2 
+  Calls: 
+Clock_Ip_InitClock/12 (Clock_Ip_InitClock) @06358ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_InitClock/1 
+  Calls: 
+Power_Ip_Init/11 (Power_Ip_Init) @06358d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_Init/0 
+  Calls: 
+Clock_Ip_InstallNotificationsCallback/10 (Clock_Ip_InstallNotificationsCallback) @06358c40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Mcu_Ipw_Init/0 
+  Calls: 
+Mcu_Ipw_SleepOnExit/9 (Mcu_Ipw_SleepOnExit) @063587e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_EnableSleepOnExit/20 Power_Ip_DisableSleepOnExit/19 
+Mcu_Ipw_ClockNotificationsCallback/8 (Mcu_Ipw_ClockNotificationsCallback) @06358540
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Address is taken.
+  References: 
+  Referring: Mcu_Ipw_Init/0 (addr) 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Mcu_Ipw_DisableCmu/7 (Mcu_Ipw_DisableCmu) @063582a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Clock_Ip_DisableClockMonitor/18 
+Mcu_Ipw_GetResetRawValue/6 (Mcu_Ipw_GetResetRawValue) @06358000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_GetResetRawValue/17 
+Mcu_Ipw_GetResetReason/5 (Mcu_Ipw_GetResetReason) @06352c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_GetResetReason/16 
+Mcu_Ipw_SetMode/4 (Mcu_Ipw_SetMode) @06352700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_SetMode/15 
+Mcu_Ipw_GetPllStatus/3 (Mcu_Ipw_GetPllStatus) @06352e00
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Clock_Ip_GetPllStatus/14 
+Mcu_Ipw_DistributePllClock/2 (Mcu_Ipw_DistributePllClock) @06352b60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Clock_Ip_DistributePll/13 
+Mcu_Ipw_InitClock/1 (Mcu_Ipw_InitClock) @063528c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Clock_Ip_InitClock/12 
+Mcu_Ipw_Init/0 (Mcu_Ipw_Init) @06352620
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Mcu_Ipw_ClockNotificationsCallback/8 (addr) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Power_Ip_Init/11 Clock_Ip_InstallNotificationsCallback/10 
+Mcu_Ipw_SleepOnExit (Mcu_SleepOnExitType SleepOnExit)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  if (SleepOnExit == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_DisableSleepOnExit ();
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_EnableSleepOnExit ();
+
+  <bb 5> :
+  return;
+
+}
+
+
+Mcu_Ipw_ClockNotificationsCallback (Clock_Ip_NotificationType Notification, Clock_Ip_NameType ClockName)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Mcu_Ipw_DisableCmu (Clock_Ip_NameType ClockName)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Clock_Ip_DisableClockMonitor (ClockName);
+  return;
+
+}
+
+
+Mcu_Ipw_GetResetRawValue ()
+{
+  Power_Ip_RawResetType ResetReason;
+  Mcu_RawResetType D.7307;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  ResetReason = Power_Ip_GetResetRawValue ();
+  # DEBUG BEGIN_STMT
+  D.7307 = ResetReason;
+  return D.7307;
+
+}
+
+
+Mcu_Ipw_GetResetReason ()
+{
+  Power_Ip_ResetType ResetReason;
+  Mcu_ResetType D.7305;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  ResetReason = 27;
+  # DEBUG BEGIN_STMT
+  ResetReason = Power_Ip_GetResetReason ();
+  # DEBUG BEGIN_STMT
+  D.7305 = ResetReason;
+  return D.7305;
+
+}
+
+
+Mcu_Ipw_SetMode (const struct Mcu_ModeConfigType * ModeConfigPtr)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_SetMode (ModeConfigPtr);
+  return;
+
+}
+
+
+Mcu_Ipw_GetPllStatus ()
+{
+  Mcu_PllStatusType PllStatus;
+  Mcu_PllStatusType D.7303;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = Clock_Ip_GetPllStatus ();
+  switch (_1) <default: <L2> [INV], case 0: <L0> [INV], case 1: <L1> [INV]>
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  PllStatus = 51;
+  # DEBUG BEGIN_STMT
+  goto <bb 6>; [INV]
+
+  <bb 4> :
+<L1>:
+  # DEBUG BEGIN_STMT
+  PllStatus = 204;
+  # DEBUG BEGIN_STMT
+  goto <bb 6>; [INV]
+
+  <bb 5> :
+<L2>:
+  # DEBUG BEGIN_STMT
+  PllStatus = 90;
+  # DEBUG BEGIN_STMT
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  D.7303 = PllStatus;
+  return D.7303;
+
+}
+
+
+Mcu_Ipw_DistributePllClock ()
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Clock_Ip_DistributePll ();
+  return;
+
+}
+
+
+Mcu_Ipw_InitClock (const struct Mcu_ClockConfigType * ClockConfigPtr)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Clock_Ip_InitClock (ClockConfigPtr);
+  return;
+
+}
+
+
+Mcu_Ipw_Init (const struct Power_Ip_HwIPsConfigType * HwIPsConfigPtr)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Clock_Ip_InstallNotificationsCallback (Mcu_Ipw_ClockNotificationsCallback);
+  # DEBUG BEGIN_STMT
+  Power_Ip_Init (HwIPsConfigPtr);
+  return;
+
+}
+
+

@@ -1,0 +1,850 @@
+
+Marking local functions: Adc_Ipw_ReadData/7 Adc_Ipw_EndNormalChainNotification/6 Adc_Ipw_EndSoftwareConv/5 Adc_Ipw_UpdateGroupState/4 Adc_Ipw_UpdateQueue/3 Adc_Ipw_CheckNotification/2 Adc_Ipw_GetNumsCurrentSample/1 Adc_Ipw_RecordResult/0
+
+
+Marking externally visible functions: Adc_Ipw_Adc0EndNormalChainNotification/8
+
+
+Marking externally visible variables:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Adc_Ipw_StartNormalConversion/20 (Adc_Ipw_StartNormalConversion) @062401c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateQueue/3 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/19 (Adc_Ipw_RemoveFromQueue) @062400e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateQueue/3 
+  Calls: 
+Adc_Ipw_ClearValidBit/18 (Adc_Ipw_ClearValidBit) @06413ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 
+  Calls: 
+Adc_Sar_Ip_AbortChain/17 (Adc_Sar_Ip_AbortChain) @06413e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 
+  Calls: 
+Adc_Ipw_CheckConversionValuesInRange/16 (Adc_Ipw_CheckConversionValuesInRange) @06413a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RecordResult/0 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/15 (Adc_Sar_Ip_GetConvResult) @064139a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RecordResult/0 
+  Calls: 
+Adc_axGroupStatus/14 (Adc_axGroupStatus) @06416678
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_EndSoftwareConv/5 (write) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (write) Adc_Ipw_RecordResult/0 (write) Adc_Ipw_RecordResult/0 (write) Adc_Ipw_UpdateGroupState/4 (write) Adc_Ipw_UpdateGroupState/4 (read) Adc_Ipw_UpdateGroupState/4 (write) Adc_Ipw_UpdateGroupState/4 (write) Adc_Ipw_UpdateGroupState/4 (write) Adc_Ipw_UpdateGroupState/4 (write) Adc_Ipw_GetNumsCurrentSample/1 (read) Adc_Ipw_GetNumsCurrentSample/1 (write) Adc_Ipw_GetNumsCurrentSample/1 (read) Adc_Ipw_CheckNotification/2 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_Sar_Ip_ClearStatusFlags/13 (Adc_Sar_Ip_ClearStatusFlags) @06413700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 Adc_Ipw_UpdateGroupState/4 Adc_Ipw_EndSoftwareConv/5 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/12 (Adc_Sar_Ip_DisableNotifications) @06413620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 Adc_Ipw_UpdateGroupState/4 Adc_Ipw_EndSoftwareConv/5 
+  Calls: 
+Adc_axUnitStatus/11 (Adc_axUnitStatus) @064161f8
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_EndNormalChainNotification/6 (read) Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_UpdateQueue/3 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_apxCfgPtr/10 (Adc_apxCfgPtr) @064161b0
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_EndNormalChainNotification/6 (read) Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_EndSoftwareConv/5 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_UpdateGroupState/4 (read) Adc_Ipw_UpdateGroupState/4 (read) Adc_Ipw_UpdateGroupState/4 (read) Adc_Ipw_UpdateGroupState/4 (read) Adc_Ipw_CheckNotification/2 (read) Adc_Ipw_CheckNotification/2 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_GetCoreID/9 (Adc_GetCoreID) @06413380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_EndNormalChainNotification/6 
+  Calls: 
+Adc_Ipw_Adc0EndNormalChainNotification/8 (Adc_Ipw_Adc0EndNormalChainNotification) @0639fb60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_EndNormalChainNotification/6 
+Adc_Ipw_ReadData/7 (Adc_Ipw_ReadData) @0639f620
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_RecordResult/0 Adc_Ipw_RecordResult/0 
+  Calls: 
+Adc_Ipw_EndNormalChainNotification/6 (Adc_Ipw_EndNormalChainNotification) @0639f0e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_axUnitStatus/11 (read) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_Adc0EndNormalChainNotification/8 
+  Calls: Adc_Ipw_EndSoftwareConv/5 Adc_GetCoreID/9 
+Adc_Ipw_EndSoftwareConv/5 (Adc_Ipw_EndSoftwareConv) @0639fd20
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_axUnitStatus/11 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_EndNormalChainNotification/6 
+  Calls: Adc_Ipw_UpdateGroupState/4 Adc_Sar_Ip_ClearStatusFlags/13 Adc_Sar_Ip_DisableNotifications/12 Adc_Ipw_RecordResult/0 
+Adc_Ipw_UpdateGroupState/4 (Adc_Ipw_UpdateGroupState) @0639fa80
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_EndSoftwareConv/5 
+  Calls: Adc_Sar_Ip_ClearStatusFlags/13 Adc_Ipw_UpdateQueue/3 Adc_Sar_Ip_DisableNotifications/12 Adc_Ipw_CheckNotification/2 Adc_Ipw_CheckNotification/2 Adc_Ipw_UpdateQueue/3 Adc_Sar_Ip_ClearStatusFlags/13 Adc_Sar_Ip_DisableNotifications/12 Adc_Ipw_ClearValidBit/18 Adc_Sar_Ip_AbortChain/17 Adc_Ipw_GetNumsCurrentSample/1 
+   Indirect call Num speculative call targets: 0
+   Indirect call Num speculative call targets: 0
+Adc_Ipw_UpdateQueue/3 (Adc_Ipw_UpdateQueue) @0639f7e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axUnitStatus/11 (read) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 Adc_Ipw_UpdateGroupState/4 
+  Calls: Adc_Ipw_StartNormalConversion/20 Adc_Ipw_RemoveFromQueue/19 
+Adc_Ipw_CheckNotification/2 (Adc_Ipw_CheckNotification) @0639f540
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) Adc_apxCfgPtr/10 (read) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 Adc_Ipw_UpdateGroupState/4 
+  Calls: 
+Adc_Ipw_GetNumsCurrentSample/1 (Adc_Ipw_GetNumsCurrentSample) @0639f2a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (read) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState/4 
+  Calls: 
+Adc_Ipw_RecordResult/0 (Adc_Ipw_RecordResult) @0639f000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Adc_Ipw_EndSoftwareConv/5 
+  Calls: Adc_Ipw_ReadData/7 Adc_Ipw_ReadData/7 Adc_Ipw_CheckConversionValuesInRange/16 Adc_Sar_Ip_GetConvResult/15 
+Adc_Ipw_Adc0EndNormalChainNotification ()
+{
+  const Adc_HwUnitType PhysicalAdcUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  PhysicalAdcUnit = 0;
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_EndNormalChainNotification (0);
+  return;
+
+}
+
+
+Adc_Ipw_ReadData (const struct Adc_GroupConfigurationType * GroupPtr, Adc_ValueGroupType * Result, const Adc_StreamNumSampleType GroupSamples, const Adc_ChannelIndexType Index, const uint16 ConvResult)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) Index;
+  _2 = (int) GroupSamples;
+  _3 = _1 * _2;
+  _4 = (unsigned int) _3;
+  _5 = _4 * 2;
+  _6 = Result + _5;
+  *_6 = ConvResult;
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Adc_Ipw_EndNormalChainNotification (const Adc_HwUnitType PhysicalAdcUnit)
+{
+  Adc_QueueIndexType SwNormalQueueIndex;
+  Adc_HwUnitType LogicalAdcUnit;
+  volatile uint32 CoreId;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = Adc_GetCoreID ();
+  CoreId = _1;
+  # DEBUG BEGIN_STMT
+  CoreId.0_2 = CoreId;
+  _3 = Adc_apxCfgPtr[CoreId.0_2];
+  _4 = _3->AdcIpwConfigPtr;
+  _5 = (int) PhysicalAdcUnit;
+  LogicalAdcUnit = _4->Mapping.HwLogicalId[_5];
+  # DEBUG BEGIN_STMT
+  if (LogicalAdcUnit == 255)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 3>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _6 = (int) LogicalAdcUnit;
+  SwNormalQueueIndex = Adc_axUnitStatus[_6].SwNormalQueueIndex;
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex != 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  CoreId.1_7 = CoreId;
+  Adc_Ipw_EndSoftwareConv (LogicalAdcUnit, 0, CoreId.1_7);
+
+  <bb 5> :
+  return;
+
+}
+
+
+Adc_Ipw_EndSoftwareConv (Adc_HwUnitType Unit, boolean InjectedFlag, uint32 CoreId)
+{
+  Adc_HwUnitType PhysicalHwUnitId;
+  Std_ReturnType CheckingStatus;
+  Adc_StreamNumSampleType GroupSamples;
+  Adc_GroupType Group;
+  Adc_GroupType GroupIndex;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  GroupIndex = 0;
+  # DEBUG BEGIN_STMT
+  Group = 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  CheckingStatus = 0;
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId];
+  _2 = _1->AdcIpwConfigPtr;
+  _3 = (int) Unit;
+  PhysicalHwUnitId = _2->AdcPhysicalIdArr[_3];
+  # DEBUG BEGIN_STMT
+  _4 = (int) Unit;
+  Group = Adc_axUnitStatus[_4].SwNormalQueue[0];
+  # DEBUG BEGIN_STMT
+  _5 = Adc_apxCfgPtr[CoreId];
+  _6 = _5->GroupIdToIndexMapPtr;
+  _7 = (unsigned int) Group;
+  _8 = _7 * 2;
+  _9 = _6 + _8;
+  GroupIndex = *_9;
+  # DEBUG BEGIN_STMT
+  _10 = Adc_apxCfgPtr[CoreId];
+  _11 = _10->GroupsPtr;
+  _12 = (unsigned int) GroupIndex;
+  _13 = _12 * 68;
+  _14 = _11 + _13;
+  GroupSamples = _14->NumSamples;
+  # DEBUG BEGIN_STMT
+  CheckingStatus = Adc_Ipw_RecordResult (Unit, Group, GroupSamples, CoreId);
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus == 1)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _15 = Adc_apxCfgPtr[CoreId];
+  _16 = _15->GroupsPtr;
+  _17 = (unsigned int) GroupIndex;
+  _18 = _17 * 68;
+  _19 = _16 + _18;
+  _20 = _19->Mode;
+  if (_20 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _21 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_DisableNotifications (_21, 1);
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _22 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_ClearStatusFlags (_22, 1);
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus == 0)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  _23 = (int) Group;
+  _24 = Adc_axGroupStatus[_23].ResultIndex;
+  _25 = _24;
+  _26 = _25 + 1;
+  Adc_axGroupStatus[_23].ResultIndex = _26;
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus == 0)
+    goto <bb 9>; [INV]
+  else
+    goto <bb 10>; [INV]
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateGroupState (Unit, Group, GroupSamples, InjectedFlag, CoreId);
+
+  <bb 10> :
+  return;
+
+}
+
+
+Adc_Ipw_UpdateGroupState (Adc_HwUnitType Unit, Adc_GroupType Group, Adc_StreamNumSampleType GroupSamples, boolean InjectedFlag, uint32 CoreId)
+{
+  boolean StreamBuffLinear;
+  boolean CallNotification;
+  const struct Adc_Ipw_Config * const AdcIpwConfigPtr;
+  Adc_StreamNumSampleType CurrentSampleCount;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Adc_GroupType GroupIndex;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group;
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex = *_5;
+  # DEBUG BEGIN_STMT
+  _6 = Adc_apxCfgPtr[CoreId];
+  _7 = _6->AdcIpwConfigPtr;
+  _8 = (int) Unit;
+  PhysicalHwUnitId = _7->AdcPhysicalIdArr[_8];
+  # DEBUG BEGIN_STMT
+  _9 = Adc_apxCfgPtr[CoreId];
+  _10 = _9->GroupsPtr;
+  _11 = (unsigned int) GroupIndex;
+  _12 = _11 * 68;
+  GroupPtr = _10 + _12;
+  # DEBUG BEGIN_STMT
+  CurrentSampleCount = 0;
+  # DEBUG BEGIN_STMT
+  _13 = Adc_apxCfgPtr[CoreId];
+  AdcIpwConfigPtr = _13->AdcIpwConfigPtr;
+  # DEBUG BEGIN_STMT
+  CallNotification = 0;
+  # DEBUG BEGIN_STMT
+  StreamBuffLinear = 0;
+  # DEBUG BEGIN_STMT
+  CurrentSampleCount = Adc_Ipw_GetNumsCurrentSample (AdcIpwConfigPtr, GroupPtr, 0);
+  # DEBUG BEGIN_STMT
+  _14 = (int) Group;
+  Adc_axGroupStatus[_14].AlreadyConverted = 1;
+  # DEBUG BEGIN_STMT
+  _15 = (int) Group;
+  _16 = Adc_axGroupStatus[_15].Conversion;
+  if (_16 == 1)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _17 = (int) Group;
+  Adc_axGroupStatus[_17].Conversion = 2;
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  if (GroupSamples <= CurrentSampleCount)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 11>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _18 = (int) Group;
+  Adc_axGroupStatus[_18].Conversion = 3;
+  # DEBUG BEGIN_STMT
+  _19 = GroupPtr->BufferMode;
+  if (_19 == 0)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 10>; [INV]
+
+  <bb 6> :
+  _20 = GroupPtr->AccessMode;
+  if (_20 == 1)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 10>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  StreamBuffLinear = 1;
+  # DEBUG BEGIN_STMT
+  _21 = (long unsigned int) PhysicalHwUnitId;
+  _22 = Adc_Sar_Ip_AbortChain (_21, 1, 0);
+  if (_22 == 0)
+    goto <bb 8>; [INV]
+  else
+    goto <bb 11>; [INV]
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_ClearValidBit (Unit, Group, CoreId);
+  # DEBUG BEGIN_STMT
+  _23 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_DisableNotifications (_23, 1);
+  # DEBUG BEGIN_STMT
+  _24 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_ClearStatusFlags (_24, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (Unit, CoreId);
+  # DEBUG BEGIN_STMT
+  CallNotification = Adc_Ipw_CheckNotification (Group, CoreId);
+  # DEBUG BEGIN_STMT
+  if (CallNotification != 0)
+    goto <bb 9>; [INV]
+  else
+    goto <bb 11>; [INV]
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  _25 = GroupPtr->Notification;
+  _25 ();
+  goto <bb 11>; [INV]
+
+  <bb 10> :
+  # DEBUG BEGIN_STMT
+  _26 = (int) Group;
+  Adc_axGroupStatus[_26].ResultIndex = 0;
+
+  <bb 11> :
+  # DEBUG BEGIN_STMT
+  _27 = ~StreamBuffLinear;
+  if (_27 != 0)
+    goto <bb 12>; [INV]
+  else
+    goto <bb 17>; [INV]
+
+  <bb 12> :
+  # DEBUG BEGIN_STMT
+  CallNotification = Adc_Ipw_CheckNotification (Group, CoreId);
+  # DEBUG BEGIN_STMT
+  _28 = GroupPtr->Mode;
+  if (_28 == 0)
+    goto <bb 13>; [INV]
+  else
+    goto <bb 15>; [INV]
+
+  <bb 13> :
+  # DEBUG BEGIN_STMT
+  _29 = (int) Group;
+  Adc_axGroupStatus[_29].Conversion = 3;
+  # DEBUG BEGIN_STMT
+  _30 = ~InjectedFlag;
+  if (_30 != 0)
+    goto <bb 14>; [INV]
+  else
+    goto <bb 15>; [INV]
+
+  <bb 14> :
+  # DEBUG BEGIN_STMT
+  _31 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_DisableNotifications (_31, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (Unit, CoreId);
+
+  <bb 15> :
+  # DEBUG BEGIN_STMT
+  _32 = (long unsigned int) PhysicalHwUnitId;
+  Adc_Sar_Ip_ClearStatusFlags (_32, 1);
+  # DEBUG BEGIN_STMT
+  if (CallNotification != 0)
+    goto <bb 16>; [INV]
+  else
+    goto <bb 17>; [INV]
+
+  <bb 16> :
+  # DEBUG BEGIN_STMT
+  _33 = GroupPtr->Notification;
+  _33 ();
+
+  <bb 17> :
+  return;
+
+}
+
+
+Adc_Ipw_UpdateQueue (Adc_HwUnitType Unit, uint32 CoreId)
+{
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_RemoveFromQueue (Unit, 0);
+  # DEBUG BEGIN_STMT
+  _1 = (int) Unit;
+  _2 = Adc_axUnitStatus[_1].SwNormalQueueIndex;
+  if (_2 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_StartNormalConversion (Unit, CoreId);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Adc_Ipw_CheckNotification (Adc_GroupType Group, uint32 CoreId)
+{
+  boolean CallNotification;
+  Adc_GroupType GroupIndex;
+  boolean D.6592;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group;
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex = *_5;
+  # DEBUG BEGIN_STMT
+  CallNotification = 0;
+  # DEBUG BEGIN_STMT
+  _6 = (int) Group;
+  _7 = Adc_axGroupStatus[_6].Notification;
+  if (_7 == 1)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  _8 = Adc_apxCfgPtr[CoreId];
+  _9 = _8->GroupsPtr;
+  _10 = (unsigned int) GroupIndex;
+  _11 = _10 * 68;
+  _12 = _9 + _11;
+  _13 = _12->Notification;
+  if (_13 != 0B)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  CallNotification = 1;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6592 = CallNotification;
+  return D.6592;
+
+}
+
+
+Adc_Ipw_GetNumsCurrentSample (const struct Adc_Ipw_Config * const AdcIpwConfigPtr, const struct Adc_GroupConfigurationType * const GroupPtr, boolean RuntimeChanUpdated)
+{
+  const Adc_GroupType Group;
+  Adc_StreamNumSampleType NumsCurrentSample;
+  Adc_StreamNumSampleType D.6586;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  NumsCurrentSample = 0;
+  # DEBUG BEGIN_STMT
+  Group = GroupPtr->GroupId;
+  # DEBUG BEGIN_STMT
+  _1 = GroupPtr->TriggerSource;
+  if (_1 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _2 = (int) Group;
+  _3 = Adc_axGroupStatus[_2].ResultIndex;
+  _4 = _3;
+  _5 = _4 + 1;
+  Adc_axGroupStatus[_2].ResultIndex = _5;
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _6 = (int) Group;
+  NumsCurrentSample = Adc_axGroupStatus[_6].ResultIndex;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  D.6586 = NumsCurrentSample;
+  return D.6586;
+
+}
+
+
+Adc_Ipw_RecordResult (Adc_HwUnitType Unit, Adc_GroupType Group, Adc_StreamNumSampleType GroupSamples, uint32 CoreId)
+{
+  Adc_ChannelIndexType ChannelCount;
+  boolean Flag;
+  Adc_TriggerSourceType GrTriggerSrc;
+  struct Adc_Sar_Ip_ChanResultType AdcResult;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  const struct Adc_Sar_Ip_ConfigType * AdcPtr;
+  const Adc_GroupDefType * Channel;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Std_ReturnType ReturnValue;
+  Adc_ValueGroupType * Result;
+  Adc_ChannelType ChIndex;
+  Adc_ChannelIndexType Ch;
+  Adc_GroupType GroupIndex;
+  Std_ReturnType D.6561;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group;
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex = *_5;
+  # DEBUG BEGIN_STMT
+  Ch = 0;
+  # DEBUG BEGIN_STMT
+  ChIndex = 0;
+  # DEBUG BEGIN_STMT
+  Result = 0B;
+  # DEBUG BEGIN_STMT
+  ReturnValue = 0;
+  # DEBUG BEGIN_STMT
+  _6 = Adc_apxCfgPtr[CoreId];
+  _7 = _6->AdcIpwConfigPtr;
+  _8 = (int) Unit;
+  PhysicalHwUnitId = _7->AdcPhysicalIdArr[_8];
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _9 = Adc_apxCfgPtr[CoreId];
+  _10 = _9->AdcIpwConfigPtr;
+  _11 = (int) Unit;
+  AdcPtr = _10->AdcConfigPtrArr[_11];
+  # DEBUG BEGIN_STMT
+  _12 = Adc_apxCfgPtr[CoreId];
+  _13 = _12->GroupsPtr;
+  _14 = (unsigned int) GroupIndex;
+  _15 = _14 * 68;
+  GroupPtr = _13 + _15;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  GrTriggerSrc = GroupPtr->TriggerSource;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  ChannelCount = GroupPtr->AssignedChannelCount;
+  # DEBUG BEGIN_STMT
+  Channel = GroupPtr->AssignmentPtr;
+  # DEBUG BEGIN_STMT
+  _16 = (int) Group;
+  _17 = Adc_axGroupStatus[_16].ResultsBufferPtr;
+  _18 = (int) Group;
+  _19 = Adc_axGroupStatus[_18].ResultIndex;
+  _20 = (unsigned int) _19;
+  _21 = _20 * 2;
+  Result = _17 + _21;
+  # DEBUG BEGIN_STMT
+  Ch = 0;
+  goto <bb 14>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _22 = (unsigned int) Ch;
+  _23 = _22 * 2;
+  _24 = Channel + _23;
+  ChIndex = *_24;
+  # DEBUG BEGIN_STMT
+  if (GrTriggerSrc == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _25 = (long unsigned int) PhysicalHwUnitId;
+  _26 = AdcPtr->ChannelConfigsPtr;
+  _27 = (unsigned int) ChIndex;
+  _28 = _27 * 3;
+  _29 = _26 + _28;
+  _30 = _29->ChanIndex;
+  _31 = (long unsigned int) _30;
+  _32 = GroupPtr->Type;
+  Adc_Sar_Ip_GetConvResult (_25, _31, _32, &AdcResult);
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _33 = AdcResult.ValidFlag;
+  if (_33 != 0)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 11>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  _34 = GroupPtr->AdcGroupLimitcheck;
+  if (_34 != 0)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 10>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  _35 = AdcResult.ConvData;
+  Flag = Adc_Ipw_CheckConversionValuesInRange (_35, Unit, ChIndex, CoreId);
+  # DEBUG BEGIN_STMT
+  if (Flag != 0)
+    goto <bb 8>; [INV]
+  else
+    goto <bb 9>; [INV]
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  _36 = AdcResult.ConvData;
+  Adc_Ipw_ReadData (GroupPtr, Result, GroupSamples, Ch, _36);
+  goto <bb 12>; [INV]
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  _37 = (int) Group;
+  Adc_axGroupStatus[_37].AlreadyConverted = 1;
+  # DEBUG BEGIN_STMT
+  _38 = (int) Group;
+  Adc_axGroupStatus[_38].LimitCheckFailed = 1;
+  # DEBUG BEGIN_STMT
+  ReturnValue = 1;
+  goto <bb 12>; [INV]
+
+  <bb 10> :
+  # DEBUG BEGIN_STMT
+  _39 = AdcResult.ConvData;
+  Adc_Ipw_ReadData (GroupPtr, Result, GroupSamples, Ch, _39);
+  # DEBUG BEGIN_STMT
+  _40 = (int) Group;
+  Adc_axGroupStatus[_40].LimitCheckFailed = 0;
+  goto <bb 12>; [INV]
+
+  <bb 11> :
+  # DEBUG BEGIN_STMT
+  ReturnValue = 1;
+
+  <bb 12> :
+  # DEBUG BEGIN_STMT
+  if (ReturnValue == 1)
+    goto <bb 15>; [INV]
+  else
+    goto <bb 13>; [INV]
+
+  <bb 13> :
+  # DEBUG BEGIN_STMT
+  Ch.2_41 = Ch;
+  Ch = Ch.2_41 + 1;
+
+  <bb 14> :
+  # DEBUG BEGIN_STMT
+  if (Ch < ChannelCount)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 15>; [INV]
+
+  <bb 15> :
+  # DEBUG BEGIN_STMT
+  D.6561 = ReturnValue;
+  AdcResult = {CLOBBER};
+  return D.6561;
+
+}
+
+

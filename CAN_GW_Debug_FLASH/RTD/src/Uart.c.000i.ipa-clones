@@ -1,0 +1,20 @@
+Callgraph clone;Uart_StartSetBuffer;34;../RTD/src/Uart.c;495;13;Uart_StartSetBuffer.constprop.0;63;../RTD/src/Uart.c;495;13;constprop
+Callgraph clone;Uart_StartAsyncSend;33;../RTD/src/Uart.c;427;23;Uart_StartAsyncSend.constprop.0;64;../RTD/src/Uart.c;427;23;constprop
+Callgraph clone;Uart_StartAsyncReceive;32;../RTD/src/Uart.c;357;23;Uart_StartAsyncReceive.constprop.0;65;../RTD/src/Uart.c;357;23;constprop
+Callgraph clone;Uart_StartSyncSend;31;../RTD/src/Uart.c;277;23;Uart_StartSyncSend.constprop.0;66;../RTD/src/Uart.c;277;23;constprop
+Callgraph clone;Uart_StartSyncReceive;30;../RTD/src/Uart.c;194;23;Uart_StartSyncReceive.constprop.0;67;../RTD/src/Uart.c;194;23;constprop
+Callgraph clone;Uart_StartSetBuffer.constprop.0;63;../RTD/src/Uart.c;495;13;Uart_SetBuffer;40;../RTD/src/Uart.c;979;6;inlining to
+Callgraph clone;Uart_StartAsyncReceive.constprop.0;65;../RTD/src/Uart.c;357;23;Uart_AsyncReceive;43;../RTD/src/Uart.c;1166;16;inlining to
+Callgraph clone;Uart_StartAsyncSend.constprop.0;64;../RTD/src/Uart.c;427;23;Uart_AsyncSend;44;../RTD/src/Uart.c;1228;16;inlining to
+Callgraph clone;Uart_StartSyncSend.constprop.0;66;../RTD/src/Uart.c;277;23;Uart_SyncSend;41;../RTD/src/Uart.c;1040;16;inlining to
+Callgraph clone;Uart_StartSyncReceive.constprop.0;67;../RTD/src/Uart.c;194;23;Uart_SyncReceive;42;../RTD/src/Uart.c;1104;16;inlining to
+Callgraph removal;Uart_StartSetBuffer;34;../RTD/src/Uart.c;495;13
+Callgraph removal;Uart_StartAsyncSend;33;../RTD/src/Uart.c;427;23
+Callgraph removal;Uart_StartAsyncReceive;32;../RTD/src/Uart.c;357;23
+Callgraph removal;Uart_StartSyncSend;31;../RTD/src/Uart.c;277;23
+Callgraph removal;Uart_StartSyncReceive;30;../RTD/src/Uart.c;194;23
+Callgraph removal;Uart_StartSetBuffer.constprop.0;63;../RTD/src/Uart.c;495;13
+Callgraph removal;Uart_StartSyncSend.constprop.0;66;../RTD/src/Uart.c;277;23
+Callgraph removal;Uart_StartSyncReceive.constprop.0;67;../RTD/src/Uart.c;194;23
+Callgraph removal;Uart_StartAsyncReceive.constprop.0;65;../RTD/src/Uart.c;357;23
+Callgraph removal;Uart_StartAsyncSend.constprop.0;64;../RTD/src/Uart.c;427;23

@@ -1,0 +1,173 @@
+Potentiometer_GetRaw (uint16 * raw)
+{
+  int iftmp.3;
+  boolean D.6305;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  if (raw != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  s_valid.1_1 = s_valid;
+  if (s_valid.1_1 != 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  s_lastRaw.2_2 = s_lastRaw;
+  *raw = s_lastRaw.2_2;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  if (raw != 0B)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 6> :
+  s_valid.4_3 = s_valid;
+  if (s_valid.4_3 != 0)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 7> :
+  iftmp.3 = 1;
+  goto <bb 9>; [INV]
+
+  <bb 8> :
+  iftmp.3 = 0;
+
+  <bb 9> :
+  D.6305 = (boolean) iftmp.3;
+  return D.6305;
+
+}
+
+
+Potentiometer_MainFunction ()
+{
+  Adc_StatusType status;
+  Adc_ValueGroupType value[1];
+  boolean newSample;
+  boolean D.6298;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  newSample = 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  status = Adc_GetGroupStatus (0);
+  # DEBUG BEGIN_STMT
+  s_started.0_1 = s_started;
+  if (s_started.0_1 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 3> :
+  _2 = status + 4294967294;
+  if (_2 <= 1)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _3 = Adc_ReadGroup (0, &value);
+  if (_3 == 0)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _4 = value[0];
+  _5 = MIN_EXPR <_4, 16383>;
+  s_lastRaw = _5;
+  # DEBUG BEGIN_STMT
+  s_valid = 1;
+  # DEBUG BEGIN_STMT
+  newSample = 1;
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  status = Adc_GetGroupStatus (0);
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  if (status == 0)
+    goto <bb 8>; [INV]
+  else
+    goto <bb 9>; [INV]
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  Adc_StartGroupConversion (0);
+  # DEBUG BEGIN_STMT
+  s_started = 1;
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  D.6298 = newSample;
+  value = {CLOBBER};
+  return D.6298;
+
+}
+
+
+Potentiometer_Init ()
+{
+  struct Adc_CalibrationStatusType calib;
+  Std_ReturnType result;
+  Std_ReturnType D.6287;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  result = 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  s_valid = 0;
+  # DEBUG BEGIN_STMT
+  s_started = 0;
+  # DEBUG BEGIN_STMT
+  Adc_Init (&Adc_Config_BOARD_INITPERIPHERALS);
+  # DEBUG BEGIN_STMT
+  Adc_Calibrate (0, &calib);
+  # DEBUG BEGIN_STMT
+  _1 = calib.AdcUnitSelfTestStatus;
+  if (_1 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  result = 1;
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _2 = Adc_SetupResultBuffer (0, &s_resultBuffer);
+  if (_2 != 0)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  result = 1;
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  D.6287 = result;
+  calib = {CLOBBER};
+  return D.6287;
+
+}
+
+

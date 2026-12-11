@@ -1,0 +1,2737 @@
+Trivially needed symbols: Adc_Calibrate/33 Adc_GetVersionInfo/32 Adc_GetStreamLastPointer/31 Adc_GetGroupStatus/30 Adc_DisableGroupNotification/29 Adc_EnableGroupNotification/28 Adc_ReadGroup/27 Adc_StopGroupConversion/26 Adc_StartGroupConversion/25 Adc_DeInit/24 Adc_SetupResultBuffer/23 Adc_Init/22 Adc_axUnitStatus/2 Adc_axGroupStatus/1 Adc_apxCfgPtr/0
+
+
+Initial Symbol table:
+
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_UpdateStatusStopConversion/16 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReportDetRuntimeError/3 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 Adc_StartGroupConversion/25 Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @01981040
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Calibrate/44 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_GetCoreID/34 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @0621f700
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @0621f460
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusAfterGetStream/21 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @0621f1c0
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06213d20
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062137e0
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062132a0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusReadGroup/17 Adc_Ipw_ReadGroup/43 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06213ee0
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06213c40
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStartConversion/14 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_GetCoreID/34 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062139a0
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_DeInit/37 Adc_ValidateDeInitNotBusy/7 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06213700
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ValidateSetupBufferNotBusy/8 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06213460
+  References: Adc_apxCfgPtr/0 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Init/35 Adc_InitGroupsStatus/11 Adc_InitUnitStatus/12 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_UpdateStatusAfterGetStream/21 (Adc_UpdateStatusAfterGetStream) @0635bd20
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0621f460
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 
+  Calls: 
+Adc_UpdateStatusReadGroupInt/20 (Adc_UpdateStatusReadGroupInt) @0635b7e0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062132a0
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: 
+Adc_UpdateSwQueueIndexNoInt/19 (Adc_UpdateSwQueueIndexNoInt) @0635b2a0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0635b7e0
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroupNoInt/18 
+  Calls: Adc_Ipw_StartNormalConversion/40 Adc_Ipw_RemoveFromQueue/42 
+Adc_UpdateStatusReadGroupNoInt/18 (Adc_UpdateStatusReadGroupNoInt) @0635bee0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0635b7e0
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: Adc_UpdateSwQueueIndexNoInt/19 
+Adc_UpdateStatusReadGroup/17 (Adc_UpdateStatusReadGroup) @0635bc40
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062132a0
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: Adc_UpdateStatusReadGroupInt/20 Adc_UpdateStatusReadGroupNoInt/18 
+Adc_UpdateStatusStopConversion/16 (Adc_UpdateStatusStopConversion) @0635b9a0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06213ee0
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_StartNormalConversion/40 Adc_StopSwGroupConversion/15 
+Adc_StopSwGroupConversion/15 (Adc_StopSwGroupConversion) @0635b700
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06213ee0
+  References: Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusStopConversion/16 
+  Calls: Adc_Ipw_RemoveFromQueue/42 Adc_Ipw_StopCurrentConversion/41 
+Adc_UpdateStatusStartConversion/14 (Adc_UpdateStatusStartConversion) @0635b460
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06213c40
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 Adc_Ipw_StartNormalConversion/40 SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 
+Adc_CheckCurrentCoreId/13 (Adc_CheckCurrentCoreId) @0635b1c0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061edd20
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_InitUnitStatus/12 (Adc_InitUnitStatus) @061edd20
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061ed7e0
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_InitGroupsStatus/11 (Adc_InitGroupsStatus) @061ed7e0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061e9e00
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_ValidateStateNotIdle/10 (Adc_ValidateStateNotIdle) @061ed2a0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0635b9a0
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateStateStartGroupConvNotBusy/9 (Adc_ValidateStateStartGroupConvNotBusy) @061edee0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0635b460
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: Adc_ValidateNotBusyNoPrio/5 Adc_ReportDetRuntimeError/3 
+Adc_ValidateSetupBufferNotBusy/8 (Adc_ValidateSetupBufferNotBusy) @061edc40
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06213700
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_SetupResultBuffer/23 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateDeInitNotBusy/7 (Adc_ValidateDeInitNotBusy) @061ed9a0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062139a0
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062139a0
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoPrio/5 (Adc_ValidateNotBusyNoPrio) @061ed460
+  Type: function definition analyzed
+  Visibility:
+  Aux: @0635b460
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ValidateStateStartGroupConvNotBusy/9 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoQueue/4 (Adc_ValidateNotBusyNoQueue) @061ed1c0
+  Type: function definition analyzed
+  Visibility:
+  Aux: @061ed700
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06213460
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_DeInit/24 Adc_ValidateSetupBufferNotBusy/8 Adc_Init/22 
+  Calls: Det_ReportRuntimeError/36 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: public
+  Aux: @062131c0
+  References: 
+  Referring: Adc_InitUnitStatus/12 (write) Adc_InitUnitStatus/12 (write) Adc_ValidateNotBusyNoQueue/4 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) 
+  Availability: not-ready
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: public
+  Aux: @061e1750
+  References: 
+  Referring: Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_SetupResultBuffer/23 (write) Adc_ValidateSetupBufferNotBusy/8 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateNotBusyNoPrio/5 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (write) Adc_EnableGroupNotification/28 (write) Adc_DisableGroupNotification/29 (write) Adc_GetGroupStatus/30 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: public
+  Aux: @061e1708
+  References: 
+  Referring: Adc_Init/22 (write) Adc_Init/22 (read) Adc_InitUnitStatus/12 (read) Adc_InitGroupsStatus/11 (read) Adc_InitGroupsStatus/11 (read) Adc_DeInit/24 (read) Adc_DeInit/24 (write) Adc_ValidateDeInitNotBusy/7 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_StartGroupConversion/25 (read) Adc_StartGroupConversion/25 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_StopGroupConversion/26 (read) Adc_StopGroupConversion/26 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_UpdateStatusStopConversion/16 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReportDetRuntimeError/3 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 Adc_StartGroupConversion/25 Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Calibrate/44 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_GetCoreID/34 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusAfterGetStream/21 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusReadGroup/17 Adc_Ipw_ReadGroup/43 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStartConversion/14 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_GetCoreID/34 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_DeInit/37 Adc_ValidateDeInitNotBusy/7 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ValidateSetupBufferNotBusy/8 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Init/35 Adc_InitGroupsStatus/11 Adc_InitUnitStatus/12 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_UpdateStatusAfterGetStream/21 (Adc_UpdateStatusAfterGetStream) @0635bd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 
+  Calls: 
+Adc_UpdateStatusReadGroupInt/20 (Adc_UpdateStatusReadGroupInt) @0635b7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: 
+Adc_UpdateSwQueueIndexNoInt/19 (Adc_UpdateSwQueueIndexNoInt) @0635b2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroupNoInt/18 
+  Calls: Adc_Ipw_StartNormalConversion/40 Adc_Ipw_RemoveFromQueue/42 
+Adc_UpdateStatusReadGroupNoInt/18 (Adc_UpdateStatusReadGroupNoInt) @0635bee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: Adc_UpdateSwQueueIndexNoInt/19 
+Adc_UpdateStatusReadGroup/17 (Adc_UpdateStatusReadGroup) @0635bc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: Adc_UpdateStatusReadGroupInt/20 Adc_UpdateStatusReadGroupNoInt/18 
+Adc_UpdateStatusStopConversion/16 (Adc_UpdateStatusStopConversion) @0635b9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_StartNormalConversion/40 Adc_StopSwGroupConversion/15 
+Adc_StopSwGroupConversion/15 (Adc_StopSwGroupConversion) @0635b700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusStopConversion/16 
+  Calls: Adc_Ipw_RemoveFromQueue/42 Adc_Ipw_StopCurrentConversion/41 
+Adc_UpdateStatusStartConversion/14 (Adc_UpdateStatusStartConversion) @0635b460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 Adc_Ipw_StartNormalConversion/40 SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 
+Adc_CheckCurrentCoreId/13 (Adc_CheckCurrentCoreId) @0635b1c0
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_InitUnitStatus/12 (Adc_InitUnitStatus) @061edd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_InitGroupsStatus/11 (Adc_InitGroupsStatus) @061ed7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_ValidateStateNotIdle/10 (Adc_ValidateStateNotIdle) @061ed2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateStateStartGroupConvNotBusy/9 (Adc_ValidateStateStartGroupConvNotBusy) @061edee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: Adc_ValidateNotBusyNoPrio/5 Adc_ReportDetRuntimeError/3 
+Adc_ValidateSetupBufferNotBusy/8 (Adc_ValidateSetupBufferNotBusy) @061edc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_SetupResultBuffer/23 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateDeInitNotBusy/7 (Adc_ValidateDeInitNotBusy) @061ed9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoPrio/5 (Adc_ValidateNotBusyNoPrio) @061ed460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ValidateStateStartGroupConvNotBusy/9 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoQueue/4 (Adc_ValidateNotBusyNoQueue) @061ed1c0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_DeInit/24 Adc_ValidateSetupBufferNotBusy/8 Adc_Init/22 
+  Calls: Det_ReportRuntimeError/36 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitUnitStatus/12 (write) Adc_InitUnitStatus/12 (write) Adc_ValidateNotBusyNoQueue/4 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) 
+  Availability: not-ready
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_SetupResultBuffer/23 (write) Adc_ValidateSetupBufferNotBusy/8 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateNotBusyNoPrio/5 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (write) Adc_EnableGroupNotification/28 (write) Adc_DisableGroupNotification/29 (write) Adc_GetGroupStatus/30 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_Init/22 (write) Adc_Init/22 (read) Adc_InitUnitStatus/12 (read) Adc_InitGroupsStatus/11 (read) Adc_InitGroupsStatus/11 (read) Adc_DeInit/24 (read) Adc_DeInit/24 (write) Adc_ValidateDeInitNotBusy/7 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_StartGroupConversion/25 (read) Adc_StartGroupConversion/25 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_StopGroupConversion/26 (read) Adc_StopGroupConversion/26 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+
+Initial Symbol table:
+
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_UpdateStatusStopConversion/16 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReportDetRuntimeError/3 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 Adc_StartGroupConversion/25 Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Calibrate/44 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_GetCoreID/34 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusAfterGetStream/21 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusReadGroup/17 Adc_Ipw_ReadGroup/43 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStartConversion/14 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_GetCoreID/34 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_DeInit/37 Adc_ValidateDeInitNotBusy/7 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ValidateSetupBufferNotBusy/8 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Init/35 Adc_InitGroupsStatus/11 Adc_InitUnitStatus/12 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_UpdateStatusAfterGetStream/21 (Adc_UpdateStatusAfterGetStream) @0635bd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 
+  Calls: 
+Adc_UpdateStatusReadGroupInt/20 (Adc_UpdateStatusReadGroupInt) @0635b7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: 
+Adc_UpdateSwQueueIndexNoInt/19 (Adc_UpdateSwQueueIndexNoInt) @0635b2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroupNoInt/18 
+  Calls: Adc_Ipw_StartNormalConversion/40 Adc_Ipw_RemoveFromQueue/42 
+Adc_UpdateStatusReadGroupNoInt/18 (Adc_UpdateStatusReadGroupNoInt) @0635bee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: Adc_UpdateSwQueueIndexNoInt/19 
+Adc_UpdateStatusReadGroup/17 (Adc_UpdateStatusReadGroup) @0635bc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: Adc_UpdateStatusReadGroupInt/20 Adc_UpdateStatusReadGroupNoInt/18 
+Adc_UpdateStatusStopConversion/16 (Adc_UpdateStatusStopConversion) @0635b9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_StartNormalConversion/40 Adc_StopSwGroupConversion/15 
+Adc_StopSwGroupConversion/15 (Adc_StopSwGroupConversion) @0635b700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusStopConversion/16 
+  Calls: Adc_Ipw_RemoveFromQueue/42 Adc_Ipw_StopCurrentConversion/41 
+Adc_UpdateStatusStartConversion/14 (Adc_UpdateStatusStartConversion) @0635b460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 Adc_Ipw_StartNormalConversion/40 SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 
+Adc_CheckCurrentCoreId/13 (Adc_CheckCurrentCoreId) @0635b1c0
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_InitUnitStatus/12 (Adc_InitUnitStatus) @061edd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_InitGroupsStatus/11 (Adc_InitGroupsStatus) @061ed7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_ValidateStateNotIdle/10 (Adc_ValidateStateNotIdle) @061ed2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateStateStartGroupConvNotBusy/9 (Adc_ValidateStateStartGroupConvNotBusy) @061edee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: Adc_ValidateNotBusyNoPrio/5 Adc_ReportDetRuntimeError/3 
+Adc_ValidateSetupBufferNotBusy/8 (Adc_ValidateSetupBufferNotBusy) @061edc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_SetupResultBuffer/23 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateDeInitNotBusy/7 (Adc_ValidateDeInitNotBusy) @061ed9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoPrio/5 (Adc_ValidateNotBusyNoPrio) @061ed460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ValidateStateStartGroupConvNotBusy/9 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoQueue/4 (Adc_ValidateNotBusyNoQueue) @061ed1c0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_DeInit/24 Adc_ValidateSetupBufferNotBusy/8 Adc_Init/22 
+  Calls: Det_ReportRuntimeError/36 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitUnitStatus/12 (write) Adc_InitUnitStatus/12 (write) Adc_ValidateNotBusyNoQueue/4 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) 
+  Availability: not-ready
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_SetupResultBuffer/23 (write) Adc_ValidateSetupBufferNotBusy/8 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateNotBusyNoPrio/5 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (write) Adc_EnableGroupNotification/28 (write) Adc_DisableGroupNotification/29 (write) Adc_GetGroupStatus/30 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_Init/22 (write) Adc_Init/22 (read) Adc_InitUnitStatus/12 (read) Adc_InitGroupsStatus/11 (read) Adc_InitGroupsStatus/11 (read) Adc_DeInit/24 (read) Adc_DeInit/24 (write) Adc_ValidateDeInitNotBusy/7 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_StartGroupConversion/25 (read) Adc_StartGroupConversion/25 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_StopGroupConversion/26 (read) Adc_StopGroupConversion/26 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) 
+  Availability: not-ready
+  Varpool flags:
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion/15 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 Adc_UpdateStatusStopConversion/16 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 Adc_UpdateStatusStartConversion/14 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_ReportDetRuntimeError/3 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 Adc_StartGroupConversion/25 Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Calibrate/44 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_GetCoreID/34 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusAfterGetStream/21 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusReadGroup/17 Adc_Ipw_ReadGroup/43 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_GetCoreID/34 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStartConversion/14 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_GetCoreID/34 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_DeInit/37 Adc_ValidateDeInitNotBusy/7 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ValidateSetupBufferNotBusy/8 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/0 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_Init/35 Adc_InitGroupsStatus/11 Adc_InitUnitStatus/12 Adc_CheckCurrentCoreId/13 Adc_GetCoreID/34 
+Adc_UpdateStatusAfterGetStream/21 (Adc_UpdateStatusAfterGetStream) @0635bd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 
+  Calls: 
+Adc_UpdateStatusReadGroupInt/20 (Adc_UpdateStatusReadGroupInt) @0635b7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: 
+Adc_UpdateSwQueueIndexNoInt/19 (Adc_UpdateSwQueueIndexNoInt) @0635b2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroupNoInt/18 
+  Calls: Adc_Ipw_StartNormalConversion/40 Adc_Ipw_RemoveFromQueue/42 
+Adc_UpdateStatusReadGroupNoInt/18 (Adc_UpdateStatusReadGroupNoInt) @0635bee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 
+  Calls: Adc_UpdateSwQueueIndexNoInt/19 
+Adc_UpdateStatusReadGroup/17 (Adc_UpdateStatusReadGroup) @0635bc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ReadGroup/27 
+  Calls: Adc_UpdateStatusReadGroupInt/20 Adc_UpdateStatusReadGroupNoInt/18 
+Adc_UpdateStatusStopConversion/16 (Adc_UpdateStatusStopConversion) @0635b9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_Ipw_StartNormalConversion/40 Adc_StopSwGroupConversion/15 
+Adc_StopSwGroupConversion/15 (Adc_StopSwGroupConversion) @0635b700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_UpdateStatusStopConversion/16 
+  Calls: Adc_Ipw_RemoveFromQueue/42 Adc_Ipw_StopCurrentConversion/41 
+Adc_UpdateStatusStartConversion/14 (Adc_UpdateStatusStartConversion) @0635b460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 Adc_Ipw_StartNormalConversion/40 SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 
+Adc_CheckCurrentCoreId/13 (Adc_CheckCurrentCoreId) @0635b1c0
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 Adc_Init/22 
+  Calls: 
+Adc_InitUnitStatus/12 (Adc_InitUnitStatus) @061edd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_InitGroupsStatus/11 (Adc_InitGroupsStatus) @061ed7e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Init/22 
+  Calls: 
+Adc_ValidateStateNotIdle/10 (Adc_ValidateStateNotIdle) @061ed2a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_GetStreamLastPointer/31 Adc_ReadGroup/27 Adc_StopGroupConversion/26 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateStateStartGroupConvNotBusy/9 (Adc_ValidateStateStartGroupConvNotBusy) @061edee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_StartGroupConversion/25 
+  Calls: Adc_ValidateNotBusyNoPrio/5 Adc_ReportDetRuntimeError/3 
+Adc_ValidateSetupBufferNotBusy/8 (Adc_ValidateSetupBufferNotBusy) @061edc40
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_SetupResultBuffer/23 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateDeInitNotBusy/7 (Adc_ValidateDeInitNotBusy) @061ed9a0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_DeInit/24 
+  Calls: Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoPrio/5 (Adc_ValidateNotBusyNoPrio) @061ed460
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_ValidateStateStartGroupConvNotBusy/9 
+  Calls: Adc_ReportDetRuntimeError/3 Adc_ReportDetRuntimeError/3 
+Adc_ValidateNotBusyNoQueue/4 (Adc_ValidateNotBusyNoQueue) @061ed1c0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_ValidateDeInitNotBusy/7 
+  Calls: Adc_ReportDetRuntimeError/3 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Calibrate/33 Adc_UpdateStatusStopConversion/16 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateStateNotIdle/10 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateNotBusyNoPrio/5 Adc_ValidateStateStartGroupConvNotBusy/9 Adc_ValidateCheckGroupNotConversion/6 Adc_ValidateNotBusyNoQueue/4 Adc_DeInit/24 Adc_ValidateSetupBufferNotBusy/8 Adc_Init/22 
+  Calls: Det_ReportRuntimeError/36 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitUnitStatus/12 (write) Adc_InitUnitStatus/12 (write) Adc_ValidateNotBusyNoQueue/4 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_StopSwGroupConversion/15 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) 
+  Availability: not-ready
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_SetupResultBuffer/23 (write) Adc_ValidateSetupBufferNotBusy/8 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateNotBusyNoPrio/5 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_ValidateStateNotIdle/10 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (write) Adc_EnableGroupNotification/28 (write) Adc_DisableGroupNotification/29 (write) Adc_GetGroupStatus/30 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: public
+  References: 
+  Referring: Adc_Init/22 (write) Adc_Init/22 (read) Adc_InitUnitStatus/12 (read) Adc_InitGroupsStatus/11 (read) Adc_InitGroupsStatus/11 (read) Adc_DeInit/24 (read) Adc_DeInit/24 (write) Adc_ValidateDeInitNotBusy/7 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_StartGroupConversion/25 (read) Adc_StartGroupConversion/25 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_StopGroupConversion/26 (read) Adc_StopGroupConversion/26 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusAfterGetStream/21 (read) 
+  Availability: not-ready
+  Varpool flags:
+updating call of Adc_ReadGroup/27 -> __builtin_unreachable/48: Adc_ReportDetRuntimeError (4, 12);
+  updated to:__builtin_unreachable ();
+updating call of Adc_ReadGroup/27 -> __builtin_unreachable/48: Adc_ReportDetRuntimeError (4, 12);
+  updated to:__builtin_unreachable ();
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Adc_CheckCurrentCoreId.part.0/56 (Adc_CheckCurrentCoreId.part.0) @06545000
+  Type: function definition analyzed
+  Visibility: artificial
+  next sharing asm name: 45
+  References: 
+  Referring: 
+  Function Adc_CheckCurrentCoreId.part.0/56 is inline copy in Adc_DeInit/24
+  Clone of Adc_CheckCurrentCoreId.part.0/45
+  Availability: local
+  Function flags: count:365072223 (estimated locally) body local split_part nonfreeing_fn optimize_size
+  Called by: Adc_CheckCurrentCoreId/55 (inlined) (365072223 (estimated locally),0.34 per call) 
+  Calls: 
+Adc_CheckCurrentCoreId/55 (Adc_CheckCurrentCoreId) @06573000
+  Type: function definition analyzed
+  Visibility:
+  next sharing asm name: 13
+  References: 
+  Referring: 
+  Function Adc_CheckCurrentCoreId/55 is inline copy in Adc_DeInit/24
+  Clone of Adc_CheckCurrentCoreId/13
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_DeInit/24 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_CheckCurrentCoreId.part.0/56 (inlined) (365072223 (estimated locally),0.34 per call) 
+Adc_ValidateNotBusyNoQueue/54 (Adc_ValidateNotBusyNoQueue) @06573620
+  Type: function definition analyzed
+  Visibility:
+  next sharing asm name: 4
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function Adc_ValidateNotBusyNoQueue/54 is inline copy in Adc_Calibrate/33
+  Clone of Adc_ValidateNotBusyNoQueue/4
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_Calibrate/33 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (354334800 (estimated locally),0.33 per call) 
+__builtin_unreachable/53 (__builtin_unreachable) @0658b380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_ValidateStateNotIdle.constprop.0/50 (0 (precise),0.00 per call) Adc_ValidateStateNotIdle.constprop.0/50 (0 (precise),0.00 per call) Adc_ValidateStateNotIdle.constprop.0/52 (0 (precise),0.00 per call) Adc_ValidateStateNotIdle.constprop.0/52 (0 (precise),0.00 per call) 
+  Calls: 
+Adc_ValidateStateNotIdle.constprop.0/52 (Adc_ValidateStateNotIdle.constprop) @06514380
+  Type: function definition analyzed
+  Visibility:
+  next sharing asm name: 50
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function Adc_ValidateStateNotIdle.constprop/52 is inline copy in Adc_StopGroupConversion/26
+  Clone of Adc_ValidateStateNotIdle.constprop.0/50
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: Adc_StopGroupConversion/26 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: __builtin_unreachable/53 (0 (precise),0.00 per call) Adc_ReportDetRuntimeError/3 (88583700 (estimated locally),0.08 per call) __builtin_unreachable/53 (0 (precise),0.00 per call) 
+Adc_ValidateNotBusyNoPrio.constprop.0/51 (Adc_ValidateNotBusyNoPrio.constprop) @065737e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function Adc_ValidateNotBusyNoPrio.constprop/51 is inline copy in Adc_StartGroupConversion/25
+  Clone of Adc_ValidateNotBusyNoPrio/5
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: Adc_ValidateStateStartGroupConvNotBusy/9 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (177167400 (estimated locally),0.16 per call) Adc_ReportDetRuntimeError/3 (109561394 (estimated locally),0.10 per call) 
+Adc_ValidateStateNotIdle.constprop.0/50 (Adc_ValidateStateNotIdle.constprop) @065732a0
+  Type: function definition analyzed
+  Visibility:
+  previous sharing asm name: 52
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function Adc_ValidateStateNotIdle.constprop/50 is inline copy in Adc_GetStreamLastPointer/31
+  Clone of Adc_ValidateStateNotIdle/10
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: Adc_GetStreamLastPointer/31 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: __builtin_unreachable/53 (0 (precise),0.00 per call) __builtin_unreachable/53 (0 (precise),0.00 per call) Adc_ReportDetRuntimeError/3 (88583700 (estimated locally),0.08 per call) 
+Adc_StopSwGroupConversion.constprop.0/49 (Adc_StopSwGroupConversion.constprop) @06545ee0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function Adc_StopSwGroupConversion.constprop/49 is inline copy in Adc_StopGroupConversion/26
+  Clone of Adc_StopSwGroupConversion/15
+  Availability: local
+  Function flags: count:283857608 (estimated locally) local optimize_size
+  Called by: Adc_UpdateStatusStopConversion/16 (inlined) (283857608 (estimated locally),0.26 per call) 
+  Calls: Adc_Ipw_StopCurrentConversion/41 (20933363 (estimated locally),0.02 per call) Adc_Ipw_RemoveFromQueue/42 (96511588 (estimated locally),0.09 per call) 
+Adc_ValidateStateNotIdle.part.0/46 (Adc_ValidateStateNotIdle.part.0) @06444b60
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly artificial
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function Adc_ValidateStateNotIdle.part.0/46 is inline copy in Adc_ReadGroup/27
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local split_part optimize_size
+  Called by: Adc_ReadGroup/27 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (177167400 (estimated locally),0.16 per call) 
+Adc_CheckCurrentCoreId.part.0/45 (Adc_CheckCurrentCoreId.part.0) @06444000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly artificial
+  previous sharing asm name: 56
+  References: 
+  Referring: 
+  Function Adc_CheckCurrentCoreId.part.0/45 is inline copy in Adc_Init/22
+  Availability: local
+  Function flags: count:365072223 (estimated locally) body local split_part nonfreeing_fn optimize_size
+  Called by: Adc_CheckCurrentCoreId/13 (inlined) (365072223 (estimated locally),0.34 per call) 
+  Calls: 
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 (116930483 (estimated locally),0.11 per call) 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_ReadGroup/27 (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion.constprop.0/49 (96511588 (estimated locally),0.09 per call) Adc_UpdateSwQueueIndexNoInt/19 (2119456 (estimated locally),0.00 per call) 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_StopSwGroupConversion.constprop.0/49 (20933363 (estimated locally),0.02 per call) 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_UpdateSwQueueIndexNoInt/19 (719774 (estimated locally),0.00 per call) Adc_UpdateStatusStopConversion/16 (46836505 (estimated locally),0.04 per call) Adc_UpdateStatusStartConversion/14 (277160682 (estimated locally),0.26 per call) 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 (77174118 (estimated locally),0.07 per call) Adc_UpdateStatusStartConversion/14 (277160682 (estimated locally),0.26 per call) 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_UpdateStatusStartConversion/14 (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_DeInit/24 (116930483 (estimated locally),0.11 per call) 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_ReportDetRuntimeError/3 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Init/22 (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Calibrate/33 (1073741824 (estimated locally),1.00 per call) Adc_GetStreamLastPointer/31 (1073741824 (estimated locally),1.00 per call) Adc_ReadGroup/27 (1073741824 (estimated locally),1.00 per call) Adc_StopGroupConversion/26 (1073741824 (estimated locally),1.00 per call) Adc_StartGroupConversion/25 (1073741824 (estimated locally),1.00 per call) Adc_DeInit/24 (1073741824 (estimated locally),1.00 per call) Adc_Init/22 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 (23666730 (estimated locally),0.02 per call) Adc_Ipw_Calibrate/44 (116930483 (estimated locally),0.11 per call) Adc_ValidateCheckGroupNotConversion/6 (354334800 (estimated locally),0.33 per call) Adc_ValidateNotBusyNoQueue/54 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusAfterGetStream/21 (inlined) (177167400 (estimated locally),0.16 per call) Adc_ValidateStateNotIdle.constprop.0/50 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusReadGroup/17 (inlined) (235632642 (estimated locally),0.22 per call) Adc_Ipw_ReadGroup/43 (354334800 (estimated locally),0.33 per call) Adc_ValidateStateNotIdle.part.0/46 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStopConversion/16 (inlined) (354334800 (estimated locally),0.33 per call) Adc_ValidateStateNotIdle.constprop.0/52 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_UpdateStatusStartConversion/14 (inlined) (354334800 (estimated locally),0.33 per call) Adc_ValidateStateStartGroupConvNotBusy/9 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/0 (read) Adc_apxCfgPtr/0 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 (23666730 (estimated locally),0.02 per call) Adc_Ipw_DeInit/37 (116930483 (estimated locally),0.11 per call) Adc_ValidateDeInitNotBusy/7 (inlined) (354334800 (estimated locally),0.33 per call) Adc_CheckCurrentCoreId/55 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_ValidateSetupBufferNotBusy/8 (inlined) (1073741824 (estimated locally),1.00 per call) 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/0 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_ReportDetRuntimeError/3 (71717363 (estimated locally),0.07 per call) Adc_Ipw_Init/35 (354334800 (estimated locally),0.33 per call) Adc_InitGroupsStatus/11 (inlined) (354334800 (estimated locally),0.33 per call) Adc_InitUnitStatus/12 (inlined) (354334800 (estimated locally),0.33 per call) Adc_CheckCurrentCoreId/13 (inlined) (1073741824 (estimated locally),1.00 per call) Adc_GetCoreID/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_UpdateStatusAfterGetStream/21 (Adc_UpdateStatusAfterGetStream) @0635bd20
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function Adc_UpdateStatusAfterGetStream/21 is inline copy in Adc_GetStreamLastPointer/31
+  Availability: local
+  Function flags: count:177167400 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_GetStreamLastPointer/31 (inlined) (177167400 (estimated locally),0.16 per call) 
+  Calls: 
+Adc_UpdateStatusReadGroupInt/20 (Adc_UpdateStatusReadGroupInt) @0635b7e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function Adc_UpdateStatusReadGroupInt/20 is inline copy in Adc_ReadGroup/27
+  Availability: local
+  Function flags: count:155517543 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 (inlined) (155517543 (estimated locally),0.14 per call) 
+  Calls: 
+Adc_UpdateSwQueueIndexNoInt/19 (Adc_UpdateSwQueueIndexNoInt) @0635b2a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function Adc_UpdateSwQueueIndexNoInt/19 is inline copy in Adc_ReadGroup/27
+  Availability: local
+  Function flags: count:8724534 (estimated locally) body local optimize_size
+  Called by: Adc_UpdateStatusReadGroupNoInt/18 (inlined) (8724534 (estimated locally),0.01 per call) 
+  Calls: Adc_Ipw_StartNormalConversion/40 (719774 (estimated locally),0.00 per call) Adc_Ipw_RemoveFromQueue/42 (2119456 (estimated locally),0.00 per call) 
+Adc_UpdateStatusReadGroupNoInt/18 (Adc_UpdateStatusReadGroupNoInt) @0635bee0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) 
+  Referring: 
+  Function Adc_UpdateStatusReadGroupNoInt/18 is inline copy in Adc_ReadGroup/27
+  Availability: local
+  Function flags: count:80115099 (estimated locally) body local optimize_size
+  Called by: Adc_UpdateStatusReadGroup/17 (inlined) (80115099 (estimated locally),0.07 per call) 
+  Calls: Adc_UpdateSwQueueIndexNoInt/19 (inlined) (8724534 (estimated locally),0.01 per call) 
+Adc_UpdateStatusReadGroup/17 (Adc_UpdateStatusReadGroup) @0635bc40
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function Adc_UpdateStatusReadGroup/17 is inline copy in Adc_ReadGroup/27
+  Availability: local
+  Function flags: count:235632642 (estimated locally) body local optimize_size
+  Called by: Adc_ReadGroup/27 (inlined) (235632642 (estimated locally),0.22 per call) 
+  Calls: Adc_UpdateStatusReadGroupInt/20 (inlined) (155517543 (estimated locally),0.14 per call) Adc_UpdateStatusReadGroupNoInt/18 (inlined) (80115099 (estimated locally),0.07 per call) 
+Adc_UpdateStatusStopConversion/16 (Adc_UpdateStatusStopConversion) @0635b9a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (read) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function Adc_UpdateStatusStopConversion/16 is inline copy in Adc_StopGroupConversion/26
+  Availability: local
+  Function flags: count:354334800 (estimated locally) body local optimize_size
+  Called by: Adc_StopGroupConversion/26 (inlined) (354334800 (estimated locally),0.33 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (57452780 (estimated locally),0.05 per call) Adc_Ipw_StartNormalConversion/40 (46836505 (estimated locally),0.04 per call) Adc_StopSwGroupConversion.constprop.0/49 (inlined) (283857608 (estimated locally),0.26 per call) 
+Adc_StopSwGroupConversion/15 (Adc_StopSwGroupConversion) @0635b700
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:536870913 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_UpdateStatusStartConversion/14 (Adc_UpdateStatusStartConversion) @0635b460
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (read) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function Adc_UpdateStatusStartConversion/14 is inline copy in Adc_StartGroupConversion/25
+  Availability: local
+  Function flags: count:354334800 (estimated locally) body local optimize_size
+  Called by: Adc_StartGroupConversion/25 (inlined) (354334800 (estimated locally),0.33 per call) 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (77174118 (estimated locally),0.07 per call) Adc_Ipw_StartNormalConversion/40 (277160682 (estimated locally),0.26 per call) SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (277160682 (estimated locally),0.26 per call) SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (354334800 (estimated locally),0.33 per call) 
+Adc_CheckCurrentCoreId/13 (Adc_CheckCurrentCoreId) @0635b1c0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  previous sharing asm name: 55
+  References: 
+  Referring: 
+  Function Adc_CheckCurrentCoreId/13 is inline copy in Adc_Init/22
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_Init/22 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_CheckCurrentCoreId.part.0/45 (inlined) (365072223 (estimated locally),0.34 per call) 
+Adc_InitUnitStatus/12 (Adc_InitUnitStatus) @061edd20
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) Adc_axUnitStatus/2 (write) Adc_axUnitStatus/2 (write) 
+  Referring: 
+  Function Adc_InitUnitStatus/12 is inline copy in Adc_Init/22
+  Availability: local
+  Function flags: count:354334800 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_Init/22 (inlined) (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_InitGroupsStatus/11 (Adc_InitGroupsStatus) @061ed7e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_axGroupStatus/1 (write) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function Adc_InitGroupsStatus/11 is inline copy in Adc_Init/22
+  Availability: local
+  Function flags: count:354334800 (estimated locally) body local nonfreeing_fn optimize_size
+  Called by: Adc_Init/22 (inlined) (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_ValidateStateNotIdle/10 (Adc_ValidateStateNotIdle) @061ed2a0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_ValidateStateStartGroupConvNotBusy/9 (Adc_ValidateStateStartGroupConvNotBusy) @061edee0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function Adc_ValidateStateStartGroupConvNotBusy/9 is inline copy in Adc_StartGroupConversion/25
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_StartGroupConversion/25 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_ValidateNotBusyNoPrio.constprop.0/51 (inlined) (1073741824 (estimated locally),1.00 per call) 
+Adc_ValidateSetupBufferNotBusy/8 (Adc_ValidateSetupBufferNotBusy) @061edc40
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axGroupStatus/1 (read) 
+  Referring: 
+  Function Adc_ValidateSetupBufferNotBusy/8 is inline copy in Adc_SetupResultBuffer/23
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_SetupResultBuffer/23 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (354334800 (estimated locally),0.33 per call) 
+Adc_ValidateDeInitNotBusy/7 (Adc_ValidateDeInitNotBusy) @061ed9a0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Function Adc_ValidateDeInitNotBusy/7 is inline copy in Adc_DeInit/24
+  Availability: local
+  Function flags: count:354334800 (estimated locally) body local optimize_size
+  Called by: Adc_DeInit/24 (inlined) (354334800 (estimated locally),0.33 per call) 
+  Calls: Adc_ValidateCheckGroupNotConversion/6 (116930483 (estimated locally),0.11 per call) Adc_ValidateNotBusyNoQueue/4 (inlined) (208199074 (estimated locally),0.19 per call) 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axGroupStatus/1 (read) Adc_apxCfgPtr/0 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) body local optimize_size
+  Called by: Adc_Calibrate/33 (354334800 (estimated locally),0.33 per call) Adc_ValidateDeInitNotBusy/7 (116930483 (estimated locally),0.11 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (233556025 (estimated locally),1.98 per call) 
+Adc_ValidateNotBusyNoPrio/5 (Adc_ValidateNotBusyNoPrio) @061ed460
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_ValidateNotBusyNoQueue/4 (Adc_ValidateNotBusyNoQueue) @061ed1c0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  previous sharing asm name: 54
+  References: Adc_axUnitStatus/2 (read) 
+  Referring: 
+  Function Adc_ValidateNotBusyNoQueue/4 is inline copy in Adc_DeInit/24
+  Availability: local
+  Function flags: count:208199074 (estimated locally) body local optimize_size
+  Called by: Adc_ValidateDeInitNotBusy/7 (inlined) (208199074 (estimated locally),0.19 per call) 
+  Calls: Adc_ReportDetRuntimeError/3 (68705693 (estimated locally),0.06 per call) 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_ValidateNotBusyNoQueue/54 (354334800 (estimated locally),0.33 per call) Adc_ValidateStateNotIdle.constprop.0/52 (88583700 (estimated locally),0.08 per call) Adc_ValidateNotBusyNoPrio.constprop.0/51 (177167400 (estimated locally),0.16 per call) Adc_ValidateNotBusyNoPrio.constprop.0/51 (109561394 (estimated locally),0.10 per call) Adc_ValidateStateNotIdle.constprop.0/50 (88583700 (estimated locally),0.08 per call) Adc_Calibrate/33 (23666730 (estimated locally),0.02 per call) Adc_DeInit/24 (23666730 (estimated locally),0.02 per call) Adc_Init/22 (71717363 (estimated locally),0.07 per call) Adc_UpdateStatusStopConversion/16 (57452780 (estimated locally),0.05 per call) Adc_ValidateStateNotIdle.part.0/46 (177167400 (estimated locally),0.16 per call) Adc_ValidateCheckGroupNotConversion/6 (233556025 (estimated locally),1.98 per call) Adc_ValidateNotBusyNoQueue/4 (68705693 (estimated locally),0.06 per call) Adc_ValidateSetupBufferNotBusy/8 (354334800 (estimated locally),0.33 per call) 
+  Calls: Det_ReportRuntimeError/36 (1073741824 (estimated locally),1.00 per call) 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Adc_UpdateStatusStartConversion/14 (read) Adc_StopSwGroupConversion.constprop.0/49 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_InitUnitStatus/12 (write) Adc_ValidateNotBusyNoQueue/4 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_StopSwGroupConversion.constprop.0/49 (read) Adc_InitUnitStatus/12 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_StopSwGroupConversion.constprop.0/49 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateStatusStartConversion/14 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_ValidateNotBusyNoQueue/54 (read) 
+  Availability: available
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Adc_DisableGroupNotification/29 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_InitGroupsStatus/11 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusAfterGetStream/21 (write) Adc_ValidateSetupBufferNotBusy/8 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_ValidateStateNotIdle.constprop.0/50 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusReadGroupInt/20 (write) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusReadGroupInt/20 (read) Adc_UpdateStatusAfterGetStream/21 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_ValidateStateNotIdle.constprop.0/50 (read) Adc_ValidateNotBusyNoPrio.constprop.0/51 (read) Adc_ValidateStateNotIdle.part.0/46 (read) Adc_ValidateStateNotIdle.part.0/46 (read) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStartConversion/14 (write) Adc_UpdateStatusStopConversion/16 (read) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_GetGroupStatus/30 (read) Adc_UpdateStatusReadGroupNoInt/18 (write) Adc_SetupResultBuffer/23 (write) Adc_EnableGroupNotification/28 (write) Adc_InitGroupsStatus/11 (write) Adc_UpdateStatusAfterGetStream/21 (read) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_UpdateStatusStopConversion/16 (write) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_ValidateStateNotIdle.constprop.0/52 (read) Adc_ValidateStateNotIdle.constprop.0/52 (read) 
+  Availability: available
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Adc_ValidateDeInitNotBusy/7 (read) Adc_UpdateStatusReadGroupNoInt/18 (read) Adc_StopGroupConversion/26 (read) Adc_ValidateStateStartGroupConvNotBusy/9 (read) Adc_InitUnitStatus/12 (read) Adc_StartGroupConversion/25 (read) Adc_UpdateStatusReadGroup/17 (read) Adc_UpdateStatusAfterGetStream/21 (read) Adc_StartGroupConversion/25 (read) Adc_UpdateStatusReadGroupInt/20 (read) Adc_Init/22 (write) Adc_Init/22 (read) Adc_StopGroupConversion/26 (read) Adc_InitGroupsStatus/11 (read) Adc_UpdateSwQueueIndexNoInt/19 (read) Adc_UpdateStatusStopConversion/16 (read) Adc_ValidateCheckGroupNotConversion/6 (read) Adc_DeInit/24 (read) Adc_DeInit/24 (write) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) Adc_GetStreamLastPointer/31 (read) 
+  Availability: available
+  Varpool flags:
+Materializing clones
+cloning Adc_ValidateNotBusyNoPrio/5 to Adc_ValidateNotBusyNoPrio.constprop/51
+    m_always_copy_start: 3
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+                             1. IPA_PARAM_OP_COPY , base_index: 1, prev_clone_index: 1
+Adc_ValidateNotBusyNoPrio (Adc_GroupType Group, boolean Implicitly, uint32 CoreId)
+{
+  Adc_StatusType Conversion;
+  Std_ReturnType ValidState;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = (int) Group_4(D);
+  Conversion_6 ={v} Adc_axGroupStatus[_1].Conversion;
+  # DEBUG Conversion => Conversion_6
+  # DEBUG BEGIN_STMT
+  if (Implicitly_7(D) != 0)
+    goto <bb 5>; [50.00%]
+  else
+    goto <bb 3>; [50.00%]
+
+  <bb 3> [local count: 536870913]:
+  if (Conversion_6 != 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 5>; [67.00%]
+
+  <bb 4> [local count: 177167400]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (2, 11);
+  goto <bb 9>; [100.00%]
+
+  <bb 5> [local count: 896574425]:
+  # DEBUG BEGIN_STMT
+  if (Implicitly_7(D) != 0)
+    goto <bb 6>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 6> [local count: 448287212]:
+  if (Conversion_6 != 0)
+    goto <bb 7>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 7> [local count: 224143606]:
+  if (Conversion_6 != 3)
+    goto <bb 8>; [48.88%]
+  else
+    goto <bb 9>; [51.12%]
+
+  <bb 8> [local count: 109561394]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (2, 11);
+
+  <bb 9> [local count: 1073741824]:
+  # ValidState_2 = PHI <1(4), 1(8), 0(6), 0(5), 0(7)>
+  # DEBUG ValidState => ValidState_2
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return ValidState_2;
+
+}
+
+
+Adc_ValidateNotBusyNoPrio.constprop (Adc_GroupType Group, boolean Implicitly)
+{
+  Std_ReturnType ValidState;
+  Adc_StatusType Conversion;
+  uint32 CoreId;
+
+  <bb 10> [local count: 1073741824]:
+  # DEBUG D#4 s=> CoreId
+  # DEBUG CoreId => D#4
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _2 = (int) Group_1(D);
+  Conversion_3 ={v} Adc_axGroupStatus[_2].Conversion;
+  # DEBUG Conversion => Conversion_3
+  # DEBUG BEGIN_STMT
+  if (Implicitly_4(D) != 0)
+    goto <bb 5>; [50.00%]
+  else
+    goto <bb 3>; [50.00%]
+
+  <bb 3> [local count: 536870913]:
+  if (Conversion_3 != 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 5>; [67.00%]
+
+  <bb 4> [local count: 177167400]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (2, 11);
+  goto <bb 9>; [100.00%]
+
+  <bb 5> [local count: 896574425]:
+  # DEBUG BEGIN_STMT
+  if (Implicitly_4(D) != 0)
+    goto <bb 6>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 6> [local count: 448287212]:
+  if (Conversion_3 != 0)
+    goto <bb 7>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 7> [local count: 224143606]:
+  if (Conversion_3 != 3)
+    goto <bb 8>; [48.88%]
+  else
+    goto <bb 9>; [51.12%]
+
+  <bb 8> [local count: 109561394]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (2, 11);
+
+  <bb 9> [local count: 1073741824]:
+  # ValidState_5 = PHI <1(4), 0(5), 0(6), 0(7), 1(8)>
+  # DEBUG ValidState => ValidState_5
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return ValidState_5;
+
+}
+
+
+cloning Adc_ValidateStateNotIdle/10 to Adc_ValidateStateNotIdle.constprop/50
+    m_always_copy_start: 3
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+                             1. IPA_PARAM_OP_COPY , base_index: 1, prev_clone_index: 1
+Adc_ValidateStateNotIdle (uint8 ServiceId, Adc_GroupType Group, uint32 CoreId)
+{
+  Std_ReturnType ValidState;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  switch (ServiceId_9(D)) <default: <L15>, case 3: <L5>, case 4: <L0>, case 11: <L9>>
+
+  <bb 3> [local count: 268435456]:
+<L0>:
+  # DEBUG D#1 => CoreId_1(D)
+  ValidState_2 = Adc_ValidateStateNotIdle.part.0 (ServiceId_9(D), Group_11(D));
+  goto <bb 8>; [100.00%]
+
+  <bb 4> [local count: 268435456]:
+<L5>:
+  # DEBUG BEGIN_STMT
+  _3 = (int) Group_11(D);
+  _4 ={v} Adc_axGroupStatus[_3].Conversion;
+  if (_4 == 0)
+    goto <bb 5>; [33.00%]
+  else
+    goto <bb 8>; [67.00%]
+
+  <bb 5> [local count: 88583700]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (ServiceId_9(D), 12);
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+  goto <bb 8>; [100.00%]
+
+  <bb 6> [local count: 268435456]:
+<L9>:
+  # DEBUG BEGIN_STMT
+  _5 = (int) Group_11(D);
+  _6 ={v} Adc_axGroupStatus[_5].Conversion;
+  if (_6 == 0)
+    goto <bb 7>; [33.00%]
+  else
+    goto <bb 8>; [67.00%]
+
+  <bb 7> [local count: 88583700]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (ServiceId_9(D), 12);
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+
+  <bb 8> [local count: 1073741824]:
+  # ValidState_7 = PHI <ValidState_2(3), 1(5), 1(7), 0(2), 0(4), 0(6)>
+<L15>:
+  # DEBUG ValidState => ValidState_7
+  # DEBUG BEGIN_STMT
+  return ValidState_7;
+
+}
+
+
+Adc_ValidateStateNotIdle.constprop (uint8 ServiceId, Adc_GroupType Group)
+{
+  Std_ReturnType ValidState;
+  uint32 CoreId;
+
+  <bb 9> [local count: 1073741824]:
+  # DEBUG D#7 s=> CoreId
+  # DEBUG CoreId => D#7
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG D#5 s=> CoreId
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  switch (ServiceId_1(D)) <default: <L3>, case 3: <L1>, case 4: <L0>, case 11: <L2>>
+
+  <bb 3> [local count: 268435456]:
+<L0>:
+  # DEBUG D#1 => D#5
+  ValidState_3 = Adc_ValidateStateNotIdle.part.0 (ServiceId_1(D), Group_2(D));
+  goto <bb 8>; [100.00%]
+
+  <bb 4> [local count: 268435456]:
+<L1>:
+  # DEBUG BEGIN_STMT
+  _4 = (int) Group_2(D);
+  _5 ={v} Adc_axGroupStatus[_4].Conversion;
+  if (_5 == 0)
+    goto <bb 5>; [33.00%]
+  else
+    goto <bb 8>; [67.00%]
+
+  <bb 5> [local count: 88583700]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (ServiceId_1(D), 12);
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+  goto <bb 8>; [100.00%]
+
+  <bb 6> [local count: 268435456]:
+<L2>:
+  # DEBUG BEGIN_STMT
+  _6 = (int) Group_2(D);
+  _7 ={v} Adc_axGroupStatus[_6].Conversion;
+  if (_7 == 0)
+    goto <bb 7>; [33.00%]
+  else
+    goto <bb 8>; [67.00%]
+
+  <bb 7> [local count: 88583700]:
+  # DEBUG BEGIN_STMT
+  Adc_ReportDetRuntimeError (ServiceId_1(D), 12);
+  # DEBUG BEGIN_STMT
+  # DEBUG ValidState => 1
+
+  <bb 8> [local count: 1073741824]:
+  # ValidState_8 = PHI <0(2), ValidState_3(3), 0(4), 1(5), 0(6), 1(7)>
+<L3>:
+  # DEBUG ValidState => ValidState_8
+  # DEBUG BEGIN_STMT
+  return ValidState_8;
+
+}
+
+
+cloning Adc_StopSwGroupConversion/15 to Adc_StopSwGroupConversion.constprop/49
+Adc_StopSwGroupConversion (Adc_QueueIndexType * RemovedPos, Adc_GroupType Group, Adc_HwUnitType Unit, uint32 CoreId)
+{
+  Adc_QueueIndexType NumOfSwNormalQueue;
+  Adc_QueueIndexType SwNormalQueueIndex;
+  Std_ReturnType TimeOutStatus;
+
+  <bb 2> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  # DEBUG TimeOutStatus => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = (int) Unit_13(D);
+  _2 ={v} Adc_axUnitStatus[_1].SwNormalQueueIndex;
+  *RemovedPos_15(D) = _2;
+  # DEBUG BEGIN_STMT
+  NumOfSwNormalQueue_17 ={v} Adc_axUnitStatus[_1].SwNormalQueueIndex;
+  # DEBUG NumOfSwNormalQueue => NumOfSwNormalQueue_17
+  # DEBUG BEGIN_STMT
+  # DEBUG SwNormalQueueIndex => 0
+  goto <bb 8>; [100.00%]
+
+  <bb 3> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _4 = (int) SwNormalQueueIndex_9;
+  _5 ={v} Adc_axUnitStatus[_1].SwNormalQueue[_4];
+  if (_5 == Group_18(D))
+    goto <bb 4>; [34.00%]
+  else
+    goto <bb 7>; [66.00%]
+
+  <bb 4> [local count: 182536112]:
+  # DEBUG BEGIN_STMT
+  *RemovedPos_15(D) = SwNormalQueueIndex_9;
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex_9 == 0)
+    goto <bb 5>; [21.69%]
+  else
+    goto <bb 6>; [78.31%]
+
+  <bb 5> [local count: 39592082]:
+  # DEBUG BEGIN_STMT
+  TimeOutStatus_22 = Adc_Ipw_StopCurrentConversion (Unit_13(D), Group_18(D), CoreId_20(D));
+  # DEBUG TimeOutStatus => TimeOutStatus_22
+
+  <bb 6> [local count: 182536112]:
+  # TimeOutStatus_6 = PHI <TimeOutStatus_8(4), TimeOutStatus_22(5)>
+  # DEBUG TimeOutStatus => TimeOutStatus_6
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_RemoveFromQueue (Unit_13(D), SwNormalQueueIndex_9);
+
+  <bb 7> [local count: 536870913]:
+  # TimeOutStatus_7 = PHI <TimeOutStatus_8(3), TimeOutStatus_6(6)>
+  # DEBUG TimeOutStatus => TimeOutStatus_7
+  # DEBUG BEGIN_STMT
+  SwNormalQueueIndex_24 = SwNormalQueueIndex_9 + 1;
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_24
+
+  <bb 8> [local count: 1073741824]:
+  # TimeOutStatus_8 = PHI <0(2), TimeOutStatus_7(7)>
+  # SwNormalQueueIndex_9 = PHI <0(2), SwNormalQueueIndex_24(7)>
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_9
+  # DEBUG TimeOutStatus => TimeOutStatus_8
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex_9 < NumOfSwNormalQueue_17)
+    goto <bb 3>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 9> [local count: 536870913]:
+  # TimeOutStatus_3 = PHI <TimeOutStatus_8(8)>
+  # DEBUG BEGIN_STMT
+  return TimeOutStatus_3;
+
+}
+
+
+Adc_StopSwGroupConversion.constprop (Adc_QueueIndexType * RemovedPos, Adc_GroupType Group, Adc_HwUnitType Unit, uint32 CoreId)
+{
+  Std_ReturnType TimeOutStatus;
+  Adc_QueueIndexType SwNormalQueueIndex;
+  Adc_QueueIndexType NumOfSwNormalQueue;
+
+  <bb 10> [local count: 536870913]:
+
+  <bb 2> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  # DEBUG TimeOutStatus => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _2 = (int) Unit_1(D);
+  _3 ={v} Adc_axUnitStatus[_2].SwNormalQueueIndex;
+  *RemovedPos_4(D) = _3;
+  # DEBUG BEGIN_STMT
+  NumOfSwNormalQueue_5 ={v} Adc_axUnitStatus[_2].SwNormalQueueIndex;
+  # DEBUG NumOfSwNormalQueue => NumOfSwNormalQueue_5
+  # DEBUG BEGIN_STMT
+  # DEBUG SwNormalQueueIndex => 0
+  goto <bb 8>; [100.00%]
+
+  <bb 3> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _7 = (int) SwNormalQueueIndex_6;
+  _8 ={v} Adc_axUnitStatus[_2].SwNormalQueue[_7];
+  if (_8 == Group_9(D))
+    goto <bb 4>; [34.00%]
+  else
+    goto <bb 7>; [66.00%]
+
+  <bb 4> [local count: 182536112]:
+  # DEBUG BEGIN_STMT
+  *RemovedPos_4(D) = SwNormalQueueIndex_6;
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex_6 == 0)
+    goto <bb 5>; [21.69%]
+  else
+    goto <bb 6>; [78.31%]
+
+  <bb 5> [local count: 39592082]:
+  # DEBUG BEGIN_STMT
+  TimeOutStatus_11 = Adc_Ipw_StopCurrentConversion (Unit_1(D), Group_9(D), CoreId_10(D));
+  # DEBUG TimeOutStatus => TimeOutStatus_11
+
+  <bb 6> [local count: 182536112]:
+  # TimeOutStatus_14 = PHI <TimeOutStatus_15(4), TimeOutStatus_11(5)>
+  # DEBUG TimeOutStatus => TimeOutStatus_14
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_RemoveFromQueue (Unit_1(D), SwNormalQueueIndex_6);
+
+  <bb 7> [local count: 536870913]:
+  # TimeOutStatus_16 = PHI <TimeOutStatus_15(3), TimeOutStatus_14(6)>
+  # DEBUG TimeOutStatus => TimeOutStatus_16
+  # DEBUG BEGIN_STMT
+  SwNormalQueueIndex_12 = SwNormalQueueIndex_6 + 1;
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_12
+
+  <bb 8> [local count: 1073741824]:
+  # TimeOutStatus_15 = PHI <0(2), TimeOutStatus_16(7)>
+  # SwNormalQueueIndex_6 = PHI <0(2), SwNormalQueueIndex_12(7)>
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_6
+  # DEBUG TimeOutStatus => TimeOutStatus_15
+  # DEBUG BEGIN_STMT
+  if (NumOfSwNormalQueue_5 > SwNormalQueueIndex_6)
+    goto <bb 3>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 9> [local count: 536870913]:
+  # TimeOutStatus_13 = PHI <TimeOutStatus_15(8)>
+  # DEBUG BEGIN_STMT
+  return TimeOutStatus_13;
+
+}
+
+
+Materialization Call site updates done.
+
+Reclaiming functions: Adc_StopSwGroupConversion/15 Adc_ValidateStateNotIdle/10 Adc_ValidateNotBusyNoPrio/5
+Reclaiming variables:
+Clearing address taken flags:
+updating call of Adc_StartGroupConversion/25 -> Adc_ValidateNotBusyNoPrio.constprop/51: ValidState_40 = Adc_ValidateNotBusyNoPrio (Group_21(D), Implicitly_39, CoreId.16_8);
+    m_always_copy_start: 3
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+                             1. IPA_PARAM_OP_COPY , base_index: 1, prev_clone_index: 1
+  updated to:ValidState_40 = Adc_ValidateNotBusyNoPrio.constprop (Group_21(D), Implicitly_39);
+updating call of Adc_StopGroupConversion/26 -> Adc_ValidateStateNotIdle.constprop/52: _3 = Adc_ValidateStateNotIdle (3, Group_21(D), CoreId.19_2);
+    m_always_copy_start: 3
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+                             1. IPA_PARAM_OP_COPY , base_index: 1, prev_clone_index: 1
+  updated to:_3 = Adc_ValidateStateNotIdle.constprop (3, Group_21(D));
+updating call of Adc_StopGroupConversion/26 -> __builtin_unreachable/53: ValidState_26 = Adc_ValidateStateNotIdle.part.0 (3, Group_21(D));
+  updated to:__builtin_unreachable ();
+updating call of Adc_StopGroupConversion/26 -> __builtin_unreachable/53: Adc_ReportDetRuntimeError (3, 12);
+  updated to:__builtin_unreachable ();
+updating call of Adc_StopGroupConversion/26 -> Adc_StopSwGroupConversion.constprop/49: TimeOutStatus_48 = Adc_StopSwGroupConversion (&RemovedPos, Group_21(D), LogicalHwUnitId_24, CoreId.22_16);
+  updated to:TimeOutStatus_48 = Adc_StopSwGroupConversion.constprop (&RemovedPos, Group_21(D), LogicalHwUnitId_24, CoreId.22_16);
+updating call of Adc_GetStreamLastPointer/31 -> Adc_ValidateStateNotIdle.constprop/50: _3 = Adc_ValidateStateNotIdle (11, Group_38(D), CoreId.31_2);
+    m_always_copy_start: 3
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+                             1. IPA_PARAM_OP_COPY , base_index: 1, prev_clone_index: 1
+  updated to:_3 = Adc_ValidateStateNotIdle.constprop (11, Group_38(D));
+updating call of Adc_GetStreamLastPointer/31 -> __builtin_unreachable/53: ValidState_50 = Adc_ValidateStateNotIdle.part.0 (11, Group_38(D));
+  updated to:__builtin_unreachable ();
+updating call of Adc_GetStreamLastPointer/31 -> __builtin_unreachable/53: Adc_ReportDetRuntimeError (11, 12);
+  updated to:__builtin_unreachable ();
+Trivially needed variables: Adc_axUnitStatus/2 Adc_axGroupStatus/1 Adc_apxCfgPtr/0
+Removing variables:
+
+Final Symbol table:
+
+__builtin_unreachable/53 (__builtin_unreachable) @0658b380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/44 (Adc_Ipw_Calibrate) @063cad20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_ReadGroup/43 (Adc_Ipw_ReadGroup) @063ca2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/42 (Adc_Ipw_RemoveFromQueue) @063ca0e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/41 (Adc_Ipw_StopCurrentConversion) @063ca000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_StartNormalConversion/40 (Adc_Ipw_StartNormalConversion) @0425ac40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01/39 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_01) @0425ab60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01/38 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_01) @0425a9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_DeInit/37 (Adc_Ipw_DeInit) @0425a1c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Det_ReportRuntimeError/36 (Det_ReportRuntimeError) @0621f2a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Init/35 (Adc_Ipw_Init) @0621fc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_GetCoreID/34 (Adc_GetCoreID) @0621fb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Calibrate/33 (Adc_Calibrate) @0621f700
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_GetVersionInfo/32 (Adc_GetVersionInfo) @0621f460
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_GetStreamLastPointer/31 (Adc_GetStreamLastPointer) @0621f1c0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_GetGroupStatus/30 (Adc_GetGroupStatus) @06213d20
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_DisableGroupNotification/29 (Adc_DisableGroupNotification) @062137e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_EnableGroupNotification/28 (Adc_EnableGroupNotification) @062132a0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_ReadGroup/27 (Adc_ReadGroup) @06213ee0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_StopGroupConversion/26 (Adc_StopGroupConversion) @06213c40
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_StartGroupConversion/25 (Adc_StartGroupConversion) @062139a0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_DeInit/24 (Adc_DeInit) @06213700
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_SetupResultBuffer/23 (Adc_SetupResultBuffer) @06213460
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Init/22 (Adc_Init) @062131c0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_ValidateCheckGroupNotConversion/6 (Adc_ValidateCheckGroupNotConversion) @061ed700
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly asm_written
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:118111600 (estimated locally) local optimize_size
+  Called by: 
+  Calls: 
+Adc_ReportDetRuntimeError/3 (Adc_ReportDetRuntimeError) @061e9e00
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly asm_written
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: 
+  Calls: 
+Adc_axUnitStatus/2 (Adc_axUnitStatus) @061e1750
+  Type: variable definition analyzed
+  Visibility: externally_visible asm_written public
+  Aux: @00000001
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+Adc_axGroupStatus/1 (Adc_axGroupStatus) @061e1708
+  Type: variable definition analyzed
+  Visibility: externally_visible asm_written public
+  Aux: @061e1750
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:
+Adc_apxCfgPtr/0 (Adc_apxCfgPtr) @061e1678
+  Type: variable definition analyzed
+  Visibility: externally_visible asm_written public
+  Aux: @061e1708
+  References: 
+  Referring: 
+  Availability: available
+  Varpool flags:

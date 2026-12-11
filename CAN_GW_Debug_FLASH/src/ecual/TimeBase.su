@@ -1,0 +1,3 @@
+../src/ecual/TimeBase.c:18:6:TimeBase_Init	8	static
+../src/ecual/TimeBase.c:30:8:TimeBase_GetMs	8	static
+../src/ecual/TimeBase.c:38:9:TimeBase_PeriodElapsed	16	static

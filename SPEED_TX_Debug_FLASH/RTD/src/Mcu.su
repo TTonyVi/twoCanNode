@@ -1,0 +1,10 @@
+../RTD/src/Mcu.c:679:6:Mcu_Init	12	static
+../RTD/src/Mcu.c:783:16:Mcu_InitRamSection	0	static
+../RTD/src/Mcu.c:838:16:Mcu_InitClock	8	static
+../RTD/src/Mcu.c:890:6:Mcu_SetMode	8	static
+../RTD/src/Mcu.c:939:16:Mcu_DistributePllClock	8	static
+../RTD/src/Mcu.c:995:19:Mcu_GetPllStatus	0	static
+../RTD/src/Mcu.c:1035:15:Mcu_GetResetReason	0	static
+../RTD/src/Mcu.c:1072:18:Mcu_GetResetRawValue	0	static
+../RTD/src/Mcu.c:1310:6:Mcu_DisableCmu	0	static
+../RTD/src/Mcu.c:1387:6:Mcu_SleepOnExit	0	static

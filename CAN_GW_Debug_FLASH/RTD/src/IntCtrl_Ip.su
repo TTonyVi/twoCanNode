@@ -1,0 +1,16 @@
+../RTD/src/IntCtrl_Ip.c:174:6:IntCtrl_Ip_InstallHandlerPrivileged	8	static
+../RTD/src/IntCtrl_Ip.c:224:6:IntCtrl_Ip_EnableIrqPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:253:6:IntCtrl_Ip_DisableIrqPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:283:6:IntCtrl_Ip_SetPriorityPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:339:7:IntCtrl_Ip_GetPriorityPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:386:6:IntCtrl_Ip_ClearPendingPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:505:6:IntCtrl_Ip_SetTargetCoresPrivileged	0	static
+../RTD/src/IntCtrl_Ip.c:642:23:IntCtrl_Ip_Init	16	static
+../RTD/src/IntCtrl_Ip.c:679:23:IntCtrl_Ip_ConfigIrqRouting	24	static
+../RTD/src/IntCtrl_Ip.c:707:6:IntCtrl_Ip_InstallHandler	0	static
+../RTD/src/IntCtrl_Ip.c:719:6:IntCtrl_Ip_EnableIrq	0	static
+../RTD/src/IntCtrl_Ip.c:729:6:IntCtrl_Ip_DisableIrq	0	static
+../RTD/src/IntCtrl_Ip.c:739:6:IntCtrl_Ip_SetPriority	0	static
+../RTD/src/IntCtrl_Ip.c:749:7:IntCtrl_Ip_GetPriority	0	static
+../RTD/src/IntCtrl_Ip.c:759:6:IntCtrl_Ip_ClearPending	0	static
+../RTD/src/IntCtrl_Ip.c:806:6:IntCtrl_Ip_SetTargetCores	0	static

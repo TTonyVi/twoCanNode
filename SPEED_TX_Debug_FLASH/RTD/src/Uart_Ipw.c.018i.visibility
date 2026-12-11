@@ -1,0 +1,1070 @@
+
+Marking local functions: Uart_Ipw_LpuartConvertBaudrateType/43 Uart_Ipw_LpuartConvertStatus/42
+
+
+Marking externally visible functions: Uart_Ipw_GetReceiveStatus/41 Uart_Ipw_GetTransmitStatus/40 Uart_Ipw_AsyncSend/39 Uart_Ipw_AsyncReceive/38 Uart_Ipw_SyncReceive/37 Uart_Ipw_SyncSend/36 Uart_Ipw_SetRxBuffer/35 Uart_Ipw_SetTxBuffer/34 Uart_Ipw_AbortReceivingData/33 Uart_Ipw_AbortSendingData/32 Uart_Ipw_GetBaudrate/31 Uart_Ipw_SetBaudrate/30 Uart_Ipw_Deinit/29 Uart_Ipw_Init/28
+
+
+Marking externally visible variables: Uart_Ipw_apChnConfig/27
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Lpuart_Uart_Ip_GetReceiveStatus/57 (Lpuart_Uart_Ip_GetReceiveStatus) @061d6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_GetReceiveStatus/41 
+  Calls: 
+Lpuart_Uart_Ip_GetTransmitStatus/56 (Lpuart_Uart_Ip_GetTransmitStatus) @061d6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_GetTransmitStatus/40 
+  Calls: 
+Lpuart_Uart_Ip_AsyncSend/55 (Lpuart_Uart_Ip_AsyncSend) @061d68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_AsyncSend/39 
+  Calls: 
+Lpuart_Uart_Ip_AsyncReceive/54 (Lpuart_Uart_Ip_AsyncReceive) @061d6700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_AsyncReceive/38 
+  Calls: 
+Lpuart_Uart_Ip_SyncReceive/53 (Lpuart_Uart_Ip_SyncReceive) @061d6540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_SyncReceive/37 
+  Calls: 
+Lpuart_Uart_Ip_SyncSend/52 (Lpuart_Uart_Ip_SyncSend) @061d6380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_SyncSend/36 
+  Calls: 
+Lpuart_Uart_Ip_SetRxBuffer/51 (Lpuart_Uart_Ip_SetRxBuffer) @061d61c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_SetRxBuffer/35 
+  Calls: 
+Lpuart_Uart_Ip_SetTxBuffer/50 (Lpuart_Uart_Ip_SetTxBuffer) @061d6000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_SetTxBuffer/34 
+  Calls: 
+Lpuart_Uart_Ip_AbortReceivingData/49 (Lpuart_Uart_Ip_AbortReceivingData) @0611be00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_AbortReceivingData/33 
+  Calls: 
+Lpuart_Uart_Ip_AbortSendingData/48 (Lpuart_Uart_Ip_AbortSendingData) @0611bc40
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_AbortSendingData/32 
+  Calls: 
+Lpuart_Uart_Ip_GetBaudRate/47 (Lpuart_Uart_Ip_GetBaudRate) @0611ba80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_GetBaudrate/31 
+  Calls: 
+Lpuart_Uart_Ip_SetBaudRate/46 (Lpuart_Uart_Ip_SetBaudRate) @0611b7e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_SetBaudrate/30 
+  Calls: 
+Lpuart_Uart_Ip_Deinit/45 (Lpuart_Uart_Ip_Deinit) @0611b620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_Deinit/29 
+  Calls: 
+Lpuart_Uart_Ip_Init/44 (Lpuart_Uart_Ip_Init) @0611b460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Uart_Ipw_Init/28 
+  Calls: 
+Uart_Ipw_LpuartConvertBaudrateType/43 (Uart_Ipw_LpuartConvertBaudrateType) @06135d20
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Uart_Ipw_SetBaudrate/30 
+  Calls: 
+Uart_Ipw_LpuartConvertStatus/42 (Uart_Ipw_LpuartConvertStatus) @061357e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: local
+  Function flags: body local optimize_size
+  Called by: Uart_Ipw_GetReceiveStatus/41 Uart_Ipw_GetTransmitStatus/40 
+  Calls: 
+Uart_Ipw_GetReceiveStatus/41 (Uart_Ipw_GetReceiveStatus) @061352a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Uart_Ipw_LpuartConvertStatus/42 Lpuart_Uart_Ip_GetReceiveStatus/57 
+Uart_Ipw_GetTransmitStatus/40 (Uart_Ipw_GetTransmitStatus) @06135ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Uart_Ipw_LpuartConvertStatus/42 Lpuart_Uart_Ip_GetTransmitStatus/56 
+Uart_Ipw_AsyncSend/39 (Uart_Ipw_AsyncSend) @06135c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_AsyncSend/55 
+Uart_Ipw_AsyncReceive/38 (Uart_Ipw_AsyncReceive) @061359a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_AsyncReceive/54 
+Uart_Ipw_SyncReceive/37 (Uart_Ipw_SyncReceive) @06135700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_SyncReceive/53 
+Uart_Ipw_SyncSend/36 (Uart_Ipw_SyncSend) @06135460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_SyncSend/52 
+Uart_Ipw_SetRxBuffer/35 (Uart_Ipw_SetRxBuffer) @061351c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_SetRxBuffer/51 
+Uart_Ipw_SetTxBuffer/34 (Uart_Ipw_SetTxBuffer) @0612de00
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_SetTxBuffer/50 
+Uart_Ipw_AbortReceivingData/33 (Uart_Ipw_AbortReceivingData) @0612d8c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_AbortReceivingData/49 
+Uart_Ipw_AbortSendingData/32 (Uart_Ipw_AbortSendingData) @0612d380
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_AbortSendingData/48 
+Uart_Ipw_GetBaudrate/31 (Uart_Ipw_GetBaudrate) @0612dd20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_GetBaudRate/47 
+Uart_Ipw_SetBaudrate/30 (Uart_Ipw_SetBaudrate) @0612da80
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_SetBaudRate/46 Uart_Ipw_LpuartConvertBaudrateType/43 
+Uart_Ipw_Deinit/29 (Uart_Ipw_Deinit) @0612d7e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (read) Uart_Ipw_apChnConfig/27 (write) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_Deinit/45 
+Uart_Ipw_Init/28 (Uart_Ipw_Init) @0612d540
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Uart_Ipw_apChnConfig/27 (write) Uart_Ipw_apChnConfig/27 (read) 
+  Referring: 
+  Availability: available
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Lpuart_Uart_Ip_Init/44 
+Uart_Ipw_apChnConfig/27 (Uart_Ipw_apChnConfig) @0612c288
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Uart_Ipw_Init/28 (write) Uart_Ipw_Init/28 (read) Uart_Ipw_Deinit/29 (read) Uart_Ipw_Deinit/29 (read) Uart_Ipw_Deinit/29 (write) Uart_Ipw_SetBaudrate/30 (read) Uart_Ipw_SetBaudrate/30 (read) Uart_Ipw_GetBaudrate/31 (read) Uart_Ipw_GetBaudrate/31 (read) Uart_Ipw_AbortSendingData/32 (read) Uart_Ipw_AbortSendingData/32 (read) Uart_Ipw_AbortReceivingData/33 (read) Uart_Ipw_AbortReceivingData/33 (read) Uart_Ipw_SetTxBuffer/34 (read) Uart_Ipw_SetTxBuffer/34 (read) Uart_Ipw_SetRxBuffer/35 (read) Uart_Ipw_SetRxBuffer/35 (read) Uart_Ipw_SyncSend/36 (read) Uart_Ipw_SyncSend/36 (read) Uart_Ipw_SyncReceive/37 (read) Uart_Ipw_SyncReceive/37 (read) Uart_Ipw_AsyncReceive/38 (read) Uart_Ipw_AsyncReceive/38 (read) Uart_Ipw_AsyncSend/39 (read) Uart_Ipw_AsyncSend/39 (read) Uart_Ipw_GetTransmitStatus/40 (read) Uart_Ipw_GetTransmitStatus/40 (read) Uart_Ipw_GetReceiveStatus/41 (read) Uart_Ipw_GetReceiveStatus/41 (read) 
+  Availability: available
+  Varpool flags:
+Uart_Ipw_LpuartConvertBaudrateType (Uart_BaudrateType Baudrate)
+{
+  Lpuart_Uart_Ip_BaudrateType TempBaud;
+  Lpuart_Uart_Ip_BaudrateType D.6441;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempBaud = 1200;
+  # DEBUG BEGIN_STMT
+  switch (Baudrate) <default: <L14> [INV], case 1200: <L0> [INV], case 2400: <L1> [INV], case 4800: <L2> [INV], case 7200: <L3> [INV], case 9600: <L4> [INV], case 14400: <L5> [INV], case 19200: <L6> [INV], case 28800: <L7> [INV], case 38400: <L8> [INV], case 57600: <L9> [INV], case 115200: <L10> [INV], case 230400: <L11> [INV], case 460800: <L12> [INV], case 921600: <L13> [INV]>
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 1200;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 4> :
+<L1>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 2400;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 5> :
+<L2>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 4800;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 6> :
+<L3>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 7200;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 7> :
+<L4>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 9600;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 8> :
+<L5>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 14400;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 9> :
+<L6>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 19200;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 10> :
+<L7>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 28800;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 11> :
+<L8>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 38400;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 12> :
+<L9>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 57600;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 13> :
+<L10>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 115200;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 14> :
+<L11>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 230400;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 15> :
+<L12>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 460800;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 16> :
+<L13>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 921600;
+  # DEBUG BEGIN_STMT
+  goto <bb 18>; [INV]
+
+  <bb 17> :
+<L14>:
+  # DEBUG BEGIN_STMT
+  TempBaud = 1843200;
+  # DEBUG BEGIN_STMT
+
+  <bb 18> :
+  # DEBUG BEGIN_STMT
+  D.6441 = TempBaud;
+  return D.6441;
+
+}
+
+
+Uart_Ipw_LpuartConvertStatus (Lpuart_Uart_Ip_StatusType Status)
+{
+  Uart_StatusType TempStatus;
+  Uart_StatusType D.6497;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+  # DEBUG BEGIN_STMT
+  switch (Status) <default: <L12> [INV], case 0: <L0> [INV], case 2: <L1> [INV], case 3: <L3> [INV], case 5: <L5> [INV], case 6: <L2> [INV], case 7: <L4> [INV], case 8: <L7> [INV], case 9: <L6> [INV], case 16: <L8> [INV]>
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 4> :
+<L1>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 5> :
+<L2>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 2;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 6> :
+<L3>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 6;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 7> :
+<L4>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 3;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 8> :
+<L5>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 4;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 9> :
+<L6>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 7;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 10> :
+<L7>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 5;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [INV]
+
+  <bb 11> :
+<L8>:
+  # DEBUG BEGIN_STMT
+  TempStatus = 8;
+  # DEBUG BEGIN_STMT
+
+  <bb 12> :
+<L12>:
+  # DEBUG BEGIN_STMT
+  D.6497 = TempStatus;
+  return D.6497;
+
+}
+
+
+Uart_Ipw_GetReceiveStatus (uint8 Channel, uint32 * BytesRemaining)
+{
+  Lpuart_Uart_Ip_StatusType u32LpuartIpStatus;
+  uint8 HwUnit;
+  Uart_StatusType TempStatus;
+  Uart_StatusType D.6502;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 6;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  u32LpuartIpStatus = Lpuart_Uart_Ip_GetReceiveStatus (HwUnit, BytesRemaining);
+  # DEBUG BEGIN_STMT
+  TempStatus = Uart_Ipw_LpuartConvertStatus (u32LpuartIpStatus);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  D.6502 = TempStatus;
+  return D.6502;
+
+}
+
+
+Uart_Ipw_GetTransmitStatus (uint8 Channel, uint32 * BytesRemaining)
+{
+  Lpuart_Uart_Ip_StatusType u32LpuartIpStatus;
+  uint8 HwUnit;
+  Uart_StatusType TempStatus;
+  Uart_StatusType D.6495;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 6;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  u32LpuartIpStatus = Lpuart_Uart_Ip_GetTransmitStatus (HwUnit, BytesRemaining);
+  # DEBUG BEGIN_STMT
+  TempStatus = Uart_Ipw_LpuartConvertStatus (u32LpuartIpStatus);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  D.6495 = TempStatus;
+  return D.6495;
+
+}
+
+
+Uart_Ipw_AsyncSend (uint8 Channel, const uint8 * Buffer, uint32 BufferSize)
+{
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6491;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _7 = Lpuart_Uart_Ip_AsyncSend (HwUnit, Buffer, BufferSize);
+  if (_7 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6491 = TempStatus;
+  return D.6491;
+
+}
+
+
+Uart_Ipw_AsyncReceive (uint8 Channel, uint8 * Buffer, uint32 BufferSize)
+{
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6485;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _7 = Lpuart_Uart_Ip_AsyncReceive (HwUnit, Buffer, BufferSize);
+  if (_7 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6485 = TempStatus;
+  return D.6485;
+
+}
+
+
+Uart_Ipw_SyncReceive (uint8 Channel, uint8 * Buffer, uint32 BufferSize, uint32 Timeout)
+{
+  Lpuart_Uart_Ip_StatusType u32LpuartIpStatus;
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6479;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  u32LpuartIpStatus = Lpuart_Uart_Ip_SyncReceive (HwUnit, Buffer, BufferSize, Timeout);
+  # DEBUG BEGIN_STMT
+  if (u32LpuartIpStatus == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+  goto <bb 8>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  if (u32LpuartIpStatus == 3)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 6;
+  goto <bb 8>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  D.6479 = TempStatus;
+  return D.6479;
+
+}
+
+
+Uart_Ipw_SyncSend (uint8 Channel, const uint8 * Buffer, uint32 BufferSize, uint32 Timeout)
+{
+  Lpuart_Uart_Ip_StatusType u32LpuartIpStatus;
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6469;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  u32LpuartIpStatus = Lpuart_Uart_Ip_SyncSend (HwUnit, Buffer, BufferSize, Timeout);
+  # DEBUG BEGIN_STMT
+  if (u32LpuartIpStatus == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+  goto <bb 8>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  if (u32LpuartIpStatus == 3)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 6;
+  goto <bb 8>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+
+  <bb 8> :
+  # DEBUG BEGIN_STMT
+  D.6469 = TempStatus;
+  return D.6469;
+
+}
+
+
+Uart_Ipw_SetRxBuffer (uint8 Channel, uint8 * Buffer, uint32 BufferSize)
+{
+  uint8 HwUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Lpuart_Uart_Ip_SetRxBuffer (HwUnit, Buffer, BufferSize);
+
+  <bb 4> :
+  return;
+
+}
+
+
+Uart_Ipw_SetTxBuffer (uint8 Channel, const uint8 * Buffer, uint32 BufferSize)
+{
+  uint8 HwUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Lpuart_Uart_Ip_SetTxBuffer (HwUnit, Buffer, BufferSize);
+
+  <bb 4> :
+  return;
+
+}
+
+
+Uart_Ipw_AbortReceivingData (uint8 Channel)
+{
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6455;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _7 = Lpuart_Uart_Ip_AbortReceivingData (HwUnit);
+  if (_7 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6455 = TempStatus;
+  return D.6455;
+
+}
+
+
+Uart_Ipw_AbortSendingData (uint8 Channel)
+{
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6449;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _7 = Lpuart_Uart_Ip_AbortSendingData (HwUnit);
+  if (_7 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6449 = TempStatus;
+  return D.6449;
+
+}
+
+
+Uart_Ipw_GetBaudrate (uint8 Channel, uint32 * BaudrateValue)
+{
+  uint8 HwUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Lpuart_Uart_Ip_GetBaudRate (HwUnit, BaudrateValue);
+
+  <bb 4> :
+  return;
+
+}
+
+
+Uart_Ipw_SetBaudrate (uint8 Channel, Uart_BaudrateType BaudRateValue, uint32 ClockFrequency)
+{
+  Lpuart_Uart_Ip_BaudrateType LpuartBaud;
+  uint8 HwUnit;
+  Std_ReturnType TempStatus;
+  Std_ReturnType D.6439;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 1;
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  LpuartBaud = Uart_Ipw_LpuartConvertBaudrateType (BaudRateValue);
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _7 = Lpuart_Uart_Ip_SetBaudRate (HwUnit, LpuartBaud, ClockFrequency);
+  if (_7 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  TempStatus = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  D.6439 = TempStatus;
+  return D.6439;
+
+}
+
+
+Uart_Ipw_Deinit (uint8 Channel)
+{
+  uint8 HwUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = (int) Channel;
+  _2 = Uart_Ipw_apChnConfig[_1];
+  _3 = _2->UartHwChannel;
+  HwUnit = (uint8) _3;
+  # DEBUG BEGIN_STMT
+  _4 = (int) Channel;
+  _5 = Uart_Ipw_apChnConfig[_4];
+  _6 = _5->UartIpType;
+  if (_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Lpuart_Uart_Ip_Deinit (HwUnit);
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _7 = (int) Channel;
+  Uart_Ipw_apChnConfig[_7] = 0B;
+  return;
+
+}
+
+
+Uart_Ipw_Init (uint8 Channel, const struct Uart_Ipw_HwConfigType * Config)
+{
+  uint8 HwUnit;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = Config->UartHwChannel;
+  HwUnit = (uint8) _1;
+  # DEBUG BEGIN_STMT
+  _2 = (int) Channel;
+  Uart_Ipw_apChnConfig[_2] = Config;
+  # DEBUG BEGIN_STMT
+  _3 = (int) Channel;
+  _4 = Uart_Ipw_apChnConfig[_3];
+  _5 = _4->UartIpType;
+  if (_5 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _6 = Config->UserConfig;
+  _7 = _6->LpuartUserConfig;
+  Lpuart_Uart_Ip_Init (HwUnit, _7);
+
+  <bb 4> :
+  return;
+
+}
+
+

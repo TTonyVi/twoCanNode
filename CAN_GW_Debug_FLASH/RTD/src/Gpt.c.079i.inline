@@ -1,0 +1,807 @@
+IPA function summary for Gpt_ValidateChannelStatus.constprop/19 inlinable
+  global time:     8.833600
+  self size:       12
+  global size:     12
+  min size:       8
+  self stack:      0
+  global stack:    0
+    size:3.000000, time:3.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op1 changed)
+  calls:
+    Det_ReportRuntimeError/14 function body not available
+      freq:0.20 loop depth: 0 size: 5 time: 14
+       op0 is compile time invariant
+       op1 is compile time invariant
+       op3 is compile time invariant
+
+IPA function summary for Gpt_ConvertChannelIndexToChannel.constprop/18 inlinable
+  global time:     10.530806
+  self size:       11
+  global size:     10
+  min size:       7
+  self stack:      0
+  global stack:    0
+    size:7.000000, time:8.530806
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+
+IPA function summary for Gpt_ProcessCommonInterrupt/9 inlinable
+  global time:     11.076000
+  self size:       16
+  global size:     16
+  min size:       11
+  self stack:      0
+  global stack:    0
+    size:11.000000, time:8.138000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:2.000000, time:0.938000,  nonconst if:(op0 changed)
+  calls:
+
+IPA function summary for Gpt_StopTimer/8 inlinable
+  global time:     32.991184
+  self size:       41
+  global size:     41
+  min size:       33
+  self stack:      0
+  global stack:    0
+    size:27.000000, time:13.394392
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:5.000000, time:2.370392,  nonconst if:(op0 changed)
+  calls:
+    Gpt_Ipw_StopTimer/17 function body not available
+      freq:0.20 loop depth: 0 size: 2 time: 11
+    Gpt_Ipw_GetTimeElapsed/16 function body not available
+      freq:1.00 loop depth: 0 size: 4 time: 13
+       op1 is compile time invariant
+
+IPA function summary for Gpt_StartTimer/7 inlinable
+  global time:     36.625600
+  self size:       40
+  global size:     40
+  min size:       35
+  self stack:      0
+  global stack:    0
+    size:19.000000, time:9.702400
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:2.000000, time:1.000000,  nonconst if:(op0 changed)
+  calls:
+    Det_ReportRuntimeError/14 function body not available
+      freq:0.16 loop depth: 0 size: 5 time: 14
+       op0 is compile time invariant
+       op1 is compile time invariant
+       op2 is compile time invariant
+       op3 is compile time invariant
+    Gpt_Ipw_StartTimer/13 function body not available
+      freq:0.50 loop depth: 0 size: 4 time: 13
+    Gpt_Ipw_EnableInterrupt/12 function body not available
+      freq:0.10 loop depth: 0 size: 2 time: 11
+    Gpt_ValidateChannelStatus.constprop/19 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 5 time: 14 callee size: 6 stack: 0
+       op0 is compile time invariant
+       op2 is compile time invariant
+
+IPA function summary for Gpt_Init/6 inlinable
+  global time:     310.272730
+  self size:       25
+  global size:     25
+  min size:       22
+  self stack:      0
+  global stack:    0
+    size:14.000000, time:103.090910
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Gpt_Ipw_Init/11 function body not available
+      freq:8.09 loop depth: 1 size: 2 time: 11
+    Gpt_ConvertChannelIndexToChannel.constprop/18 function not considered for inlining
+      freq:8.09 loop depth: 1 size: 4 time: 13 callee size: 5 stack: 0
+       op1 is compile time invariant
+    Gpt_Ipw_InitInstances/10 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+
+
+Flattening functions:
+Overall time estimate: 410.329920 weighted by profile: 0.000000
+
+Deciding on inlining of small functions.  Starting with size 0.
+Enqueueing calls in Gpt_ValidateChannelStatus.constprop/19.
+Enqueueing calls in Gpt_ConvertChannelIndexToChannel.constprop/18.
+Enqueueing calls in Gpt_ProcessCommonInterrupt/9.
+Enqueueing calls in Gpt_StopTimer/8.
+Enqueueing calls in Gpt_StartTimer/7.
+Enqueueing calls in Gpt_Init/6.
+
+Considering Gpt_ConvertChannelIndexToChannel.constprop/18 with 10 size
+ to be inlined into Gpt_Init/6 in ../RTD/src/Gpt.c:1294
+ Estimated badness is -46.233767, frequency 8.09.
+
+Considering Gpt_ValidateChannelStatus.constprop/19 with 12 size
+ to be inlined into Gpt_StartTimer/7 in ../RTD/src/Gpt.c:1653
+ Estimated badness is -2.909091, frequency 1.00.
+node context cache: 0 hits, 0 misses, 2 initializations
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+
+Deciding on functions to be inlined into all callers and removing useless speculations:
+Overall time estimate: 347.639269 weighted by profile: 0.000000
+
+Why inlining failed?
+function body not available                       :        8 calls, 11.261909 freq, 0 count
+IPA function summary for Gpt_ProcessCommonInterrupt/9 inlinable
+  global time:     11.076000
+  self size:       16
+  global size:     16
+  min size:       11
+  self stack:      0
+  global stack:    0
+    size:11.000000, time:8.138000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:2.000000, time:0.938000,  nonconst if:(op0 changed)
+  calls:
+
+IPA function summary for Gpt_StopTimer/8 inlinable
+  global time:     32.991184
+  self size:       41
+  global size:     41
+  min size:       33
+  self stack:      0
+  global stack:    0
+    size:27.000000, time:13.394392
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:5.000000, time:2.370392,  nonconst if:(op0 changed)
+  calls:
+    Gpt_Ipw_StopTimer/17 function body not available
+      freq:0.20 loop depth: 0 size: 2 time: 11
+    Gpt_Ipw_GetTimeElapsed/16 function body not available
+      freq:1.00 loop depth: 0 size: 4 time: 13
+       op1 is compile time invariant
+
+IPA function summary for Gpt_StartTimer/7 inlinable
+  global time:     29.459200
+  self size:       40
+  global size:     44
+  min size:       38
+  self stack:      0
+  global stack:    0
+    size:22.000000, time:12.702400
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:3.000000, time:2.000000,  nonconst if:(op0 changed)
+  calls:
+    Det_ReportRuntimeError/14 function body not available
+      freq:0.16 loop depth: 0 size: 5 time: 14
+       op0 is compile time invariant
+       op1 is compile time invariant
+       op2 is compile time invariant
+       op3 is compile time invariant
+    Gpt_Ipw_StartTimer/13 function body not available
+      freq:0.50 loop depth: 0 size: 4 time: 13
+    Gpt_Ipw_EnableInterrupt/12 function body not available
+      freq:0.10 loop depth: 0 size: 2 time: 11
+    Gpt_ValidateChannelStatus.constprop/19 inlined
+      freq:1.00
+      Stack frame offset 0, callee self size 0
+      Det_ReportRuntimeError/14 function body not available
+        freq:0.20 loop depth: 0 size: 5 time: 14
+         op0 is compile time invariant
+         op1 is compile time invariant
+         op3 is compile time invariant
+
+IPA function summary for Gpt_Init/6 inlinable
+  global time:     274.112885
+  self size:       25
+  global size:     28
+  min size:       25
+  self stack:      0
+  global stack:    0
+    size:21.000000, time:172.112884
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Gpt_Ipw_Init/11 function body not available
+      freq:8.09 loop depth: 1 size: 2 time: 11
+    Gpt_ConvertChannelIndexToChannel.constprop/18 inlined
+      freq:8.09
+      Stack frame offset 0, callee self size 0
+    Gpt_Ipw_InitInstances/10 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+
+Symbol table:
+
+Gpt_ValidateChannelStatus.constprop.0/19 (Gpt_ValidateChannelStatus.constprop) @06175700
+  Type: function definition analyzed
+  Visibility:
+  References: Gpt_aChannelInfo/2 (read) 
+  Referring: 
+  Function Gpt_ValidateChannelStatus.constprop/19 is inline copy in Gpt_StartTimer/7
+  Clone of Gpt_ValidateChannelStatus/4
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: Gpt_StartTimer/7 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Det_ReportRuntimeError/14 (217325344 (estimated locally),0.20 per call) 
+Gpt_ConvertChannelIndexToChannel.constprop.0/18 (Gpt_ConvertChannelIndexToChannel.constprop) @06175380
+  Type: function definition analyzed
+  Visibility:
+  References: Gpt_pConfig/1 (read) 
+  Referring: 
+  Function Gpt_ConvertChannelIndexToChannel.constprop/18 is inline copy in Gpt_Init/6
+  Clone of Gpt_ConvertChannelIndexToChannel/5
+  Availability: local
+  Function flags: count:955630225 (estimated locally) local optimize_size
+  Called by: Gpt_Init/6 (inlined) (955630225 (estimated locally),8.09 per call) 
+  Calls: 
+Gpt_Ipw_StopTimer/17 (Gpt_Ipw_StopTimer) @05bd72a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_StopTimer/8 (217325344 (estimated locally),0.20 per call) 
+  Calls: 
+Gpt_Ipw_GetTimeElapsed/16 (Gpt_Ipw_GetTimeElapsed) @05bd70e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_StopTimer/8 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+returnHwChannelInfo.0/15 (returnHwChannelInfo) @05bd4a68
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: Gpt_StopTimer/8 (write) Gpt_StopTimer/8 (write) Gpt_StopTimer/8 (addr) Gpt_StopTimer/8 (read) 
+  Availability: available
+  Varpool flags:
+Det_ReportRuntimeError/14 (Det_ReportRuntimeError) @06468000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_ValidateChannelStatus.constprop.0/19 (217325344 (estimated locally),0.20 per call) Gpt_StartTimer/7 (177167400 (estimated locally),0.16 per call) 
+  Calls: 
+Gpt_Ipw_StartTimer/13 (Gpt_Ipw_StartTimer) @06468ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_StartTimer/7 (536870913 (estimated locally),0.50 per call) 
+  Calls: 
+Gpt_Ipw_EnableInterrupt/12 (Gpt_Ipw_EnableInterrupt) @06468d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_StartTimer/7 (108662672 (estimated locally),0.10 per call) 
+  Calls: 
+Gpt_Ipw_Init/11 (Gpt_Ipw_Init) @06468a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_Init/6 (955630225 (estimated locally),8.09 per call) 
+  Calls: 
+Gpt_Ipw_InitInstances/10 (Gpt_Ipw_InitInstances) @064688c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Gpt_Init/6 (118111600 (estimated locally),1.00 per call) 
+  Calls: 
+Gpt_ProcessCommonInterrupt/9 (Gpt_ProcessCommonInterrupt) @06468460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Gpt_pConfig/1 (read) Gpt_aChannelInfo/2 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Gpt_StopTimer/8 (Gpt_StopTimer) @064681c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: returnHwChannelInfo.0/15 (write) returnHwChannelInfo.0/15 (write) Gpt_pConfig/1 (read) returnHwChannelInfo.0/15 (addr) Gpt_aChannelInfo/2 (read) Gpt_pConfig/1 (read) returnHwChannelInfo.0/15 (read) Gpt_pConfig/1 (read) Gpt_aChannelInfo/2 (write) Gpt_aStopTime/3 (write) Gpt_aChannelInfo/2 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Gpt_Ipw_StopTimer/17 (217325344 (estimated locally),0.20 per call) Gpt_Ipw_GetTimeElapsed/16 (1073741824 (estimated locally),1.00 per call) 
+Gpt_StartTimer/7 (Gpt_StartTimer) @0645ed20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Gpt_pConfig/1 (read) Gpt_aChannelInfo/2 (write) Gpt_pConfig/1 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Det_ReportRuntimeError/14 (177167400 (estimated locally),0.16 per call) Gpt_Ipw_StartTimer/13 (536870913 (estimated locally),0.50 per call) Gpt_Ipw_EnableInterrupt/12 (108662672 (estimated locally),0.10 per call) Gpt_ValidateChannelStatus.constprop.0/19 (inlined) (1073741824 (estimated locally),1.00 per call) 
+Gpt_Init/6 (Gpt_Init) @0645eee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Gpt_pConfig/1 (write) Gpt_aChannelInfo/2 (write) Gpt_aStopTime/3 (write) Gpt_pConfig/1 (read) Gpt_eMode/0 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Gpt_Ipw_Init/11 (955630225 (estimated locally),8.09 per call) Gpt_ConvertChannelIndexToChannel.constprop.0/18 (inlined) (955630225 (estimated locally),8.09 per call) Gpt_Ipw_InitInstances/10 (118111600 (estimated locally),1.00 per call) 
+Gpt_ConvertChannelIndexToChannel/5 (Gpt_ConvertChannelIndexToChannel) @0645ec40
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:566398813 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Gpt_ValidateChannelStatus/4 (Gpt_ValidateChannelStatus) @0645e9a0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Gpt_aStopTime/3 (Gpt_aStopTime) @0645d090
+  Type: variable definition analyzed
+  Visibility: force_output prevailing_def_ironly
+  References: 
+  Referring: Gpt_Init/6 (write) Gpt_StopTimer/8 (write) 
+  Availability: available
+  Varpool flags:
+Gpt_aChannelInfo/2 (Gpt_aChannelInfo) @0645d000
+  Type: variable definition analyzed
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: Gpt_StopTimer/8 (write) Gpt_ValidateChannelStatus.constprop.0/19 (read) Gpt_StartTimer/7 (write) Gpt_Init/6 (write) Gpt_StopTimer/8 (read) Gpt_StopTimer/8 (write) Gpt_ProcessCommonInterrupt/9 (write) 
+  Availability: available
+  Varpool flags:
+Gpt_pConfig/1 (Gpt_pConfig) @06236f30
+  Type: variable definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: Gpt_Init/6 (read) Gpt_Init/6 (write) Gpt_StartTimer/7 (read) Gpt_StopTimer/8 (read) Gpt_StartTimer/7 (read) Gpt_ConvertChannelIndexToChannel.constprop.0/18 (read) Gpt_StopTimer/8 (read) Gpt_StopTimer/8 (read) Gpt_ProcessCommonInterrupt/9 (read) 
+  Availability: available
+  Varpool flags:
+Gpt_eMode/0 (Gpt_eMode) @06236ea0
+  Type: variable definition analyzed
+  Visibility: force_output prevailing_def_ironly
+  References: 
+  Referring: Gpt_Init/6 (write) 
+  Availability: available
+  Varpool flags: initialized
+
+;; Function Gpt_Init (Gpt_Init, funcdef_no=2, decl_uid=6207, cgraph_uid=3, symbol_order=6)
+
+
+Symbols to be put in SSA form
+{ D.6357 D.6383 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 13
+Number of blocks to update: 12 ( 92%)
+
+
+Removing basic block 3
+Removing basic block 7
+Removing basic block 8
+Removing basic block 10
+Merging blocks 12 and 6
+;; 3 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 7
+;;
+;; Loop 1
+;;  header 6, latch 5
+;;  depth 1, outer 0
+;;  nodes: 6 5 3 4
+;;
+;; Loop 2
+;;  header 4, latch 3
+;;  depth 2, outer 1
+;;  nodes: 4 3
+;; 2 succs { 6 }
+;; 3 succs { 5 4 }
+;; 4 succs { 3 5 }
+;; 5 succs { 6 }
+;; 6 succs { 4 7 }
+;; 7 succs { 1 }
+cyclic probability of bb 4 is 0.472500; turning freq 0.890000 to 1.687204
+cyclic probability of bb 6 is 0.890000; turning freq 1.000000 to 9.090909
+cyclic probability of bb 4 is 0.472500; turning freq 8.090909 to 15.338216
+Gpt_Init (const struct Gpt_ConfigType * configPtr)
+{
+  Gpt_ChannelType Channel;
+  Gpt_ChannelType D.6383;
+  Gpt_ChannelType channel;
+  Gpt_ChannelType ChannelIndex;
+  int _1;
+  const struct Gpt_ChannelConfigType[<unknown>] * _2;
+  int _3;
+  struct Gpt_Ipw_HwChannelConfigType * _4;
+  const struct Gpt_ConfigType * _5;
+  unsigned char _6;
+  const struct Gpt_ConfigType * _19;
+  const uint8[<unknown>] * _20;
+  unsigned char _21;
+
+  <bb 2> [local count: 70004347]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG coreID => 0
+  # DEBUG BEGIN_STMT
+  Gpt_pConfig[0] = configPtr_10(D);
+  # DEBUG BEGIN_STMT
+  Gpt_Ipw_InitInstances (configPtr_10(D));
+  # DEBUG BEGIN_STMT
+  # DEBUG ChannelIndex => 0
+  goto <bb 6>; [100.00%]
+
+  <bb 3> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _19 = Gpt_pConfig[0];
+  _20 = _19->u8GptChannelIdToIndexMap;
+  _21 = (*_20)[0];
+  if (ChannelIndex_7 == _21)
+    goto <bb 5>; [5.50%]
+  else
+    goto <bb 4>; [94.50%]
+
+  <bb 4> [local count: 1073741824]:
+  # Channel_22 = PHI <0(6), 1(3)>
+  # DEBUG D#1 => NULL
+  # DEBUG ChannelIndex => NULL
+  # DEBUG coreID => NULL
+  # DEBUG Channel => NULL
+  # DEBUG Channel => NULL
+  # DEBUG Channel => Channel_22
+  # DEBUG BEGIN_STMT
+  if (Channel_22 == 0)
+    goto <bb 3>; [50.00%]
+  else
+    goto <bb 5>; [50.00%]
+
+  <bb 5> [local count: 566398813]:
+  # Channel_23 = PHI <0(3), Channel_22(4)>
+  # DEBUG BEGIN_STMT
+  _24 = Channel_23;
+  # DEBUG ChannelIndex => NULL
+  # DEBUG Channel => NULL
+  # DEBUG coreID => NULL
+  channel_14 = _24;
+  # DEBUG channel => channel_14
+  # DEBUG BEGIN_STMT
+  _1 = (int) channel_14;
+  Gpt_aChannelInfo[_1].eChannelStatus = 1;
+  # DEBUG BEGIN_STMT
+  Gpt_aStopTime[_1] ={v} 0;
+  # DEBUG BEGIN_STMT
+  _2 = _5->Gpt_pChannelConfig;
+  _3 = (int) ChannelIndex_7;
+  _4 = (*_2)[_3].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_Init (_4);
+  # DEBUG BEGIN_STMT
+  ChannelIndex_18 = ChannelIndex_7 + 1;
+  # DEBUG ChannelIndex => ChannelIndex_18
+
+  <bb 6> [local count: 636403160]:
+  # ChannelIndex_7 = PHI <0(2), ChannelIndex_18(5)>
+  # DEBUG ChannelIndex => ChannelIndex_7
+  # DEBUG BEGIN_STMT
+  _5 = Gpt_pConfig[0];
+  _6 = _5->channelCount;
+  if (_6 > ChannelIndex_7)
+    goto <bb 4>; [89.00%]
+  else
+    goto <bb 7>; [11.00%]
+
+  <bb 7> [local count: 70004347]:
+  # DEBUG BEGIN_STMT
+  Gpt_eMode ={v} 0;
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+
+;; Function Gpt_StartTimer (Gpt_StartTimer, funcdef_no=3, decl_uid=6210, cgraph_uid=4, symbol_order=7)
+
+
+Symbols to be put in SSA form
+{ D.6358 D.6398 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 13
+Number of blocks to update: 12 ( 92%)
+
+
+Merging blocks 2 and 9
+Merging blocks 12 and 8
+Merging blocks 2 and 10
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 7 8 9
+;; 2 succs { 3 4 }
+;; 3 succs { 4 }
+;; 4 succs { 5 9 }
+;; 5 succs { 6 7 }
+;; 6 succs { 7 }
+;; 7 succs { 8 9 }
+;; 8 succs { 9 }
+;; 9 succs { 1 }
+Gpt_StartTimer (Gpt_ChannelType channel, Gpt_ValueType value)
+{
+  Std_ReturnType returnValue;
+  Std_ReturnType D.6398;
+  Std_ReturnType returnValue;
+  uint8 ChannelIndex;
+  unsigned char _1;
+  const struct Gpt_ConfigType * _2;
+  const uint8[<unknown>] * _3;
+  int _4;
+  const struct Gpt_ChannelConfigType[<unknown>] * _5;
+  int _6;
+  <unnamed type> _7;
+  struct Gpt_Ipw_HwChannelConfigType * _8;
+  const struct Gpt_ConfigType * _9;
+  const struct Gpt_ChannelConfigType[<unknown>] * _10;
+  struct Gpt_Ipw_HwChannelConfigType * _11;
+  int _24;
+  <unnamed type> _25;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG coreID => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG D#2 => 5
+  # DEBUG D#3 => 0
+  # DEBUG channel => channel_15(D)
+  # DEBUG INLINE_ENTRY Gpt_ValidateChannelStatus
+  # DEBUG coreID => 0
+  # DEBUG u8ServiceId => 5
+  # DEBUG BEGIN_STMT
+  # DEBUG returnValue => 1
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _24 = (int) channel_15(D);
+  _25 = Gpt_aChannelInfo[_24].eChannelStatus;
+  if (_25 == 4)
+    goto <bb 3>; [20.24%]
+  else
+    goto <bb 4>; [79.76%]
+
+  <bb 3> [local count: 217325344]:
+  # DEBUG BEGIN_STMT
+  Det_ReportRuntimeError (100, 0, 5, 11);
+
+  <bb 4> [local count: 1073741824]:
+  # returnValue_26 = PHI <0(2), 1(3)>
+  # DEBUG returnValue => returnValue_26
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _29 = returnValue_26;
+  # DEBUG channel => NULL
+  # DEBUG returnValue => NULL
+  # DEBUG u8ServiceId => NULL
+  # DEBUG coreID => NULL
+  _1 = _29;
+  if (_1 == 0)
+    goto <bb 5>; [50.00%]
+  else
+    goto <bb 9>; [50.00%]
+
+  <bb 5> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _2 = Gpt_pConfig[0];
+  _3 = _2->u8GptChannelIdToIndexMap;
+  _4 = (int) channel_15(D);
+  ChannelIndex_17 = (*_3)[_4];
+  # DEBUG ChannelIndex => ChannelIndex_17
+  # DEBUG BEGIN_STMT
+  _5 = _2->Gpt_pChannelConfig;
+  _6 = (int) ChannelIndex_17;
+  _7 = (*_5)[_6].Gpt_eChannelMode;
+  if (_7 == 1)
+    goto <bb 6>; [20.24%]
+  else
+    goto <bb 7>; [79.76%]
+
+  <bb 6> [local count: 108662672]:
+  # DEBUG BEGIN_STMT
+  _8 = (*_5)[_6].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_EnableInterrupt (_8);
+
+  <bb 7> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  Gpt_aChannelInfo[_4].eChannelStatus = 4;
+  # DEBUG BEGIN_STMT
+  _9 = Gpt_pConfig[0];
+  _10 = _9->Gpt_pChannelConfig;
+  _11 = (*_10)[_6].Gpt_Ipw_HwChannelConfig;
+  returnValue_22 = Gpt_Ipw_StartTimer (_11, value_20(D));
+  # DEBUG returnValue => returnValue_22
+  # DEBUG BEGIN_STMT
+  if (returnValue_22 != 0)
+    goto <bb 8>; [33.00%]
+  else
+    goto <bb 9>; [67.00%]
+
+  <bb 8> [local count: 177167400]:
+  # DEBUG BEGIN_STMT
+  Det_ReportRuntimeError (100, 0, 5, 43);
+
+  <bb 9> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+
+;; Function Gpt_StopTimer (Gpt_StopTimer, funcdef_no=4, decl_uid=6212, cgraph_uid=5, symbol_order=8)
+
+Gpt_StopTimer (Gpt_ChannelType channel)
+{
+  Gpt_ValueType uElapsedTime;
+  static struct Gpt_HwChannelInfoType returnHwChannelInfo;
+  uint8 ChannelIndex;
+  const struct Gpt_ConfigType * _1;
+  const uint8[<unknown>] * _2;
+  int _3;
+  const struct Gpt_ChannelConfigType[<unknown>] * _4;
+  int _5;
+  struct Gpt_Ipw_HwChannelConfigType * _6;
+  <unnamed type> _7;
+  const struct Gpt_ConfigType * _8;
+  const struct Gpt_ChannelConfigType[<unknown>] * _9;
+  struct Gpt_Ipw_HwChannelConfigType * _10;
+  _Bool _11;
+  const struct Gpt_ConfigType * _12;
+  const struct Gpt_ChannelConfigType[<unknown>] * _13;
+  <unnamed type> _14;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  returnHwChannelInfo.bChannelRollover = 0;
+  # DEBUG BEGIN_STMT
+  returnHwChannelInfo.uTargetTime = 0;
+  # DEBUG BEGIN_STMT
+  # DEBUG coreID => 0
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[0];
+  _2 = _1->u8GptChannelIdToIndexMap;
+  _3 = (int) channel_19(D);
+  ChannelIndex_20 = (*_2)[_3];
+  # DEBUG ChannelIndex => ChannelIndex_20
+  # DEBUG BEGIN_STMT
+  _4 = _1->Gpt_pChannelConfig;
+  _5 = (int) ChannelIndex_20;
+  _6 = (*_4)[_5].Gpt_Ipw_HwChannelConfig;
+  uElapsedTime_22 = Gpt_Ipw_GetTimeElapsed (_6, &returnHwChannelInfo);
+  # DEBUG uElapsedTime => uElapsedTime_22
+  # DEBUG BEGIN_STMT
+  _7 = Gpt_aChannelInfo[_3].eChannelStatus;
+  if (_7 == 4)
+    goto <bb 3>; [20.24%]
+  else
+    goto <bb 7>; [79.76%]
+
+  <bb 3> [local count: 217325344]:
+  # DEBUG BEGIN_STMT
+  _8 = Gpt_pConfig[0];
+  _9 = _8->Gpt_pChannelConfig;
+  _10 = (*_9)[_5].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_StopTimer (_10);
+  # DEBUG BEGIN_STMT
+  _11 = returnHwChannelInfo.bChannelRollover;
+  if (_11 != 0)
+    goto <bb 4>; [50.00%]
+  else
+    goto <bb 6>; [50.00%]
+
+  <bb 4> [local count: 108662672]:
+  _12 = Gpt_pConfig[0];
+  _13 = _12->Gpt_pChannelConfig;
+  _14 = (*_13)[_5].Gpt_eChannelMode;
+  if (_14 == 1)
+    goto <bb 5>; [34.00%]
+  else
+    goto <bb 6>; [66.00%]
+
+  <bb 5> [local count: 36945309]:
+  # DEBUG BEGIN_STMT
+  Gpt_aChannelInfo[_3].eChannelStatus = 3;
+  goto <bb 7>; [100.00%]
+
+  <bb 6> [local count: 180380035]:
+  # DEBUG BEGIN_STMT
+  Gpt_aStopTime[_3] ={v} uElapsedTime_22;
+  # DEBUG BEGIN_STMT
+  Gpt_aChannelInfo[_3].eChannelStatus = 2;
+
+  <bb 7> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+
+;; Function Gpt_ProcessCommonInterrupt (Gpt_ProcessCommonInterrupt, funcdef_no=5, decl_uid=6214, cgraph_uid=6, symbol_order=9)
+
+Gpt_ProcessCommonInterrupt (uint8 channel)
+{
+  uint8 ChannelIndex;
+  const struct Gpt_ConfigType * _1;
+  const uint8[<unknown>] * _2;
+  int _3;
+  const struct Gpt_ChannelConfigType[<unknown>] * _4;
+  int _5;
+  <unnamed type> _6;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG coreID => 0
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[0];
+  if (_1 != 0B)
+    goto <bb 3>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 3> [local count: 751619281]:
+  # DEBUG BEGIN_STMT
+  _2 = _1->u8GptChannelIdToIndexMap;
+  _3 = (int) channel_9(D);
+  ChannelIndex_10 = (*_2)[_3];
+  # DEBUG ChannelIndex => ChannelIndex_10
+  # DEBUG BEGIN_STMT
+  _4 = _1->Gpt_pChannelConfig;
+  _5 = (int) ChannelIndex_10;
+  _6 = (*_4)[_5].Gpt_eChannelMode;
+  if (_6 == 1)
+    goto <bb 4>; [34.00%]
+  else
+    goto <bb 5>; [66.00%]
+
+  <bb 4> [local count: 255550558]:
+  # DEBUG BEGIN_STMT
+  Gpt_aChannelInfo[_3].eChannelStatus = 3;
+
+  <bb 5> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+

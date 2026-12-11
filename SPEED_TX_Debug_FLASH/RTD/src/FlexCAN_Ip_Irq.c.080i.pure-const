@@ -1,0 +1,982 @@
+
+
+ local analysis of CAN5_ORED_0_31_MB_IRQHandler/63
+   scanning: FlexCAN_IRQHandler (5, 0, 31, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN5_ORED_IRQHandler/62
+   scanning: FlexCAN_Busoff_Error_IRQHandler (5);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN4_ORED_0_31_MB_IRQHandler/61
+   scanning: FlexCAN_IRQHandler (4, 0, 31, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN4_ORED_IRQHandler/60
+   scanning: FlexCAN_Busoff_Error_IRQHandler (4);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN3_ORED_0_31_MB_IRQHandler/59
+   scanning: FlexCAN_IRQHandler (3, 0, 31, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN3_ORED_IRQHandler/58
+   scanning: FlexCAN_Busoff_Error_IRQHandler (3);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN2_ORED_32_63_MB_IRQHandler/57
+   scanning: FlexCAN_IRQHandler (2, 32, 63, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN2_ORED_0_31_MB_IRQHandler/56
+   scanning: FlexCAN_IRQHandler (2, 0, 31, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN2_ORED_IRQHandler/55
+   scanning: FlexCAN_Busoff_Error_IRQHandler (2);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN1_ORED_32_63_MB_IRQHandler/54
+   scanning: FlexCAN_IRQHandler (1, 32, 63, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN1_ORED_0_31_MB_IRQHandler/53
+   scanning: FlexCAN_IRQHandler (1, 0, 31, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN1_ORED_IRQHandler/52
+   scanning: FlexCAN_Busoff_Error_IRQHandler (1);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN0_ORED_64_95_MB_IRQHandler/51
+   scanning: FlexCAN_IRQHandler (0, 64, 95, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN0_ORED_32_63_MB_IRQHandler/50
+   scanning: FlexCAN_IRQHandler (0, 32, 63, 0);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN0_ORED_0_31_MB_IRQHandler/49
+   scanning: FlexCAN_IRQHandler (0, 0, 31, 1);
+  scanning: return;
+Function is locally const.
+
+
+ local analysis of CAN0_ORED_IRQHandler/48
+   scanning: FlexCAN_Busoff_Error_IRQHandler (0);
+  scanning: return;
+Function is locally const.
+callgraph:
+
+FlexCAN_IRQHandler/65 (FlexCAN_IRQHandler) @07dd8000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: CAN5_ORED_0_31_MB_IRQHandler/63 (1073741824 (estimated locally),1.00 per call) CAN4_ORED_0_31_MB_IRQHandler/61 (1073741824 (estimated locally),1.00 per call) CAN3_ORED_0_31_MB_IRQHandler/59 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_32_63_MB_IRQHandler/57 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_0_31_MB_IRQHandler/56 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_32_63_MB_IRQHandler/54 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_0_31_MB_IRQHandler/53 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_64_95_MB_IRQHandler/51 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_32_63_MB_IRQHandler/50 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_0_31_MB_IRQHandler/49 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+FlexCAN_Busoff_Error_IRQHandler/64 (FlexCAN_Busoff_Error_IRQHandler) @07dd8e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: CAN5_ORED_IRQHandler/62 (1073741824 (estimated locally),1.00 per call) CAN4_ORED_IRQHandler/60 (1073741824 (estimated locally),1.00 per call) CAN3_ORED_IRQHandler/58 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_IRQHandler/55 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_IRQHandler/52 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_IRQHandler/48 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+CAN5_ORED_0_31_MB_IRQHandler/63 (CAN5_ORED_0_31_MB_IRQHandler) @07dd89a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2da0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN5_ORED_IRQHandler/62 (CAN5_ORED_IRQHandler) @07dd8700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_0_31_MB_IRQHandler/61 (CAN4_ORED_0_31_MB_IRQHandler) @07dd8460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ca0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_IRQHandler/60 (CAN4_ORED_IRQHandler) @07dd81c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ec0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_0_31_MB_IRQHandler/59 (CAN3_ORED_0_31_MB_IRQHandler) @07dd6d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_IRQHandler/58 (CAN3_ORED_IRQHandler) @07dd67e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_32_63_MB_IRQHandler/57 (CAN2_ORED_32_63_MB_IRQHandler) @07dd62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_0_31_MB_IRQHandler/56 (CAN2_ORED_0_31_MB_IRQHandler) @07dd6ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ba0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_IRQHandler/55 (CAN2_ORED_IRQHandler) @07dd6c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_32_63_MB_IRQHandler/54 (CAN1_ORED_32_63_MB_IRQHandler) @07dd69a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2bc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_0_31_MB_IRQHandler/53 (CAN1_ORED_0_31_MB_IRQHandler) @07dd6700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ea0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_IRQHandler/52 (CAN1_ORED_IRQHandler) @07dd6460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2dc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_64_95_MB_IRQHandler/51 (CAN0_ORED_64_95_MB_IRQHandler) @07dd61c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ce0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_32_63_MB_IRQHandler/50 (CAN0_ORED_32_63_MB_IRQHandler) @07dd4d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ee0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_0_31_MB_IRQHandler/49 (CAN0_ORED_0_31_MB_IRQHandler) @07dd4ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_IRQHandler/48 (CAN0_ORED_IRQHandler) @07dd4c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2de0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+
+
+ ordered call graph: reduced for nothrow
+CAN5_ORED_0_31_MB_IRQHandler/63 (CAN5_ORED_0_31_MB_IRQHandler) @07dd89a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2da0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN5_ORED_IRQHandler/62 (CAN5_ORED_IRQHandler) @07dd8700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_0_31_MB_IRQHandler/61 (CAN4_ORED_0_31_MB_IRQHandler) @07dd8460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ca0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_IRQHandler/60 (CAN4_ORED_IRQHandler) @07dd81c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ec0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_0_31_MB_IRQHandler/59 (CAN3_ORED_0_31_MB_IRQHandler) @07dd6d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_IRQHandler/58 (CAN3_ORED_IRQHandler) @07dd67e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_32_63_MB_IRQHandler/57 (CAN2_ORED_32_63_MB_IRQHandler) @07dd62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_0_31_MB_IRQHandler/56 (CAN2_ORED_0_31_MB_IRQHandler) @07dd6ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ba0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_IRQHandler/55 (CAN2_ORED_IRQHandler) @07dd6c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_32_63_MB_IRQHandler/54 (CAN1_ORED_32_63_MB_IRQHandler) @07dd69a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2bc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_0_31_MB_IRQHandler/53 (CAN1_ORED_0_31_MB_IRQHandler) @07dd6700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ea0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_IRQHandler/52 (CAN1_ORED_IRQHandler) @07dd6460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2dc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_64_95_MB_IRQHandler/51 (CAN0_ORED_64_95_MB_IRQHandler) @07dd61c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ce0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_32_63_MB_IRQHandler/50 (CAN0_ORED_32_63_MB_IRQHandler) @07dd4d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ee0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_0_31_MB_IRQHandler/49 (CAN0_ORED_0_31_MB_IRQHandler) @07dd4ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_IRQHandler/48 (CAN0_ORED_IRQHandler) @07dd4c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2de0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+
+
+
+MALLOC LATTICE Initial:
+CAN5_ORED_0_31_MB_IRQHandler/63: malloc_bottom
+CAN5_ORED_IRQHandler/62: malloc_bottom
+CAN4_ORED_0_31_MB_IRQHandler/61: malloc_bottom
+CAN4_ORED_IRQHandler/60: malloc_bottom
+CAN3_ORED_0_31_MB_IRQHandler/59: malloc_bottom
+CAN3_ORED_IRQHandler/58: malloc_bottom
+CAN2_ORED_32_63_MB_IRQHandler/57: malloc_bottom
+CAN2_ORED_0_31_MB_IRQHandler/56: malloc_bottom
+CAN2_ORED_IRQHandler/55: malloc_bottom
+CAN1_ORED_32_63_MB_IRQHandler/54: malloc_bottom
+CAN1_ORED_0_31_MB_IRQHandler/53: malloc_bottom
+CAN1_ORED_IRQHandler/52: malloc_bottom
+CAN0_ORED_64_95_MB_IRQHandler/51: malloc_bottom
+CAN0_ORED_32_63_MB_IRQHandler/50: malloc_bottom
+CAN0_ORED_0_31_MB_IRQHandler/49: malloc_bottom
+CAN0_ORED_IRQHandler/48: malloc_bottom
+
+
+MALLOC LATTICE after propagation:
+CAN5_ORED_0_31_MB_IRQHandler/63: malloc_bottom
+CAN5_ORED_IRQHandler/62: malloc_bottom
+CAN4_ORED_0_31_MB_IRQHandler/61: malloc_bottom
+CAN4_ORED_IRQHandler/60: malloc_bottom
+CAN3_ORED_0_31_MB_IRQHandler/59: malloc_bottom
+CAN3_ORED_IRQHandler/58: malloc_bottom
+CAN2_ORED_32_63_MB_IRQHandler/57: malloc_bottom
+CAN2_ORED_0_31_MB_IRQHandler/56: malloc_bottom
+CAN2_ORED_IRQHandler/55: malloc_bottom
+CAN1_ORED_32_63_MB_IRQHandler/54: malloc_bottom
+CAN1_ORED_0_31_MB_IRQHandler/53: malloc_bottom
+CAN1_ORED_IRQHandler/52: malloc_bottom
+CAN0_ORED_64_95_MB_IRQHandler/51: malloc_bottom
+CAN0_ORED_32_63_MB_IRQHandler/50: malloc_bottom
+CAN0_ORED_0_31_MB_IRQHandler/49: malloc_bottom
+CAN0_ORED_IRQHandler/48: malloc_bottom
+callgraph:
+
+FlexCAN_IRQHandler/65 (FlexCAN_IRQHandler) @07dd8000
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: CAN5_ORED_0_31_MB_IRQHandler/63 (1073741824 (estimated locally),1.00 per call) CAN4_ORED_0_31_MB_IRQHandler/61 (1073741824 (estimated locally),1.00 per call) CAN3_ORED_0_31_MB_IRQHandler/59 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_32_63_MB_IRQHandler/57 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_0_31_MB_IRQHandler/56 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_32_63_MB_IRQHandler/54 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_0_31_MB_IRQHandler/53 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_64_95_MB_IRQHandler/51 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_32_63_MB_IRQHandler/50 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_0_31_MB_IRQHandler/49 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+FlexCAN_Busoff_Error_IRQHandler/64 (FlexCAN_Busoff_Error_IRQHandler) @07dd8e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: CAN5_ORED_IRQHandler/62 (1073741824 (estimated locally),1.00 per call) CAN4_ORED_IRQHandler/60 (1073741824 (estimated locally),1.00 per call) CAN3_ORED_IRQHandler/58 (1073741824 (estimated locally),1.00 per call) CAN2_ORED_IRQHandler/55 (1073741824 (estimated locally),1.00 per call) CAN1_ORED_IRQHandler/52 (1073741824 (estimated locally),1.00 per call) CAN0_ORED_IRQHandler/48 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+CAN5_ORED_0_31_MB_IRQHandler/63 (CAN5_ORED_0_31_MB_IRQHandler) @07dd89a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN5_ORED_IRQHandler/62 (CAN5_ORED_IRQHandler) @07dd8700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ba0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_0_31_MB_IRQHandler/61 (CAN4_ORED_0_31_MB_IRQHandler) @07dd8460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_IRQHandler/60 (CAN4_ORED_IRQHandler) @07dd81c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ce0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_0_31_MB_IRQHandler/59 (CAN3_ORED_0_31_MB_IRQHandler) @07dd6d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_IRQHandler/58 (CAN3_ORED_IRQHandler) @07dd67e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_32_63_MB_IRQHandler/57 (CAN2_ORED_32_63_MB_IRQHandler) @07dd62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2bc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_0_31_MB_IRQHandler/56 (CAN2_ORED_0_31_MB_IRQHandler) @07dd6ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_IRQHandler/55 (CAN2_ORED_IRQHandler) @07dd6c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2be0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_32_63_MB_IRQHandler/54 (CAN1_ORED_32_63_MB_IRQHandler) @07dd69a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f20
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_0_31_MB_IRQHandler/53 (CAN1_ORED_0_31_MB_IRQHandler) @07dd6700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_IRQHandler/52 (CAN1_ORED_IRQHandler) @07dd6460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ea0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_64_95_MB_IRQHandler/51 (CAN0_ORED_64_95_MB_IRQHandler) @07dd61c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_32_63_MB_IRQHandler/50 (CAN0_ORED_32_63_MB_IRQHandler) @07dd4d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_0_31_MB_IRQHandler/49 (CAN0_ORED_0_31_MB_IRQHandler) @07dd4ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_IRQHandler/48 (CAN0_ORED_IRQHandler) @07dd4c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2cc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+
+
+ ordered call graph: reduced
+CAN5_ORED_0_31_MB_IRQHandler/63 (CAN5_ORED_0_31_MB_IRQHandler) @07dd89a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN5_ORED_IRQHandler/62 (CAN5_ORED_IRQHandler) @07dd8700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ba0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_0_31_MB_IRQHandler/61 (CAN4_ORED_0_31_MB_IRQHandler) @07dd8460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN4_ORED_IRQHandler/60 (CAN4_ORED_IRQHandler) @07dd81c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ce0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_0_31_MB_IRQHandler/59 (CAN3_ORED_0_31_MB_IRQHandler) @07dd6d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN3_ORED_IRQHandler/58 (CAN3_ORED_IRQHandler) @07dd67e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_32_63_MB_IRQHandler/57 (CAN2_ORED_32_63_MB_IRQHandler) @07dd62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2bc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_0_31_MB_IRQHandler/56 (CAN2_ORED_0_31_MB_IRQHandler) @07dd6ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2d00
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN2_ORED_IRQHandler/55 (CAN2_ORED_IRQHandler) @07dd6c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2be0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_32_63_MB_IRQHandler/54 (CAN1_ORED_32_63_MB_IRQHandler) @07dd69a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2f20
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_0_31_MB_IRQHandler/53 (CAN1_ORED_0_31_MB_IRQHandler) @07dd6700
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b40
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN1_ORED_IRQHandler/52 (CAN1_ORED_IRQHandler) @07dd6460
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2ea0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_64_95_MB_IRQHandler/51 (CAN0_ORED_64_95_MB_IRQHandler) @07dd61c0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2c80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_32_63_MB_IRQHandler/50 (CAN0_ORED_32_63_MB_IRQHandler) @07dd4d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b60
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_0_31_MB_IRQHandler/49 (CAN0_ORED_0_31_MB_IRQHandler) @07dd4ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2b80
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_IRQHandler/65 (1073741824 (estimated locally),1.00 per call) 
+CAN0_ORED_IRQHandler/48 (CAN0_ORED_IRQHandler) @07dd4c40
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  Aux: @06ab2cc0
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: FlexCAN_Busoff_Error_IRQHandler/64 (1073741824 (estimated locally),1.00 per call) 
+
+CAN5_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (5, 0, 31, 0);
+  return;
+
+}
+
+
+CAN5_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (5);
+  return;
+
+}
+
+
+CAN4_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (4, 0, 31, 0);
+  return;
+
+}
+
+
+CAN4_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (4);
+  return;
+
+}
+
+
+CAN3_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (3, 0, 31, 0);
+  return;
+
+}
+
+
+CAN3_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (3);
+  return;
+
+}
+
+
+CAN2_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (2, 32, 63, 0);
+  return;
+
+}
+
+
+CAN2_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (2, 0, 31, 0);
+  return;
+
+}
+
+
+CAN2_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (2);
+  return;
+
+}
+
+
+CAN1_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (1, 32, 63, 0);
+  return;
+
+}
+
+
+CAN1_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (1, 0, 31, 0);
+  return;
+
+}
+
+
+CAN1_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (1);
+  return;
+
+}
+
+
+CAN0_ORED_64_95_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 64, 95, 0);
+  return;
+
+}
+
+
+CAN0_ORED_32_63_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 32, 63, 0);
+  return;
+
+}
+
+
+CAN0_ORED_0_31_MB_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_IRQHandler (0, 0, 31, 1);
+  return;
+
+}
+
+
+CAN0_ORED_IRQHandler ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  FlexCAN_Busoff_Error_IRQHandler (0);
+  return;
+
+}
+
+

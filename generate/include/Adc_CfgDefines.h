@@ -183,7 +183,7 @@ extern "C"{
 /**
 * @brief          Add/remove ((STD_ON)/(STD_OFF)) the service Adc_Calibration() from the code.
 */
-#define ADC_CALIBRATION                           (STD_OFF)
+#define ADC_CALIBRATION                           (STD_ON)
 
 /**
 * @brief          Add/remove ((STD_ON)/(STD_OFF)) the service Adc_SetChannel() from the code.

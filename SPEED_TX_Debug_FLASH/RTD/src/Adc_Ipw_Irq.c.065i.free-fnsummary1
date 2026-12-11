@@ -1,0 +1,773 @@
+Adc_Ipw_Adc0EndNormalChainNotification ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG PhysicalAdcUnit => 0
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_EndNormalChainNotification (0);
+  return;
+
+}
+
+
+Adc_Ipw_EndNormalChainNotification (const Adc_HwUnitType PhysicalAdcUnit)
+{
+  Adc_QueueIndexType SwNormalQueueIndex;
+  Adc_HwUnitType LogicalAdcUnit;
+  volatile uint32 CoreId;
+  long unsigned int _1;
+  long unsigned int CoreId.0_2;
+  const struct Adc_ConfigType * _3;
+  const struct Adc_Ipw_Config * _4;
+  int _5;
+  int _6;
+  long unsigned int CoreId.1_7;
+
+  <bb 2> [local count: 1073741823]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = Adc_GetCoreID ();
+  CoreId ={v} _1;
+  # DEBUG BEGIN_STMT
+  CoreId.0_2 ={v} CoreId;
+  _3 = Adc_apxCfgPtr[CoreId.0_2];
+  _4 = _3->AdcIpwConfigPtr;
+  _5 = (int) PhysicalAdcUnit_12(D);
+  LogicalAdcUnit_13 = _4->Mapping.HwLogicalId[_5];
+  # DEBUG LogicalAdcUnit => LogicalAdcUnit_13
+  # DEBUG BEGIN_STMT
+  if (LogicalAdcUnit_13 == 255)
+    goto <bb 5>; [34.00%]
+  else
+    goto <bb 3>; [66.00%]
+
+  <bb 3> [local count: 708669600]:
+  # DEBUG BEGIN_STMT
+  _6 = (int) LogicalAdcUnit_13;
+  SwNormalQueueIndex_14 ={v} Adc_axUnitStatus[_6].SwNormalQueueIndex;
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_14
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex_14 != 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 5>; [67.00%]
+
+  <bb 4> [local count: 233860966]:
+  # DEBUG BEGIN_STMT
+  CoreId.1_7 ={v} CoreId;
+  Adc_Ipw_EndSoftwareConv (LogicalAdcUnit_13, 0, CoreId.1_7);
+
+  <bb 5> [local count: 1073741824]:
+  return;
+
+}
+
+
+Adc_Ipw_EndSoftwareConv (Adc_HwUnitType Unit, boolean InjectedFlag, uint32 CoreId)
+{
+  Adc_HwUnitType PhysicalHwUnitId;
+  Std_ReturnType CheckingStatus;
+  Adc_StreamNumSampleType GroupSamples;
+  Adc_GroupType Group;
+  Adc_GroupType GroupIndex;
+  const struct Adc_ConfigType * _1;
+  const struct Adc_Ipw_Config * _2;
+  int _3;
+  const uint16 * _4;
+  unsigned int _5;
+  unsigned int _6;
+  const uint16 * _7;
+  const struct Adc_GroupConfigurationType * _8;
+  unsigned int _9;
+  unsigned int _10;
+  const struct Adc_GroupConfigurationType * _11;
+  const struct Adc_ConfigType * _12;
+  const struct Adc_GroupConfigurationType * _13;
+  const struct Adc_GroupConfigurationType * _14;
+  <unnamed type> _15;
+  long unsigned int _16;
+  long unsigned int _17;
+  int _18;
+  short unsigned int _19;
+  short unsigned int _20;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupIndex => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG Group => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG CheckingStatus => 0
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId_26(D)];
+  _2 = _1->AdcIpwConfigPtr;
+  _3 = (int) Unit_27(D);
+  PhysicalHwUnitId_28 = _2->AdcPhysicalIdArr[_3];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_28
+  # DEBUG BEGIN_STMT
+  Group_29 ={v} Adc_axUnitStatus[_3].SwNormalQueue[0];
+  # DEBUG Group => Group_29
+  # DEBUG BEGIN_STMT
+  _4 = _1->GroupIdToIndexMapPtr;
+  _5 = (unsigned int) Group_29;
+  _6 = _5 * 2;
+  _7 = _4 + _6;
+  GroupIndex_30 = *_7;
+  # DEBUG GroupIndex => GroupIndex_30
+  # DEBUG BEGIN_STMT
+  _8 = _1->GroupsPtr;
+  _9 = (unsigned int) GroupIndex_30;
+  _10 = _9 * 68;
+  _11 = _8 + _10;
+  GroupSamples_31 = _11->NumSamples;
+  # DEBUG GroupSamples => GroupSamples_31
+  # DEBUG BEGIN_STMT
+  CheckingStatus_33 = Adc_Ipw_RecordResult (Unit_27(D), Group_29, GroupSamples_31, CoreId_26(D));
+  # DEBUG CheckingStatus => CheckingStatus_33
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_33 == 1)
+    goto <bb 3>; [34.00%]
+  else
+    goto <bb 6>; [66.00%]
+
+  <bb 3> [local count: 365072224]:
+  # DEBUG BEGIN_STMT
+  _12 = Adc_apxCfgPtr[CoreId_26(D)];
+  _13 = _12->GroupsPtr;
+  _14 = _13 + _10;
+  _15 = _14->Mode;
+  if (_15 == 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 5>; [67.00%]
+
+  <bb 4> [local count: 120473833]:
+  # DEBUG BEGIN_STMT
+  _16 = (long unsigned int) PhysicalHwUnitId_28;
+  Adc_Sar_Ip_DisableNotifications (_16, 1);
+
+  <bb 5> [local count: 365072224]:
+  # DEBUG BEGIN_STMT
+  _17 = (long unsigned int) PhysicalHwUnitId_28;
+  Adc_Sar_Ip_ClearStatusFlags (_17, 1);
+
+  <bb 6> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_33 == 0)
+    goto <bb 7>; [50.00%]
+  else
+    goto <bb 8>; [50.00%]
+
+  <bb 7> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _18 = (int) Group_29;
+  _19 ={v} Adc_axGroupStatus[_18].ResultIndex;
+  _20 = _19 + 1;
+  Adc_axGroupStatus[_18].ResultIndex ={v} _20;
+
+  <bb 8> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_33 == 0)
+    goto <bb 9>; [33.00%]
+  else
+    goto <bb 10>; [67.00%]
+
+  <bb 9> [local count: 354334800]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateGroupState (Unit_27(D), Group_29, GroupSamples_31, InjectedFlag_37(D), CoreId_26(D));
+
+  <bb 10> [local count: 1073741824]:
+  return;
+
+}
+
+
+Adc_Ipw_UpdateGroupState (Adc_HwUnitType Unit, Adc_GroupType Group, Adc_StreamNumSampleType GroupSamples, boolean InjectedFlag, uint32 CoreId)
+{
+  boolean CallNotification;
+  Adc_StreamNumSampleType CurrentSampleCount;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Adc_GroupType GroupIndex;
+  const struct Adc_ConfigType * _1;
+  const uint16 * _2;
+  unsigned int _3;
+  unsigned int _4;
+  const uint16 * _5;
+  const struct Adc_Ipw_Config * _6;
+  int _7;
+  const struct Adc_GroupConfigurationType * _8;
+  unsigned int _9;
+  unsigned int _10;
+  int _11;
+  <unnamed type> _12;
+  <unnamed type> _13;
+  <unnamed type> _14;
+  long unsigned int _15;
+  <unnamed type> _16;
+  void (*<T534>) (void) _17;
+  <unnamed type> _18;
+  long unsigned int _19;
+  long unsigned int _20;
+  void (*<T534>) (void) _21;
+
+  <bb 2> [local count: 1073741823]:
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId_26(D)];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group_27(D);
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex_28 = *_5;
+  # DEBUG GroupIndex => GroupIndex_28
+  # DEBUG BEGIN_STMT
+  _6 = _1->AdcIpwConfigPtr;
+  _7 = (int) Unit_29(D);
+  PhysicalHwUnitId_30 = _6->AdcPhysicalIdArr[_7];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_30
+  # DEBUG BEGIN_STMT
+  _8 = _1->GroupsPtr;
+  _9 = (unsigned int) GroupIndex_28;
+  _10 = _9 * 68;
+  GroupPtr_31 = _8 + _10;
+  # DEBUG GroupPtr => GroupPtr_31
+  # DEBUG BEGIN_STMT
+  # DEBUG CurrentSampleCount => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG AdcIpwConfigPtr => _6
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG StreamBuffLinear => 0
+  # DEBUG BEGIN_STMT
+  CurrentSampleCount_33 = Adc_Ipw_GetNumsCurrentSample (_6, GroupPtr_31, 0);
+  # DEBUG CurrentSampleCount => CurrentSampleCount_33
+  # DEBUG BEGIN_STMT
+  _11 = (int) Group_27(D);
+  Adc_axGroupStatus[_11].AlreadyConverted ={v} 1;
+  # DEBUG BEGIN_STMT
+  _12 ={v} Adc_axGroupStatus[_11].Conversion;
+  if (_12 == 1)
+    goto <bb 3>; [34.00%]
+  else
+    goto <bb 4>; [66.00%]
+
+  <bb 3> [local count: 365072224]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].Conversion ={v} 2;
+
+  <bb 4> [local count: 1073741823]:
+  # DEBUG BEGIN_STMT
+  if (CurrentSampleCount_33 >= GroupSamples_36(D))
+    goto <bb 5>; [50.00%]
+  else
+    goto <bb 11>; [50.00%]
+
+  <bb 5> [local count: 536870911]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].Conversion ={v} 3;
+  # DEBUG BEGIN_STMT
+  _13 = GroupPtr_31->BufferMode;
+  if (_13 == 0)
+    goto <bb 6>; [50.00%]
+  else
+    goto <bb 10>; [50.00%]
+
+  <bb 6> [local count: 268435456]:
+  _14 = GroupPtr_31->AccessMode;
+  if (_14 == 1)
+    goto <bb 7>; [20.24%]
+  else
+    goto <bb 10>; [79.76%]
+
+  <bb 7> [local count: 54331336]:
+  # DEBUG BEGIN_STMT
+  # DEBUG StreamBuffLinear => 1
+  # DEBUG BEGIN_STMT
+  _15 = (long unsigned int) PhysicalHwUnitId_30;
+  _16 = Adc_Sar_Ip_AbortChain (_15, 1, 0);
+  if (_16 == 0)
+    goto <bb 8>; [33.00%]
+  else
+    goto <bb 16>; [67.00%]
+
+  <bb 8> [local count: 17929341]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_ClearValidBit (Unit_29(D), Group_27(D), CoreId_26(D));
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_DisableNotifications (_15, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_ClearStatusFlags (_15, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (Unit_29(D), CoreId_26(D));
+  # DEBUG BEGIN_STMT
+  CallNotification_43 = Adc_Ipw_CheckNotification (Group_27(D), CoreId_26(D));
+  # DEBUG CallNotification => CallNotification_43
+  # DEBUG BEGIN_STMT
+  if (CallNotification_43 != 0)
+    goto <bb 9>; [50.00%]
+  else
+    goto <bb 16>; [50.00%]
+
+  <bb 9> [local count: 8964670]:
+  # DEBUG BEGIN_STMT
+  _17 = GroupPtr_31->Notification;
+  _17 ();
+  # DEBUG StreamBuffLinear => 1
+  # DEBUG BEGIN_STMT
+  goto <bb 16>; [100.00%]
+
+  <bb 10> [local count: 482539575]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].ResultIndex ={v} 0;
+  # DEBUG StreamBuffLinear => 0
+  # DEBUG BEGIN_STMT
+
+  <bb 11> [local count: 1019410487]:
+  # DEBUG StreamBuffLinear => NULL
+  # DEBUG BEGIN_STMT
+  CallNotification_46 = Adc_Ipw_CheckNotification (Group_27(D), CoreId_26(D));
+  # DEBUG CallNotification => CallNotification_46
+  # DEBUG BEGIN_STMT
+  _18 = GroupPtr_31->Mode;
+  if (_18 == 0)
+    goto <bb 12>; [50.00%]
+  else
+    goto <bb 14>; [50.00%]
+
+  <bb 12> [local count: 509705243]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].Conversion ={v} 3;
+  # DEBUG BEGIN_STMT
+  if (InjectedFlag_48(D) != 0)
+    goto <bb 14>; [67.00%]
+  else
+    goto <bb 13>; [33.00%]
+
+  <bb 13> [local count: 168202729]:
+  # DEBUG BEGIN_STMT
+  _19 = (long unsigned int) PhysicalHwUnitId_30;
+  Adc_Sar_Ip_DisableNotifications (_19, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (Unit_29(D), CoreId_26(D));
+
+  <bb 14> [local count: 1019410488]:
+  # DEBUG BEGIN_STMT
+  _20 = (long unsigned int) PhysicalHwUnitId_30;
+  Adc_Sar_Ip_ClearStatusFlags (_20, 1);
+  # DEBUG BEGIN_STMT
+  if (CallNotification_46 != 0)
+    goto <bb 15>; [50.00%]
+  else
+    goto <bb 16>; [50.00%]
+
+  <bb 15> [local count: 509705244]:
+  # DEBUG BEGIN_STMT
+  _21 = GroupPtr_31->Notification;
+  _21 ();
+
+  <bb 16> [local count: 1073741824]:
+  # DEBUG StreamBuffLinear => NULL
+  return;
+
+}
+
+
+Adc_Ipw_UpdateQueue (Adc_HwUnitType Unit, uint32 CoreId)
+{
+  int _1;
+  short unsigned int _2;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_RemoveFromQueue (Unit_5(D), 0);
+  # DEBUG BEGIN_STMT
+  _1 = (int) Unit_5(D);
+  _2 ={v} Adc_axUnitStatus[_1].SwNormalQueueIndex;
+  if (_2 != 0)
+    goto <bb 3>; [33.00%]
+  else
+    goto <bb 4>; [67.00%]
+
+  <bb 3> [local count: 354334800]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_StartNormalConversion (Unit_5(D), CoreId_7(D));
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Adc_Ipw_CheckNotification (Adc_GroupType Group, uint32 CoreId)
+{
+  boolean CallNotification;
+  Adc_GroupType GroupIndex;
+  const struct Adc_ConfigType * _1;
+  const uint16 * _2;
+  unsigned int _3;
+  unsigned int _4;
+  const uint16 * _5;
+  int _6;
+  <unnamed type> _7;
+  const struct Adc_GroupConfigurationType * _8;
+  unsigned int _9;
+  unsigned int _10;
+  const struct Adc_GroupConfigurationType * _11;
+  void (*<T534>) (void) _12;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId_15(D)];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group_16(D);
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex_17 = *_5;
+  # DEBUG GroupIndex => GroupIndex_17
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 0
+  # DEBUG BEGIN_STMT
+  _6 = (int) Group_16(D);
+  _7 = Adc_axGroupStatus[_6].Notification;
+  if (_7 == 1)
+    goto <bb 3>; [34.00%]
+  else
+    goto <bb 5>; [66.00%]
+
+  <bb 3> [local count: 365072224]:
+  _8 = _1->GroupsPtr;
+  _9 = (unsigned int) GroupIndex_17;
+  _10 = _9 * 68;
+  _11 = _8 + _10;
+  _12 = _11->Notification;
+  if (_12 != 0B)
+    goto <bb 4>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 4> [local count: 255550558]:
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 1
+
+  <bb 5> [local count: 1073741824]:
+  # CallNotification_13 = PHI <0(2), 0(3), 1(4)>
+  # DEBUG CallNotification => CallNotification_13
+  # DEBUG BEGIN_STMT
+  return CallNotification_13;
+
+}
+
+
+Adc_Ipw_GetNumsCurrentSample (const struct Adc_Ipw_Config * const AdcIpwConfigPtr, const struct Adc_GroupConfigurationType * const GroupPtr, boolean RuntimeChanUpdated)
+{
+  const Adc_GroupType Group;
+  Adc_StreamNumSampleType NumsCurrentSample;
+  <unnamed type> _1;
+  int _2;
+  short unsigned int _3;
+  short unsigned int _4;
+  int _5;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG NumsCurrentSample => 0
+  # DEBUG BEGIN_STMT
+  Group_9 = GroupPtr_8(D)->GroupId;
+  # DEBUG Group => Group_9
+  # DEBUG BEGIN_STMT
+  _1 = GroupPtr_8(D)->TriggerSource;
+  if (_1 != 0)
+    goto <bb 3>; [50.00%]
+  else
+    goto <bb 4>; [50.00%]
+
+  <bb 3> [local count: 536870913]:
+  # DEBUG BEGIN_STMT
+  _2 = (int) Group_9;
+  _3 ={v} Adc_axGroupStatus[_2].ResultIndex;
+  _4 = _3 + 1;
+  Adc_axGroupStatus[_2].ResultIndex ={v} _4;
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  _5 = (int) Group_9;
+  NumsCurrentSample_11 ={v} Adc_axGroupStatus[_5].ResultIndex;
+  # DEBUG NumsCurrentSample => NumsCurrentSample_11
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return NumsCurrentSample_11;
+
+}
+
+
+Adc_Ipw_RecordResult (Adc_HwUnitType Unit, Adc_GroupType Group, Adc_StreamNumSampleType GroupSamples, uint32 CoreId)
+{
+  Adc_ChannelIndexType ChannelCount;
+  boolean Flag;
+  Adc_TriggerSourceType GrTriggerSrc;
+  struct Adc_Sar_Ip_ChanResultType AdcResult;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  const struct Adc_Sar_Ip_ConfigType * AdcPtr;
+  const Adc_GroupDefType * Channel;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Std_ReturnType ReturnValue;
+  Adc_ValueGroupType * Result;
+  Adc_ChannelType ChIndex;
+  Adc_ChannelIndexType Ch;
+  Adc_GroupType GroupIndex;
+  const struct Adc_ConfigType * _1;
+  const uint16 * _2;
+  unsigned int _3;
+  unsigned int _4;
+  const uint16 * _5;
+  const struct Adc_Ipw_Config * _6;
+  int _7;
+  const struct Adc_GroupConfigurationType * _8;
+  unsigned int _9;
+  unsigned int _10;
+  int _11;
+  Adc_ValueGroupType * _12;
+  short unsigned int _13;
+  unsigned int _14;
+  unsigned int _15;
+  unsigned int _16;
+  unsigned int _17;
+  const Adc_GroupDefType * _18;
+  long unsigned int _19;
+  const struct Adc_Sar_Ip_ChanConfigType * _20;
+  unsigned int _21;
+  unsigned int _22;
+  const struct Adc_Sar_Ip_ChanConfigType * _23;
+  unsigned char _24;
+  long unsigned int _25;
+  <unnamed type> _26;
+  _Bool _27;
+  _Bool _28;
+  short unsigned int _29;
+  short unsigned int _30;
+  short unsigned int _31;
+  int _60;
+  int _61;
+  int _62;
+  unsigned int _63;
+  unsigned int _64;
+  Adc_ValueGroupType * _65;
+  int _66;
+  int _67;
+  int _68;
+  unsigned int _69;
+  unsigned int _70;
+  Adc_ValueGroupType * _71;
+
+  <bb 2> [local count: 89196282]:
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId_39(D)];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group_40(D);
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex_41 = *_5;
+  # DEBUG GroupIndex => GroupIndex_41
+  # DEBUG BEGIN_STMT
+  # DEBUG Ch => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG ChIndex => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG Result => 0B
+  # DEBUG BEGIN_STMT
+  # DEBUG ReturnValue => 0
+  # DEBUG BEGIN_STMT
+  _6 = _1->AdcIpwConfigPtr;
+  _7 = (int) Unit_42(D);
+  PhysicalHwUnitId_43 = _6->AdcPhysicalIdArr[_7];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_43
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  AdcPtr_44 = _6->AdcConfigPtrArr[_7];
+  # DEBUG AdcPtr => AdcPtr_44
+  # DEBUG BEGIN_STMT
+  _8 = _1->GroupsPtr;
+  _9 = (unsigned int) GroupIndex_41;
+  _10 = _9 * 68;
+  GroupPtr_45 = _8 + _10;
+  # DEBUG GroupPtr => GroupPtr_45
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  GrTriggerSrc_46 = GroupPtr_45->TriggerSource;
+  # DEBUG GrTriggerSrc => GrTriggerSrc_46
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  ChannelCount_47 = GroupPtr_45->AssignedChannelCount;
+  # DEBUG ChannelCount => ChannelCount_47
+  # DEBUG BEGIN_STMT
+  Channel_48 = GroupPtr_45->AssignmentPtr;
+  # DEBUG Channel => Channel_48
+  # DEBUG BEGIN_STMT
+  _11 = (int) Group_40(D);
+  _12 = Adc_axGroupStatus[_11].ResultsBufferPtr;
+  _13 ={v} Adc_axGroupStatus[_11].ResultIndex;
+  _14 = (unsigned int) _13;
+  _15 = _14 * 2;
+  Result_49 = _12 + _15;
+  # DEBUG Result => Result_49
+  # DEBUG BEGIN_STMT
+  # DEBUG Ch => 0
+  goto <bb 13>; [100.00%]
+
+  <bb 3> [local count: 1034442873]:
+  # DEBUG BEGIN_STMT
+  _16 = (unsigned int) Ch_32;
+  _17 = _16 * 2;
+  _18 = Channel_48 + _17;
+  ChIndex_50 = *_18;
+  # DEBUG ChIndex => ChIndex_50
+  # DEBUG BEGIN_STMT
+  if (GrTriggerSrc_46 == 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 5>; [67.00%]
+
+  <bb 4> [local count: 341366146]:
+  # DEBUG BEGIN_STMT
+  _19 = (long unsigned int) PhysicalHwUnitId_43;
+  _20 = AdcPtr_44->ChannelConfigsPtr;
+  _21 = (unsigned int) ChIndex_50;
+  _22 = _21 * 3;
+  _23 = _20 + _22;
+  _24 = _23->ChanIndex;
+  _25 = (long unsigned int) _24;
+  _26 = GroupPtr_45->Type;
+  Adc_Sar_Ip_GetConvResult (_19, _25, _26, &AdcResult);
+
+  <bb 5> [local count: 1034442873]:
+  # DEBUG BEGIN_STMT
+  _27 = AdcResult.ValidFlag;
+  if (_27 != 0)
+    goto <bb 7>; [96.34%]
+  else
+    goto <bb 14>; [3.66%]
+
+  <bb 7> [local count: 996582262]:
+  # DEBUG BEGIN_STMT
+  _28 = GroupPtr_45->AdcGroupLimitcheck;
+  if (_28 != 0)
+    goto <bb 8>; [33.00%]
+  else
+    goto <bb 11>; [67.00%]
+
+  <bb 8> [local count: 328872145]:
+  # DEBUG BEGIN_STMT
+  _29 = AdcResult.ConvData;
+  Flag_55 = Adc_Ipw_CheckConversionValuesInRange (_29, Unit_42(D), ChIndex_50, CoreId_39(D));
+  # DEBUG Flag => Flag_55
+  # DEBUG BEGIN_STMT
+  if (Flag_55 != 0)
+    goto <bb 9>; [96.34%]
+  else
+    goto <bb 10>; [3.66%]
+
+  <bb 9> [local count: 316835424]:
+  # DEBUG BEGIN_STMT
+  _30 = AdcResult.ConvData;
+  # DEBUG GroupPtr => GroupPtr_45
+  # DEBUG Result => Result_49
+  # DEBUG GroupSamples => GroupSamples_52(D)
+  # DEBUG Index => Ch_32
+  # DEBUG ConvResult => _30
+  # DEBUG INLINE_ENTRY Adc_Ipw_ReadData
+  # DEBUG BEGIN_STMT
+  _60 = (int) Ch_32;
+  _61 = (int) GroupSamples_52(D);
+  _62 = _60 * _61;
+  _63 = (unsigned int) _62;
+  _64 = _63 * 2;
+  _65 = Result_49 + _64;
+  *_65 = _30;
+  # DEBUG BEGIN_STMT
+  goto <bb 12>; [100.00%]
+
+  <bb 10> [local count: 12036721]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].AlreadyConverted ={v} 1;
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].LimitCheckFailed ={v} 1;
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => 1
+  # DEBUG BEGIN_STMT
+  goto <bb 14>; [100.00%]
+
+  <bb 11> [local count: 667710118]:
+  # DEBUG BEGIN_STMT
+  _31 = AdcResult.ConvData;
+  # DEBUG GroupPtr => GroupPtr_45
+  # DEBUG Result => Result_49
+  # DEBUG GroupSamples => GroupSamples_52(D)
+  # DEBUG Index => Ch_32
+  # DEBUG ConvResult => _31
+  # DEBUG INLINE_ENTRY Adc_Ipw_ReadData
+  # DEBUG BEGIN_STMT
+  _66 = (int) Ch_32;
+  _67 = (int) GroupSamples_52(D);
+  _68 = _66 * _67;
+  _69 = (unsigned int) _68;
+  _70 = _69 * 2;
+  _71 = Result_49 + _70;
+  *_71 = _31;
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_11].LimitCheckFailed ={v} 0;
+
+  <bb 12> [local count: 984545542]:
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  Ch_58 = Ch_32 + 1;
+  # DEBUG Ch => Ch_58
+
+  <bb 13> [local count: 1073741824]:
+  # Ch_32 = PHI <0(2), Ch_58(12)>
+  # DEBUG ReturnValue => 0
+  # DEBUG Ch => Ch_32
+  # DEBUG BEGIN_STMT
+  if (Ch_32 < ChannelCount_47)
+    goto <bb 3>; [96.34%]
+  else
+    goto <bb 14>; [3.66%]
+
+  <bb 14> [local count: 89196283]:
+  # ReturnValue_33 = PHI <1(10), 0(13), 1(5)>
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => ReturnValue_33
+  # DEBUG BEGIN_STMT
+  AdcResult ={v} {CLOBBER};
+  return ReturnValue_33;
+
+}
+
+

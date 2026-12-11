@@ -1,0 +1,1423 @@
+IPA function summary for Adc_Ipw_GetNumsCurrentSample.constprop/25 inlinable
+  global time:     10.500000
+  self size:       14
+  global size:     14
+  min size:       1
+  self stack:      0
+  global stack:    0
+    size:1.000000, time:1.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:0.500000, time:0.500000,  executed if:(not inlined),  nonconst if:(op1[ref offset: 0] changed) && (not inlined)
+    size:1.500000, time:1.500000,  nonconst if:(op1[ref offset: 0] changed)
+    size:0.500000, time:0.500000,  executed if:(not inlined),  nonconst if:(op1[ref offset: 160] changed) && (not inlined)
+    size:2.500000, time:2.500000,  nonconst if:(op1[ref offset: 160] changed)
+    size:3.000000, time:1.500000,  executed if:(op1[ref offset: 160] != 0)
+    size:2.000000, time:1.000000,  executed if:(op1[ref offset: 160] != 0),  nonconst if:(op1[ref offset: 0] changed) && (op1[ref offset: 160] != 0)
+  calls:
+
+IPA function summary for Adc_Ipw_UpdateGroupState.constprop/24 inlinable
+  global time:     83.626880
+  self size:       96
+  global size:     94
+  min size:       76
+  self stack:      0
+  global stack:    0
+    size:36.000000, time:24.378745
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op4 changed)
+    size:7.000000, time:4.764100,  nonconst if:(op1 changed)
+    size:1.000000, time:1.000000,  nonconst if:(op0 changed)
+  calls:
+    Adc_Ipw_GetNumsCurrentSample.constprop/25 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 5 time: 14 callee size: 7 stack: 0
+       op2 is compile time invariant
+    Adc_Sar_Ip_AbortChain/17 function body not available
+      freq:0.05 loop depth: 0 size: 5 time: 14
+       op1 is compile time invariant
+       op2 is compile time invariant
+    Adc_Ipw_ClearValidBit/18 function body not available
+      freq:0.02 loop depth: 0 size: 4 time: 13
+    Adc_Sar_Ip_DisableNotifications/12 function body not available
+      freq:0.02 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+    Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+      freq:0.02 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+    Adc_Ipw_UpdateQueue/3 function not considered for inlining
+      freq:0.02 loop depth: 0 size: 3 time: 12 callee size: 6 stack: 0
+    Adc_Ipw_CheckNotification/2 function not considered for inlining
+      freq:0.02 loop depth: 0 size: 4 time: 13 callee size: 9 stack: 0
+    Adc_Ipw_CheckNotification/2 function not considered for inlining
+      freq:0.95 loop depth: 0 size: 4 time: 13 callee size: 9 stack: 0
+    Adc_Sar_Ip_DisableNotifications/12 function body not available
+      freq:0.16 loop depth: 0 size: 3 time: 12 predicate: (op3 == 0)
+       op1 is compile time invariant
+    Adc_Ipw_UpdateQueue/3 function not considered for inlining
+      freq:0.16 loop depth: 0 size: 3 time: 12 callee size: 6 stack: 0 predicate: (op3 == 0)
+    Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+      freq:0.95 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+    indirect call loop depth: 0 freq:0.01 size: 3 time: 15
+    indirect call loop depth: 0 freq:0.47 size: 3 time: 15
+
+IPA function summary for Adc_Ipw_EndSoftwareConv.constprop/23 inlinable
+  global time:     53.256400
+  self size:       54
+  global size:     54
+  min size:       47
+  self stack:      0
+  global stack:    0
+    size:29.000000, time:22.540000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:2.000000, time:1.340000,  nonconst if:(op2 changed)
+    size:2.000000, time:2.000000,  nonconst if:(op0 changed)
+  calls:
+    Adc_Ipw_RecordResult/0 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 6 time: 15 callee size:37 stack: 6
+    Adc_Sar_Ip_DisableNotifications/12 function body not available
+      freq:0.11 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+    Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+      freq:0.34 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+    Adc_Ipw_UpdateGroupState.constprop/24 function not considered for inlining
+      freq:0.33 loop depth: 0 size: 6 time: 15 callee size:47 stack: 0
+
+IPA function summary for Adc_Ipw_EndNormalChainNotification.constprop/22 inlinable
+  global time:     26.689200
+  self size:       23
+  global size:     22
+  min size:       19
+  self stack:      4
+  global stack:    4
+    size:13.000000, time:10.857800
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_GetCoreID/9 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+    Adc_Ipw_EndSoftwareConv.constprop/23 function not considered for inlining
+      freq:0.22 loop depth: 0 size: 4 time: 13 callee size:27 stack: 0
+       op1 is compile time invariant
+
+IPA function summary for Adc_Ipw_Adc0EndNormalChainNotification/8 inlinable
+  global time:     13.000000
+  self size:       5
+  global size:     5
+  min size:       2
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_Ipw_EndNormalChainNotification.constprop/22 function not considered for inlining
+      freq:1.00 loop depth: 0 size: 2 time: 11 callee size:11 stack: 4
+       op0 is compile time invariant
+
+IPA function summary for Adc_Ipw_UpdateQueue/3 inlinable
+  global time:     21.960000
+  self size:       13
+  global size:     13
+  min size:       9
+  self stack:      0
+  global stack:    0
+    size:3.000000, time:3.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op0 changed)
+  calls:
+    Adc_Ipw_StartNormalConversion/20 function body not available
+      freq:0.33 loop depth: 0 size: 3 time: 12
+    Adc_Ipw_RemoveFromQueue/19 function body not available
+      freq:1.00 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+
+IPA function summary for Adc_Ipw_CheckNotification/2 inlinable
+  global time:     14.040000
+  self size:       19
+  global size:     19
+  min size:       13
+  self stack:      0
+  global stack:    0
+    size:13.000000, time:9.040000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op1 changed)
+    size:2.000000, time:2.000000,  nonconst if:(op0 changed)
+  calls:
+
+IPA function summary for Adc_Ipw_RecordResult/0 inlinable
+  global time:     396.195620
+  self size:       75
+  global size:     75
+  min size:       63
+  self stack:      6
+  global stack:    6
+    size:52.000000, time:271.554079
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op3 changed)
+    size:6.000000, time:10.755744,  nonconst if:(op1 changed)
+    size:2.000000, time:2.000000,  nonconst if:(op0 changed)
+  loop stride:(op2 changed)
+  calls:
+    Adc_Ipw_CheckConversionValuesInRange/16 function body not available
+      freq:3.69 loop depth: 1 size: 6 time: 15
+       op1 change 27.120000% of time
+       op3 change 27.120000% of time
+    Adc_Sar_Ip_GetConvResult/15 function body not available
+      freq:3.83 loop depth: 1 size: 5 time: 14
+       op3 is compile time invariant
+
+
+Flattening functions:
+Overall time estimate: 619.268101 weighted by profile: 0.000000
+
+Deciding on inlining of small functions.  Starting with size 0.
+Enqueueing calls in Adc_Ipw_GetNumsCurrentSample.constprop/25.
+Enqueueing calls in Adc_Ipw_UpdateGroupState.constprop/24.
+Enqueueing calls in Adc_Ipw_EndSoftwareConv.constprop/23.
+Enqueueing calls in Adc_Ipw_EndNormalChainNotification.constprop/22.
+Enqueueing calls in Adc_Ipw_Adc0EndNormalChainNotification/8.
+Enqueueing calls in Adc_Ipw_UpdateQueue/3.
+Enqueueing calls in Adc_Ipw_CheckNotification/2.
+Enqueueing calls in Adc_Ipw_RecordResult/0.
+
+Considering Adc_Ipw_EndNormalChainNotification.constprop/22 with 22 size
+ to be inlined into Adc_Ipw_Adc0EndNormalChainNotification/8 in ../RTD/src/Adc_Ipw_Irq.c:1840
+ Estimated badness is -1.112299, frequency 1.00.
+
+Considering Adc_Ipw_GetNumsCurrentSample.constprop/25 with 14 size
+ to be inlined into Adc_Ipw_UpdateGroupState.constprop/24 in ../RTD/src/Adc_Ipw_Irq.c:691
+ Estimated badness is -1.098990, frequency 1.00.
+
+Considering Adc_Ipw_RecordResult/0 with 75 size
+ to be inlined into Adc_Ipw_EndSoftwareConv.constprop/23 in ../RTD/src/Adc_Ipw_Irq.c:1123
+ Estimated badness is -0.068687, frequency 1.00.
+node context cache: 3 hits, 0 misses, 9 initializations
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+
+Deciding on functions to be inlined into all callers and removing useless speculations:
+
+Inlining Adc_Ipw_UpdateGroupState.constprop/24 size 99.
+ Called once from Adc_Ipw_EndSoftwareConv.constprop/23 120 insns.
+ Inlined into Adc_Ipw_EndSoftwareConv.constprop/23 which now has 210 size
+
+Inlining Adc_Ipw_EndSoftwareConv.constprop/23 size 210.
+ Called once from Adc_Ipw_EndNormalChainNotification.constprop/22 22 insns.
+ Inlined into Adc_Ipw_EndNormalChainNotification.constprop/22 which now has 22 size
+Overall time estimate: 157.931808 weighted by profile: 0.000000
+
+Why inlining failed?
+function body not available                       :       13 calls, 4.151814 freq, 0 count
+call is unlikely and code size would grow         :        4 calls, 0.081897 freq, 0 count
+IPA function summary for Adc_Ipw_Adc0EndNormalChainNotification/8 inlinable
+  global time:     121.931808
+  self size:       5
+  global size:     225
+  min size:       222
+  self stack:      0
+  global stack:    10
+    size:162.000000, time:81.412358
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Adc_Ipw_EndNormalChainNotification.constprop/22 inlined
+      freq:1.00
+      Stack frame offset 0, callee self size 4
+      Adc_GetCoreID/9 function body not available
+        freq:1.00 loop depth: 0 size: 2 time: 11
+      Adc_Ipw_EndSoftwareConv.constprop/23 inlined
+        freq:0.22
+        Stack frame offset 4, callee self size 0
+        Adc_Ipw_RecordResult/0 inlined
+          freq:0.22
+          Stack frame offset 4, callee self size 6
+          Adc_Ipw_CheckConversionValuesInRange/16 function body not available
+            freq:0.80 loop depth: 1 size: 6 time: 15
+             op1 change 27.120000% of time
+             op3 change 27.120000% of time
+          Adc_Sar_Ip_GetConvResult/15 function body not available
+            freq:0.83 loop depth: 1 size: 5 time: 14
+             op3 is compile time invariant
+        Adc_Sar_Ip_DisableNotifications/12 function body not available
+          freq:0.02 loop depth: 0 size: 3 time: 12
+           op1 is compile time invariant
+        Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+          freq:0.07 loop depth: 0 size: 3 time: 12
+           op1 is compile time invariant
+        Adc_Ipw_UpdateGroupState.constprop/24 inlined
+          freq:0.07
+          Stack frame offset 4, callee self size 0
+          Adc_Ipw_GetNumsCurrentSample.constprop/25 inlined
+            freq:0.07
+            Stack frame offset 4, callee self size 0
+          Adc_Sar_Ip_AbortChain/17 function body not available
+            freq:0.00 loop depth: 0 size: 5 time: 14
+             op1 is compile time invariant
+             op2 is compile time invariant
+          Adc_Ipw_ClearValidBit/18 function body not available
+            freq:0.00 loop depth: 0 size: 4 time: 13
+          Adc_Sar_Ip_DisableNotifications/12 function body not available
+            freq:0.00 loop depth: 0 size: 3 time: 12
+             op1 is compile time invariant
+          Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+            freq:0.00 loop depth: 0 size: 3 time: 12
+             op1 is compile time invariant
+          Adc_Ipw_UpdateQueue/3 call is unlikely and code size would grow
+            freq:0.00 loop depth: 0 size: 3 time: 12 callee size: 6 stack: 0
+          Adc_Ipw_CheckNotification/2 call is unlikely and code size would grow
+            freq:0.00 loop depth: 0 size: 4 time: 13 callee size: 9 stack: 0
+          Adc_Ipw_CheckNotification/2 call is unlikely and code size would grow
+            freq:0.07 loop depth: 0 size: 4 time: 13 callee size: 9 stack: 0
+          Adc_Sar_Ip_DisableNotifications/12 function body not available
+            freq:0.01 loop depth: 0 size: 3 time: 12
+             op1 is compile time invariant
+          Adc_Ipw_UpdateQueue/3 call is unlikely and code size would grow
+            freq:0.01 loop depth: 0 size: 3 time: 12 callee size: 6 stack: 0
+          Adc_Sar_Ip_ClearStatusFlags/13 function body not available
+            freq:0.07 loop depth: 0 size: 3 time: 12
+             op1 is compile time invariant
+          indirect call loop depth: 0 freq:0.00 size: 3 time: 15
+          indirect call loop depth: 0 freq:0.03 size: 3 time: 15
+
+IPA function summary for Adc_Ipw_UpdateQueue/3 inlinable
+  global time:     21.960000
+  self size:       13
+  global size:     13
+  min size:       9
+  self stack:      0
+  global stack:    0
+  estimated growth:1
+    size:3.000000, time:3.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op0 changed)
+  calls:
+    Adc_Ipw_StartNormalConversion/20 function body not available
+      freq:0.33 loop depth: 0 size: 3 time: 12
+    Adc_Ipw_RemoveFromQueue/19 function body not available
+      freq:1.00 loop depth: 0 size: 3 time: 12
+       op1 is compile time invariant
+
+IPA function summary for Adc_Ipw_CheckNotification/2 inlinable
+  global time:     14.040000
+  self size:       19
+  global size:     19
+  min size:       13
+  self stack:      0
+  global stack:    0
+  estimated growth:5
+    size:13.000000, time:9.040000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+    size:1.000000, time:1.000000,  nonconst if:(op1 changed)
+    size:2.000000, time:2.000000,  nonconst if:(op0 changed)
+  calls:
+
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Symbol table:
+
+Adc_Ipw_GetNumsCurrentSample.constprop.0/25 (Adc_Ipw_GetNumsCurrentSample.constprop) @063da0e0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (read) 
+  Referring: 
+  Function Adc_Ipw_GetNumsCurrentSample.constprop/25 is inline copy in Adc_Ipw_Adc0EndNormalChainNotification/8
+  Clone of Adc_Ipw_GetNumsCurrentSample/1
+  Availability: local
+  Function flags: count:77174118 (estimated locally) local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (inlined) (77174118 (estimated locally),0.07 per call) 
+  Calls: 
+Adc_Ipw_UpdateGroupState.constprop.0/24 (Adc_Ipw_UpdateGroupState.constprop) @063d78c0
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Function Adc_Ipw_UpdateGroupState.constprop/24 is inline copy in Adc_Ipw_Adc0EndNormalChainNotification/8
+  Clone of Adc_Ipw_UpdateGroupState/4
+  Availability: local
+  Function flags: count:77174118 (estimated locally) local optimize_size
+  Called by: Adc_Ipw_EndSoftwareConv.constprop.0/23 (inlined) (77174118 (estimated locally),0.07 per call) 
+  Calls: Adc_Ipw_GetNumsCurrentSample.constprop.0/25 (inlined) (77174118 (estimated locally),0.07 per call) Adc_Sar_Ip_AbortChain/17 (3905010 (estimated locally),0.00 per call) Adc_Ipw_ClearValidBit/18 (1288654 (estimated locally),0.00 per call) Adc_Sar_Ip_DisableNotifications/12 (1288654 (estimated locally),0.00 per call) Adc_Sar_Ip_ClearStatusFlags/13 (1288654 (estimated locally),0.00 per call) Adc_Ipw_UpdateQueue/3 (1288654 (estimated locally),0.00 per call) Adc_Ipw_CheckNotification/2 (1288654 (estimated locally),0.00 per call) Adc_Ipw_CheckNotification/2 (73269108 (estimated locally),0.07 per call) Adc_Sar_Ip_DisableNotifications/12 (12089403 (estimated locally),0.01 per call) Adc_Ipw_UpdateQueue/3 (12089403 (estimated locally),0.01 per call) Adc_Sar_Ip_ClearStatusFlags/13 (73269108 (estimated locally),0.07 per call) 
+   Indirect call(644327 (estimated locally),0.00 per call)  Num speculative call targets: 0
+   Indirect call(36634554 (estimated locally),0.03 per call)  Num speculative call targets: 0
+Adc_Ipw_EndSoftwareConv.constprop.0/23 (Adc_Ipw_EndSoftwareConv.constprop) @063d7380
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/10 (read) Adc_axUnitStatus/11 (read) Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Function Adc_Ipw_EndSoftwareConv.constprop/23 is inline copy in Adc_Ipw_Adc0EndNormalChainNotification/8
+  Clone of Adc_Ipw_EndSoftwareConv/5
+  Availability: local
+  Function flags: count:233860966 (estimated locally) local optimize_size
+  Called by: Adc_Ipw_EndNormalChainNotification.constprop.0/22 (inlined) (233860966 (estimated locally),0.22 per call) 
+  Calls: Adc_Ipw_RecordResult/0 (inlined) (233860966 (estimated locally),0.22 per call) Adc_Sar_Ip_DisableNotifications/12 (26239200 (estimated locally),0.02 per call) Adc_Sar_Ip_ClearStatusFlags/13 (79512729 (estimated locally),0.07 per call) Adc_Ipw_UpdateGroupState.constprop.0/24 (inlined) (77174118 (estimated locally),0.07 per call) 
+Adc_Ipw_EndNormalChainNotification.constprop.0/22 (Adc_Ipw_EndNormalChainNotification.constprop) @062b0b60
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/10 (read) Adc_axUnitStatus/11 (read) 
+  Referring: 
+  Function Adc_Ipw_EndNormalChainNotification.constprop/22 is inline copy in Adc_Ipw_Adc0EndNormalChainNotification/8
+  Clone of Adc_Ipw_EndNormalChainNotification/6
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) local optimize_size
+  Called by: Adc_Ipw_Adc0EndNormalChainNotification/8 (inlined) (1073741824 (estimated locally),1.00 per call) 
+  Calls: Adc_GetCoreID/9 (1073741824 (estimated locally),1.00 per call) Adc_Ipw_EndSoftwareConv.constprop.0/23 (inlined) (233860966 (estimated locally),0.22 per call) 
+Adc_Ipw_StartNormalConversion/20 (Adc_Ipw_StartNormalConversion) @062a41c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateQueue/3 (354334800 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/19 (Adc_Ipw_RemoveFromQueue) @062a40e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateQueue/3 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Ipw_ClearValidBit/18 (Adc_Ipw_ClearValidBit) @0621fee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (1288654 (estimated locally),0.00 per call) 
+  Calls: 
+Adc_Sar_Ip_AbortChain/17 (Adc_Sar_Ip_AbortChain) @0621fe00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (3905010 (estimated locally),0.00 per call) 
+  Calls: 
+Adc_Ipw_CheckConversionValuesInRange/16 (Adc_Ipw_CheckConversionValuesInRange) @0621fa80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RecordResult/0 (862259679 (estimated locally),0.80 per call) 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/15 (Adc_Sar_Ip_GetConvResult) @0621f9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RecordResult/0 (895017313 (estimated locally),0.83 per call) 
+  Calls: 
+Adc_axGroupStatus/14 (Adc_axGroupStatus) @06222678
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RecordResult/0 (write) Adc_Ipw_RecordResult/0 (write) Adc_Ipw_CheckNotification/2 (read) Adc_Ipw_GetNumsCurrentSample.constprop.0/25 (read) Adc_Ipw_RecordResult/0 (write) Adc_Ipw_UpdateGroupState.constprop.0/24 (write) Adc_Ipw_UpdateGroupState.constprop.0/24 (write) Adc_Ipw_EndSoftwareConv.constprop.0/23 (write) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_EndSoftwareConv.constprop.0/23 (read) Adc_Ipw_UpdateGroupState.constprop.0/24 (read) Adc_Ipw_UpdateGroupState.constprop.0/24 (write) Adc_Ipw_UpdateGroupState.constprop.0/24 (write) Adc_Ipw_UpdateGroupState.constprop.0/24 (write) Adc_Ipw_GetNumsCurrentSample.constprop.0/25 (write) Adc_Ipw_GetNumsCurrentSample.constprop.0/25 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_Sar_Ip_ClearStatusFlags/13 (Adc_Sar_Ip_ClearStatusFlags) @0621f700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (1288654 (estimated locally),0.00 per call) Adc_Ipw_UpdateGroupState.constprop.0/24 (73269108 (estimated locally),0.07 per call) Adc_Ipw_EndSoftwareConv.constprop.0/23 (79512729 (estimated locally),0.07 per call) 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/12 (Adc_Sar_Ip_DisableNotifications) @0621f620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (1288654 (estimated locally),0.00 per call) Adc_Ipw_UpdateGroupState.constprop.0/24 (12089403 (estimated locally),0.01 per call) Adc_Ipw_EndSoftwareConv.constprop.0/23 (26239200 (estimated locally),0.02 per call) 
+  Calls: 
+Adc_axUnitStatus/11 (Adc_axUnitStatus) @062221f8
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_UpdateQueue/3 (read) Adc_Ipw_EndNormalChainNotification.constprop.0/22 (read) Adc_Ipw_EndSoftwareConv.constprop.0/23 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_apxCfgPtr/10 (Adc_apxCfgPtr) @062221b0
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_EndNormalChainNotification.constprop.0/22 (read) Adc_Ipw_CheckNotification/2 (read) Adc_Ipw_EndSoftwareConv.constprop.0/23 (read) Adc_Ipw_RecordResult/0 (read) Adc_Ipw_EndSoftwareConv.constprop.0/23 (read) Adc_Ipw_UpdateGroupState.constprop.0/24 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_GetCoreID/9 (Adc_GetCoreID) @0621f380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_EndNormalChainNotification.constprop.0/22 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Ipw_Adc0EndNormalChainNotification/8 (Adc_Ipw_Adc0EndNormalChainNotification) @060a6b60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_EndNormalChainNotification.constprop.0/22 (inlined) (1073741824 (estimated locally),1.00 per call) 
+Adc_Ipw_EndNormalChainNotification/6 (Adc_Ipw_EndNormalChainNotification) @060a60e0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741823 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_EndSoftwareConv/5 (Adc_Ipw_EndSoftwareConv) @060a6d20
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_UpdateGroupState/4 (Adc_Ipw_UpdateGroupState) @060a6a80
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741823 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_UpdateQueue/3 (Adc_Ipw_UpdateQueue) @060a67e0
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_axUnitStatus/11 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (1288654 (estimated locally),0.00 per call) Adc_Ipw_UpdateGroupState.constprop.0/24 (12089403 (estimated locally),0.01 per call) 
+  Calls: Adc_Ipw_StartNormalConversion/20 (354334800 (estimated locally),0.33 per call) Adc_Ipw_RemoveFromQueue/19 (1073741824 (estimated locally),1.00 per call) 
+Adc_Ipw_CheckNotification/2 (Adc_Ipw_CheckNotification) @060a6540
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) 
+  Referring: 
+  Availability: local
+  Function flags: count:1073741824 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_UpdateGroupState.constprop.0/24 (1288654 (estimated locally),0.00 per call) Adc_Ipw_UpdateGroupState.constprop.0/24 (73269108 (estimated locally),0.07 per call) 
+  Calls: 
+Adc_Ipw_GetNumsCurrentSample/1 (Adc_Ipw_GetNumsCurrentSample) @060a62a0
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_RecordResult/0 (Adc_Ipw_RecordResult) @060a6000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/10 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (read) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) Adc_axGroupStatus/14 (write) 
+  Referring: 
+  Function Adc_Ipw_RecordResult/0 is inline copy in Adc_Ipw_Adc0EndNormalChainNotification/8
+  Availability: local
+  Function flags: count:233860966 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_EndSoftwareConv.constprop.0/23 (inlined) (233860966 (estimated locally),0.22 per call) 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/16 (862259679 (estimated locally),0.80 per call) Adc_Sar_Ip_GetConvResult/15 (895017313 (estimated locally),0.83 per call) 
+
+;; Function Adc_Ipw_CheckNotification (Adc_Ipw_CheckNotification, funcdef_no=2, decl_uid=6430, cgraph_uid=3, symbol_order=2)
+
+Adc_Ipw_CheckNotification (Adc_GroupType Group, uint32 CoreId)
+{
+  boolean CallNotification;
+  Adc_GroupType GroupIndex;
+  const struct Adc_ConfigType * _1;
+  const uint16 * _2;
+  unsigned int _3;
+  unsigned int _4;
+  const uint16 * _5;
+  int _6;
+  <unnamed type> _7;
+  const struct Adc_GroupConfigurationType * _8;
+  unsigned int _9;
+  unsigned int _10;
+  const struct Adc_GroupConfigurationType * _11;
+  void (*<T534>) (void) _12;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  _1 = Adc_apxCfgPtr[CoreId_15(D)];
+  _2 = _1->GroupIdToIndexMapPtr;
+  _3 = (unsigned int) Group_16(D);
+  _4 = _3 * 2;
+  _5 = _2 + _4;
+  GroupIndex_17 = *_5;
+  # DEBUG GroupIndex => GroupIndex_17
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 0
+  # DEBUG BEGIN_STMT
+  _6 = (int) Group_16(D);
+  _7 = Adc_axGroupStatus[_6].Notification;
+  if (_7 == 1)
+    goto <bb 3>; [34.00%]
+  else
+    goto <bb 5>; [66.00%]
+
+  <bb 3> [local count: 365072224]:
+  _8 = _1->GroupsPtr;
+  _9 = (unsigned int) GroupIndex_17;
+  _10 = _9 * 68;
+  _11 = _8 + _10;
+  _12 = _11->Notification;
+  if (_12 != 0B)
+    goto <bb 4>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 4> [local count: 255550558]:
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 1
+
+  <bb 5> [local count: 1073741824]:
+  # CallNotification_13 = PHI <0(2), 0(3), 1(4)>
+  # DEBUG CallNotification => CallNotification_13
+  # DEBUG BEGIN_STMT
+  return CallNotification_13;
+
+}
+
+
+
+;; Function Adc_Ipw_UpdateQueue (Adc_Ipw_UpdateQueue, funcdef_no=3, decl_uid=6433, cgraph_uid=4, symbol_order=3)
+
+Adc_Ipw_UpdateQueue (Adc_HwUnitType Unit, uint32 CoreId)
+{
+  int _1;
+  short unsigned int _2;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_RemoveFromQueue (Unit_5(D), 0);
+  # DEBUG BEGIN_STMT
+  _1 = (int) Unit_5(D);
+  _2 ={v} Adc_axUnitStatus[_1].SwNormalQueueIndex;
+  if (_2 != 0)
+    goto <bb 3>; [33.00%]
+  else
+    goto <bb 4>; [67.00%]
+
+  <bb 3> [local count: 354334800]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_StartNormalConversion (Unit_5(D), CoreId_7(D));
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+
+;; Function Adc_Ipw_Adc0EndNormalChainNotification (Adc_Ipw_Adc0EndNormalChainNotification, funcdef_no=8, decl_uid=6258, cgraph_uid=9, symbol_order=8)
+
+
+Symbols to be put in SSA form
+{ D.6604 D.6710 D.6728 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 55
+Number of blocks to update: 54 ( 98%)
+
+
+Merging blocks 2 and 4
+Merging blocks 7 and 10
+Merging blocks 8 and 3
+Removing basic block 9
+Removing basic block 18
+Merging blocks 32 and 20
+Removing basic block 33
+Removing basic block 34
+Merging blocks 35 and 51
+Merging blocks 45 and 46
+Merging blocks 54 and 50
+Merging blocks 2 and 5
+Merging blocks 7 and 11
+Merging blocks 7 and 21
+Merging blocks 35 and 52
+;; 2 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39
+;;
+;; Loop 1
+;;  header 14, latch 13
+;;  depth 1, outer 0
+;;  nodes: 14 13 10 12 8 7 5 6 9
+;; 2 succs { 39 3 }
+;; 3 succs { 4 39 }
+;; 4 succs { 14 }
+;; 5 succs { 6 7 }
+;; 6 succs { 7 }
+;; 7 succs { 8 15 }
+;; 8 succs { 9 12 }
+;; 9 succs { 10 11 }
+;; 10 succs { 13 }
+;; 11 succs { 15 }
+;; 12 succs { 13 }
+;; 13 succs { 14 }
+;; 14 succs { 5 15 }
+;; 15 succs { 16 19 }
+;; 16 succs { 17 18 }
+;; 17 succs { 18 }
+;; 18 succs { 19 }
+;; 19 succs { 20 21 }
+;; 20 succs { 21 }
+;; 21 succs { 22 38 }
+;; 22 succs { 23 24 }
+;; 23 succs { 24 }
+;; 24 succs { 25 26 }
+;; 25 succs { 26 }
+;; 26 succs { 27 33 }
+;; 27 succs { 28 32 }
+;; 28 succs { 29 32 }
+;; 29 succs { 30 37 }
+;; 30 succs { 31 37 }
+;; 31 succs { 37 }
+;; 32 succs { 33 }
+;; 33 succs { 34 35 }
+;; 34 succs { 35 }
+;; 35 succs { 36 37 }
+;; 36 succs { 37 }
+;; 37 succs { 38 }
+;; 38 succs { 39 }
+;; 39 succs { 1 }
+cyclic probability of bb 14 is 0.916929; turning freq 0.217800 to 2.621869
+Adc_Ipw_Adc0EndNormalChainNotification ()
+{
+  const Adc_GroupType Group;
+  Adc_StreamNumSampleType NumsCurrentSample;
+  Adc_StreamNumSampleType D.6728;
+  boolean CallNotification;
+  Adc_StreamNumSampleType CurrentSampleCount;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Adc_GroupType GroupIndex;
+  Adc_GroupType GroupIndex;
+  Adc_ChannelIndexType Ch;
+  Adc_ChannelType ChIndex;
+  Adc_ValueGroupType * Result;
+  Std_ReturnType ReturnValue;
+  Adc_HwUnitType PhysicalHwUnitId;
+  const Adc_GroupDefType * Channel;
+  const struct Adc_Sar_Ip_ConfigType * AdcPtr;
+  const struct Adc_GroupConfigurationType * GroupPtr;
+  struct Adc_Sar_Ip_ChanResultType AdcResult;
+  Adc_TriggerSourceType GrTriggerSrc;
+  boolean Flag;
+  Adc_ChannelIndexType ChannelCount;
+  Std_ReturnType D.6710;
+  Adc_HwUnitType PhysicalHwUnitId;
+  Std_ReturnType CheckingStatus;
+  Adc_StreamNumSampleType GroupSamples;
+  Adc_GroupType Group;
+  Adc_GroupType GroupIndex;
+  Adc_QueueIndexType SwNormalQueueIndex;
+  Adc_HwUnitType LogicalAdcUnit;
+  volatile uint32 CoreId;
+  long unsigned int _3;
+  long unsigned int CoreId.0_4;
+  const struct Adc_ConfigType * _5;
+  const struct Adc_Ipw_Config * _6;
+  int _7;
+  int _9;
+  long unsigned int CoreId.1_11;
+  const struct Adc_ConfigType * _12;
+  const struct Adc_Ipw_Config * _13;
+  int _14;
+  const uint16 * _17;
+  unsigned int _18;
+  unsigned int _19;
+  const uint16 * _20;
+  const struct Adc_GroupConfigurationType * _22;
+  unsigned int _23;
+  unsigned int _24;
+  const struct Adc_GroupConfigurationType * _25;
+  const struct Adc_ConfigType * _28;
+  const struct Adc_GroupConfigurationType * _29;
+  const struct Adc_GroupConfigurationType * _30;
+  <unnamed type> _31;
+  long unsigned int _32;
+  long unsigned int _33;
+  int _34;
+  short unsigned int _35;
+  short unsigned int _36;
+  const struct Adc_ConfigType * _37;
+  const uint16 * _38;
+  unsigned int _39;
+  unsigned int _40;
+  const uint16 * _41;
+  const struct Adc_Ipw_Config * _43;
+  int _44;
+  const struct Adc_GroupConfigurationType * _47;
+  unsigned int _48;
+  unsigned int _49;
+  int _54;
+  Adc_ValueGroupType * _55;
+  short unsigned int _56;
+  unsigned int _57;
+  unsigned int _58;
+  unsigned int _61;
+  unsigned int _62;
+  const Adc_GroupDefType * _63;
+  long unsigned int _65;
+  const struct Adc_Sar_Ip_ChanConfigType * _66;
+  unsigned int _67;
+  unsigned int _68;
+  const struct Adc_Sar_Ip_ChanConfigType * _69;
+  unsigned char _70;
+  long unsigned int _71;
+  <unnamed type> _72;
+  _Bool _73;
+  _Bool _74;
+  short unsigned int _75;
+  short unsigned int _77;
+  int _78;
+  int _79;
+  int _80;
+  unsigned int _81;
+  unsigned int _82;
+  Adc_ValueGroupType * _83;
+  short unsigned int _84;
+  int _85;
+  int _86;
+  int _87;
+  unsigned int _88;
+  unsigned int _89;
+  Adc_ValueGroupType * _90;
+  const struct Adc_ConfigType * _93;
+  const uint16 * _94;
+  unsigned int _95;
+  unsigned int _96;
+  const uint16 * _97;
+  const struct Adc_Ipw_Config * _99;
+  int _100;
+  const struct Adc_GroupConfigurationType * _102;
+  unsigned int _103;
+  unsigned int _104;
+  int _107;
+  <unnamed type> _108;
+  <unnamed type> _109;
+  <unnamed type> _110;
+  long unsigned int _111;
+  <unnamed type> _112;
+  void (*<T534>) (void) _114;
+  <unnamed type> _116;
+  long unsigned int _117;
+  long unsigned int _118;
+  void (*<T534>) (void) _119;
+  <unnamed type> _121;
+  int _122;
+  short unsigned int _123;
+  short unsigned int _124;
+  int _125;
+
+  <bb 2> [local count: 409532980]:
+  # DEBUG BEGIN_STMT
+  # DEBUG PhysicalAdcUnit => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG D#9 => 0
+  # DEBUG INLINE_ENTRY Adc_Ipw_EndNormalChainNotification
+  # DEBUG PhysicalAdcUnit => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _3 = Adc_GetCoreID ();
+  CoreId ={v} _3;
+  # DEBUG BEGIN_STMT
+  CoreId.0_4 ={v} CoreId;
+  _5 = Adc_apxCfgPtr[CoreId.0_4];
+  _6 = _5->AdcIpwConfigPtr;
+  _7 = 0;
+  LogicalAdcUnit_8 = _6->Mapping.HwLogicalId[_7];
+  # DEBUG LogicalAdcUnit => LogicalAdcUnit_8
+  # DEBUG BEGIN_STMT
+  if (LogicalAdcUnit_8 == 255)
+    goto <bb 39>; [34.00%]
+  else
+    goto <bb 3>; [66.00%]
+
+  <bb 3> [local count: 270291765]:
+  # DEBUG BEGIN_STMT
+  _9 = (int) LogicalAdcUnit_8;
+  SwNormalQueueIndex_10 ={v} Adc_axUnitStatus[_9].SwNormalQueueIndex;
+  # DEBUG SwNormalQueueIndex => SwNormalQueueIndex_10
+  # DEBUG BEGIN_STMT
+  if (SwNormalQueueIndex_10 != 0)
+    goto <bb 4>; [33.00%]
+  else
+    goto <bb 39>; [67.00%]
+
+  <bb 4> [local count: 89196282]:
+  # DEBUG BEGIN_STMT
+  CoreId.1_11 ={v} CoreId;
+  # DEBUG D#10 => 0
+  # DEBUG Unit => LogicalAdcUnit_8
+  # DEBUG CoreId => CoreId.1_11
+  # DEBUG INLINE_ENTRY Adc_Ipw_EndSoftwareConv
+  # DEBUG InjectedFlag => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupIndex => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG Group => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG CheckingStatus => 0
+  # DEBUG BEGIN_STMT
+  _12 = Adc_apxCfgPtr[CoreId.1_11];
+  _13 = _12->AdcIpwConfigPtr;
+  _14 = (int) LogicalAdcUnit_8;
+  PhysicalHwUnitId_15 = _13->AdcPhysicalIdArr[_14];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_15
+  # DEBUG BEGIN_STMT
+  Group_16 ={v} Adc_axUnitStatus[_14].SwNormalQueue[0];
+  # DEBUG Group => Group_16
+  # DEBUG BEGIN_STMT
+  _17 = _12->GroupIdToIndexMapPtr;
+  _18 = (unsigned int) Group_16;
+  _19 = _18 * 2;
+  _20 = _17 + _19;
+  GroupIndex_21 = *_20;
+  # DEBUG GroupIndex => GroupIndex_21
+  # DEBUG BEGIN_STMT
+  _22 = _12->GroupsPtr;
+  _23 = (unsigned int) GroupIndex_21;
+  _24 = _23 * 68;
+  _25 = _22 + _24;
+  GroupSamples_26 = _25->NumSamples;
+  # DEBUG GroupSamples => GroupSamples_26
+  # DEBUG BEGIN_STMT
+  # DEBUG Unit => LogicalAdcUnit_8
+  # DEBUG Group => Group_16
+  # DEBUG GroupSamples => GroupSamples_26
+  # DEBUG CoreId => CoreId.1_11
+  # DEBUG INLINE_ENTRY Adc_Ipw_RecordResult
+  # DEBUG BEGIN_STMT
+  _37 = Adc_apxCfgPtr[CoreId.1_11];
+  _38 = _37->GroupIdToIndexMapPtr;
+  _39 = (unsigned int) Group_16;
+  _40 = _39 * 2;
+  _41 = _38 + _40;
+  GroupIndex_42 = *_41;
+  # DEBUG GroupIndex => GroupIndex_42
+  # DEBUG BEGIN_STMT
+  # DEBUG Ch => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG ChIndex => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG Result => 0B
+  # DEBUG BEGIN_STMT
+  # DEBUG ReturnValue => 0
+  # DEBUG BEGIN_STMT
+  _43 = _37->AdcIpwConfigPtr;
+  _44 = (int) LogicalAdcUnit_8;
+  PhysicalHwUnitId_45 = _43->AdcPhysicalIdArr[_44];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_45
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  AdcPtr_46 = _43->AdcConfigPtrArr[_44];
+  # DEBUG AdcPtr => AdcPtr_46
+  # DEBUG BEGIN_STMT
+  _47 = _37->GroupsPtr;
+  _48 = (unsigned int) GroupIndex_42;
+  _49 = _48 * 68;
+  GroupPtr_50 = _47 + _49;
+  # DEBUG GroupPtr => GroupPtr_50
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  GrTriggerSrc_51 = GroupPtr_50->TriggerSource;
+  # DEBUG GrTriggerSrc => GrTriggerSrc_51
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  ChannelCount_52 = GroupPtr_50->AssignedChannelCount;
+  # DEBUG ChannelCount => ChannelCount_52
+  # DEBUG BEGIN_STMT
+  Channel_53 = GroupPtr_50->AssignmentPtr;
+  # DEBUG Channel => Channel_53
+  # DEBUG BEGIN_STMT
+  _54 = (int) Group_16;
+  _55 = Adc_axGroupStatus[_54].ResultsBufferPtr;
+  _56 ={v} Adc_axGroupStatus[_54].ResultIndex;
+  _57 = (unsigned int) _56;
+  _58 = _57 * 2;
+  Result_59 = _55 + _58;
+  # DEBUG Result => Result_59
+  # DEBUG BEGIN_STMT
+  # DEBUG Ch => 0
+  goto <bb 14>; [100.00%]
+
+  <bb 5> [local count: 1034442873]:
+  # DEBUG BEGIN_STMT
+  _61 = (unsigned int) Ch_60;
+  _62 = _61 * 2;
+  _63 = Channel_53 + _62;
+  ChIndex_64 = *_63;
+  # DEBUG ChIndex => ChIndex_64
+  # DEBUG BEGIN_STMT
+  if (GrTriggerSrc_51 == 0)
+    goto <bb 6>; [33.00%]
+  else
+    goto <bb 7>; [67.00%]
+
+  <bb 6> [local count: 341366146]:
+  # DEBUG BEGIN_STMT
+  _65 = (long unsigned int) PhysicalHwUnitId_45;
+  _66 = AdcPtr_46->ChannelConfigsPtr;
+  _67 = (unsigned int) ChIndex_64;
+  _68 = _67 * 3;
+  _69 = _66 + _68;
+  _70 = _69->ChanIndex;
+  _71 = (long unsigned int) _70;
+  _72 = GroupPtr_50->Type;
+  Adc_Sar_Ip_GetConvResult (_65, _71, _72, &AdcResult);
+
+  <bb 7> [local count: 1034442873]:
+  # DEBUG BEGIN_STMT
+  _73 = AdcResult.ValidFlag;
+  if (_73 != 0)
+    goto <bb 8>; [96.34%]
+  else
+    goto <bb 15>; [3.66%]
+
+  <bb 8> [local count: 996582263]:
+  # DEBUG BEGIN_STMT
+  _74 = GroupPtr_50->AdcGroupLimitcheck;
+  if (_74 != 0)
+    goto <bb 9>; [33.00%]
+  else
+    goto <bb 12>; [67.00%]
+
+  <bb 9> [local count: 328872145]:
+  # DEBUG BEGIN_STMT
+  _75 = AdcResult.ConvData;
+  Flag_76 = Adc_Ipw_CheckConversionValuesInRange (_75, LogicalAdcUnit_8, ChIndex_64, CoreId.1_11);
+  # DEBUG Flag => Flag_76
+  # DEBUG BEGIN_STMT
+  if (Flag_76 != 0)
+    goto <bb 10>; [96.34%]
+  else
+    goto <bb 11>; [3.66%]
+
+  <bb 10> [local count: 316835424]:
+  # DEBUG BEGIN_STMT
+  _77 = AdcResult.ConvData;
+  # DEBUG GroupPtr => GroupPtr_50
+  # DEBUG Result => Result_59
+  # DEBUG GroupSamples => GroupSamples_26
+  # DEBUG Index => Ch_60
+  # DEBUG ConvResult => _77
+  # DEBUG INLINE_ENTRY Adc_Ipw_ReadData
+  # DEBUG BEGIN_STMT
+  _78 = (int) Ch_60;
+  _79 = (int) GroupSamples_26;
+  _80 = _78 * _79;
+  _81 = (unsigned int) _80;
+  _82 = _81 * 2;
+  _83 = Result_59 + _82;
+  *_83 = _77;
+  # DEBUG BEGIN_STMT
+  goto <bb 13>; [100.00%]
+
+  <bb 11> [local count: 12036721]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_54].AlreadyConverted ={v} 1;
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_54].LimitCheckFailed ={v} 1;
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => 1
+  # DEBUG BEGIN_STMT
+  goto <bb 15>; [100.00%]
+
+  <bb 12> [local count: 667710118]:
+  # DEBUG BEGIN_STMT
+  _84 = AdcResult.ConvData;
+  # DEBUG GroupPtr => GroupPtr_50
+  # DEBUG Result => Result_59
+  # DEBUG GroupSamples => GroupSamples_26
+  # DEBUG Index => Ch_60
+  # DEBUG ConvResult => _84
+  # DEBUG INLINE_ENTRY Adc_Ipw_ReadData
+  # DEBUG BEGIN_STMT
+  _85 = (int) Ch_60;
+  _86 = (int) GroupSamples_26;
+  _87 = _85 * _86;
+  _88 = (unsigned int) _87;
+  _89 = _88 * 2;
+  _90 = Result_59 + _89;
+  *_90 = _84;
+  # DEBUG BEGIN_STMT
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_54].LimitCheckFailed ={v} 0;
+
+  <bb 13> [local count: 984545543]:
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  Ch_91 = Ch_60 + 1;
+  # DEBUG Ch => Ch_91
+
+  <bb 14> [local count: 1073741824]:
+  # Ch_60 = PHI <0(4), Ch_91(13)>
+  # DEBUG ReturnValue => 0
+  # DEBUG Ch => Ch_60
+  # DEBUG BEGIN_STMT
+  if (ChannelCount_52 > Ch_60)
+    goto <bb 5>; [96.34%]
+  else
+    goto <bb 15>; [3.66%]
+
+  <bb 15> [local count: 89196283]:
+  # ReturnValue_92 = PHI <1(7), 1(11), 0(14)>
+  # DEBUG GroupPtr => NULL
+  # DEBUG Result => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG Index => NULL
+  # DEBUG ConvResult => NULL
+  # DEBUG ReturnValue => ReturnValue_92
+  # DEBUG BEGIN_STMT
+  AdcResult ={v} {CLOBBER};
+  _151 = ReturnValue_92;
+  # DEBUG Unit => NULL
+  # DEBUG Group => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG CoreId => NULL
+  # DEBUG ChannelCount => NULL
+  # DEBUG Flag => NULL
+  # DEBUG GrTriggerSrc => NULL
+  # DEBUG GroupPtr => NULL
+  # DEBUG AdcPtr => NULL
+  # DEBUG Channel => NULL
+  # DEBUG PhysicalHwUnitId => NULL
+  # DEBUG ReturnValue => NULL
+  # DEBUG Result => NULL
+  # DEBUG ChIndex => NULL
+  # DEBUG Ch => NULL
+  # DEBUG GroupIndex => NULL
+  CheckingStatus_27 = _151;
+  # DEBUG CheckingStatus => CheckingStatus_27
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_27 == 1)
+    goto <bb 16>; [34.00%]
+  else
+    goto <bb 19>; [66.00%]
+
+  <bb 16> [local count: 30326737]:
+  # DEBUG BEGIN_STMT
+  _28 = Adc_apxCfgPtr[CoreId.1_11];
+  _29 = _28->GroupsPtr;
+  _30 = _29 + _24;
+  _31 = _30->Mode;
+  if (_31 == 0)
+    goto <bb 17>; [33.00%]
+  else
+    goto <bb 18>; [67.00%]
+
+  <bb 17> [local count: 10007823]:
+  # DEBUG BEGIN_STMT
+  _32 = (long unsigned int) PhysicalHwUnitId_15;
+  Adc_Sar_Ip_DisableNotifications (_32, 1);
+
+  <bb 18> [local count: 30326737]:
+  # DEBUG BEGIN_STMT
+  _33 = (long unsigned int) PhysicalHwUnitId_15;
+  Adc_Sar_Ip_ClearStatusFlags (_33, 1);
+
+  <bb 19> [local count: 89196283]:
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_27 == 0)
+    goto <bb 20>; [50.00%]
+  else
+    goto <bb 21>; [50.00%]
+
+  <bb 20> [local count: 44598142]:
+  # DEBUG BEGIN_STMT
+  _34 = (int) Group_16;
+  _35 ={v} Adc_axGroupStatus[_34].ResultIndex;
+  _36 = _35 + 1;
+  Adc_axGroupStatus[_34].ResultIndex ={v} _36;
+
+  <bb 21> [local count: 89196283]:
+  # DEBUG BEGIN_STMT
+  if (CheckingStatus_27 == 0)
+    goto <bb 22>; [33.00%]
+  else
+    goto <bb 38>; [67.00%]
+
+  <bb 22> [local count: 29434773]:
+  # DEBUG BEGIN_STMT
+  # DEBUG D#11 => 0
+  # DEBUG Unit => LogicalAdcUnit_8
+  # DEBUG Group => Group_16
+  # DEBUG GroupSamples => GroupSamples_26
+  # DEBUG CoreId => CoreId.1_11
+  # DEBUG INLINE_ENTRY Adc_Ipw_UpdateGroupState
+  # DEBUG InjectedFlag => 0
+  # DEBUG BEGIN_STMT
+  _93 = Adc_apxCfgPtr[CoreId.1_11];
+  _94 = _93->GroupIdToIndexMapPtr;
+  _95 = (unsigned int) Group_16;
+  _96 = _95 * 2;
+  _97 = _94 + _96;
+  GroupIndex_98 = *_97;
+  # DEBUG GroupIndex => GroupIndex_98
+  # DEBUG BEGIN_STMT
+  _99 = _93->AdcIpwConfigPtr;
+  _100 = (int) LogicalAdcUnit_8;
+  PhysicalHwUnitId_101 = _99->AdcPhysicalIdArr[_100];
+  # DEBUG PhysicalHwUnitId => PhysicalHwUnitId_101
+  # DEBUG BEGIN_STMT
+  _102 = _93->GroupsPtr;
+  _103 = (unsigned int) GroupIndex_98;
+  _104 = _103 * 68;
+  GroupPtr_105 = _102 + _104;
+  # DEBUG GroupPtr => GroupPtr_105
+  # DEBUG BEGIN_STMT
+  # DEBUG CurrentSampleCount => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG AdcIpwConfigPtr => _99
+  # DEBUG BEGIN_STMT
+  # DEBUG CallNotification => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG StreamBuffLinear => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG D#1 => _99
+  # DEBUG D#12 => 0
+  # DEBUG GroupPtr => GroupPtr_105
+  # DEBUG INLINE_ENTRY Adc_Ipw_GetNumsCurrentSample
+  # DEBUG D#2 => D#1
+  # DEBUG AdcIpwConfigPtr => D#2
+  # DEBUG RuntimeChanUpdated => 0
+  # DEBUG BEGIN_STMT
+  # DEBUG NumsCurrentSample => 0
+  # DEBUG BEGIN_STMT
+  Group_120 = GroupPtr_105->GroupId;
+  # DEBUG Group => Group_120
+  # DEBUG BEGIN_STMT
+  _121 = GroupPtr_105->TriggerSource;
+  if (_121 != 0)
+    goto <bb 23>; [50.00%]
+  else
+    goto <bb 24>; [50.00%]
+
+  <bb 23> [local count: 14717387]:
+  # DEBUG BEGIN_STMT
+  _122 = (int) Group_120;
+  _123 ={v} Adc_axGroupStatus[_122].ResultIndex;
+  _124 = _123 + 1;
+  Adc_axGroupStatus[_122].ResultIndex ={v} _124;
+
+  <bb 24> [local count: 29434773]:
+  # DEBUG BEGIN_STMT
+  _125 = (int) Group_120;
+  NumsCurrentSample_126 ={v} Adc_axGroupStatus[_125].ResultIndex;
+  # DEBUG NumsCurrentSample => NumsCurrentSample_126
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _156 = NumsCurrentSample_126;
+  # DEBUG GroupPtr => NULL
+  # DEBUG NumsCurrentSample => NULL
+  # DEBUG Group => NULL
+  # DEBUG RuntimeChanUpdated => NULL
+  # DEBUG AdcIpwConfigPtr => NULL
+  CurrentSampleCount_106 = _156;
+  # DEBUG CurrentSampleCount => CurrentSampleCount_106
+  # DEBUG BEGIN_STMT
+  _107 = (int) Group_16;
+  Adc_axGroupStatus[_107].AlreadyConverted ={v} 1;
+  # DEBUG BEGIN_STMT
+  _108 ={v} Adc_axGroupStatus[_107].Conversion;
+  if (_108 == 1)
+    goto <bb 25>; [34.00%]
+  else
+    goto <bb 26>; [66.00%]
+
+  <bb 25> [local count: 10007823]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_107].Conversion ={v} 2;
+
+  <bb 26> [local count: 29434773]:
+  # DEBUG BEGIN_STMT
+  if (GroupSamples_26 <= CurrentSampleCount_106)
+    goto <bb 27>; [50.00%]
+  else
+    goto <bb 33>; [50.00%]
+
+  <bb 27> [local count: 14717387]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_107].Conversion ={v} 3;
+  # DEBUG BEGIN_STMT
+  _109 = GroupPtr_105->BufferMode;
+  if (_109 == 0)
+    goto <bb 28>; [50.00%]
+  else
+    goto <bb 32>; [50.00%]
+
+  <bb 28> [local count: 7358693]:
+  _110 = GroupPtr_105->AccessMode;
+  if (_110 == 1)
+    goto <bb 29>; [20.24%]
+  else
+    goto <bb 32>; [79.76%]
+
+  <bb 29> [local count: 1489400]:
+  # DEBUG BEGIN_STMT
+  # DEBUG StreamBuffLinear => 1
+  # DEBUG BEGIN_STMT
+  _111 = (long unsigned int) PhysicalHwUnitId_101;
+  _112 = Adc_Sar_Ip_AbortChain (_111, 1, 0);
+  if (_112 == 0)
+    goto <bb 30>; [33.00%]
+  else
+    goto <bb 37>; [67.00%]
+
+  <bb 30> [local count: 491502]:
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_ClearValidBit (LogicalAdcUnit_8, Group_16, CoreId.1_11);
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_DisableNotifications (_111, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Sar_Ip_ClearStatusFlags (_111, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (LogicalAdcUnit_8, CoreId.1_11);
+  # DEBUG BEGIN_STMT
+  CallNotification_113 = Adc_Ipw_CheckNotification (Group_16, CoreId.1_11);
+  # DEBUG CallNotification => CallNotification_113
+  # DEBUG BEGIN_STMT
+  if (CallNotification_113 != 0)
+    goto <bb 31>; [50.00%]
+  else
+    goto <bb 37>; [50.00%]
+
+  <bb 31> [local count: 245751]:
+  # DEBUG BEGIN_STMT
+  _114 = GroupPtr_105->Notification;
+  _114 ();
+  # DEBUG StreamBuffLinear => 1
+  # DEBUG BEGIN_STMT
+  goto <bb 37>; [100.00%]
+
+  <bb 32> [local count: 13227987]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_107].ResultIndex ={v} 0;
+  # DEBUG StreamBuffLinear => 0
+  # DEBUG BEGIN_STMT
+
+  <bb 33> [local count: 27945374]:
+  # DEBUG StreamBuffLinear => NULL
+  # DEBUG BEGIN_STMT
+  CallNotification_115 = Adc_Ipw_CheckNotification (Group_16, CoreId.1_11);
+  # DEBUG CallNotification => CallNotification_115
+  # DEBUG BEGIN_STMT
+  _116 = GroupPtr_105->Mode;
+  if (_116 == 0)
+    goto <bb 34>; [50.00%]
+  else
+    goto <bb 35>; [50.00%]
+
+  <bb 34> [local count: 13972687]:
+  # DEBUG BEGIN_STMT
+  Adc_axGroupStatus[_107].Conversion ={v} 3;
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _117 = (long unsigned int) PhysicalHwUnitId_101;
+  Adc_Sar_Ip_DisableNotifications (_117, 1);
+  # DEBUG BEGIN_STMT
+  Adc_Ipw_UpdateQueue (LogicalAdcUnit_8, CoreId.1_11);
+
+  <bb 35> [local count: 27945374]:
+  # DEBUG BEGIN_STMT
+  _118 = (long unsigned int) PhysicalHwUnitId_101;
+  Adc_Sar_Ip_ClearStatusFlags (_118, 1);
+  # DEBUG BEGIN_STMT
+  if (CallNotification_115 != 0)
+    goto <bb 36>; [50.00%]
+  else
+    goto <bb 37>; [50.00%]
+
+  <bb 36> [local count: 13972687]:
+  # DEBUG BEGIN_STMT
+  _119 = GroupPtr_105->Notification;
+  _119 ();
+
+  <bb 37> [local count: 29434773]:
+  # DEBUG StreamBuffLinear => NULL
+
+  <bb 38> [local count: 89196283]:
+  # DEBUG Unit => NULL
+  # DEBUG Group => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG CoreId => NULL
+  # DEBUG GroupIndex => NULL
+  # DEBUG PhysicalHwUnitId => NULL
+  # DEBUG GroupPtr => NULL
+  # DEBUG CurrentSampleCount => NULL
+  # DEBUG CallNotification => NULL
+  # DEBUG InjectedFlag => NULL
+
+  <bb 39> [local count: 409532981]:
+  # DEBUG Unit => NULL
+  # DEBUG CoreId => NULL
+  # DEBUG GroupIndex => NULL
+  # DEBUG Group => NULL
+  # DEBUG GroupSamples => NULL
+  # DEBUG CheckingStatus => NULL
+  # DEBUG PhysicalHwUnitId => NULL
+  # DEBUG InjectedFlag => NULL
+  # DEBUG CoreId => NULL
+  # DEBUG LogicalAdcUnit => NULL
+  # DEBUG SwNormalQueueIndex => NULL
+  # DEBUG PhysicalAdcUnit => NULL
+  return;
+
+}
+
+

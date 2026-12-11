@@ -1,0 +1,730 @@
+Trivially needed symbols: Platform_Ipw_InitNonCore/14 Platform_Ipw_Init/13
+
+
+Initial Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @01981040
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 IntCtrl_Ip_SetTargetCores/19 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @06eb62a0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl/12 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06eaee00
+  Type: function definition analyzed
+  Visibility:
+  Aux: @06eb62a0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Platform_Ipw_Init/13 
+  Calls: IntCtrl_Ip_DisableIrq/18 IntCtrl_Ip_EnableIrq/17 IntCtrl_Ip_SetPriority/16 IntCtrl_Ip_ClearPending/15 
+Platform_Ipw_InstallIrqHandler/11 (Platform_Ipw_InstallIrqHandler) @06eae8c0
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_GetIrqPriority/10 (Platform_Ipw_GetIrqPriority) @06eae620
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_SetIrqPriority/9 (Platform_Ipw_SetIrqPriority) @06eae380
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_SetIrq/8 (Platform_Ipw_SetIrq) @06eae0e0
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_GetStatus/7 (Intm_Ip_GetStatus) @0732a8c0
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_ResetTimer/6 (Intm_Ip_ResetTimer) @0732a620
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_SetLatency/5 (Intm_Ip_SetLatency) @0732a380
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_SelectMonitoredIrq/4 (Intm_Ip_SelectMonitoredIrq) @0732a0e0
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_AckIrq/3 (Intm_Ip_AckIrq) @07327e00
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_DisableMonitor/2 (Intm_Ip_DisableMonitor) @07327b60
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Intm_Ip_EnableMonitor/1 (Intm_Ip_EnableMonitor) @073278c0
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+DevAssert/0 (DevAssert) @07322620
+  Type: function definition
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+
+Removing unused symbols: Platform_Ipw_InstallIrqHandler/11 Platform_Ipw_GetIrqPriority/10 Platform_Ipw_SetIrqPriority/9 Platform_Ipw_SetIrq/8 Intm_Ip_GetStatus/7 Intm_Ip_ResetTimer/6 Intm_Ip_SetLatency/5 Intm_Ip_SelectMonitoredIrq/4 Intm_Ip_AckIrq/3 Intm_Ip_DisableMonitor/2 Intm_Ip_EnableMonitor/1 DevAssert/0
+
+Reclaimed Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 IntCtrl_Ip_SetTargetCores/19 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl/12 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06eaee00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Platform_Ipw_Init/13 
+  Calls: IntCtrl_Ip_DisableIrq/18 IntCtrl_Ip_EnableIrq/17 IntCtrl_Ip_SetPriority/16 IntCtrl_Ip_ClearPending/15 
+
+
+Initial Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 IntCtrl_Ip_SetTargetCores/19 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl/12 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06eaee00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Platform_Ipw_Init/13 
+  Calls: IntCtrl_Ip_DisableIrq/18 IntCtrl_Ip_EnableIrq/17 IntCtrl_Ip_SetPriority/16 IntCtrl_Ip_ClearPending/15 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl/12 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 IntCtrl_Ip_SetTargetCores/19 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl/12 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06eaee00
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Platform_Ipw_Init/13 
+  Calls: IntCtrl_Ip_DisableIrq/18 IntCtrl_Ip_EnableIrq/17 IntCtrl_Ip_SetPriority/16 IntCtrl_Ip_ClearPending/15 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Platform_Ipw_InitIntCtrl.isra.0/21 (Platform_Ipw_InitIntCtrl.isra) @074320e0
+  Type: function definition analyzed
+  Visibility:
+  References: 
+  Referring: 
+  Function Platform_Ipw_InitIntCtrl.isra/21 is inline copy in Platform_Ipw_Init/13
+  Clone of Platform_Ipw_InitIntCtrl/12
+  Availability: local
+  Function flags: count:574129753 (estimated locally) local optimize_size
+  Called by: Platform_Ipw_Init/13 (inlined) (574129753 (estimated locally),0.53 per call) 
+  Calls: IntCtrl_Ip_ClearPending/15 (4645231671 (estimated locally),4.33 per call) IntCtrl_Ip_SetPriority/16 (4645231671 (estimated locally),4.33 per call) IntCtrl_Ip_EnableIrq/17 (2322615833 (estimated locally),2.16 per call) IntCtrl_Ip_DisableIrq/18 (2322615833 (estimated locally),2.16 per call) 
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 (955630226 (estimated locally),5.66 per call) 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitNonCore/14 (955630226 (estimated locally),5.66 per call) 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (2322615833 (estimated locally),2.16 per call) 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (2322615833 (estimated locally),2.16 per call) 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (4645231671 (estimated locally),4.33 per call) 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Platform_Ipw_InitIntCtrl.isra.0/21 (4645231671 (estimated locally),4.33 per call) 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:168730857 (estimated locally) body optimize_size
+  Called by: 
+  Calls: IntCtrl_Ip_InstallHandler/20 (955630226 (estimated locally),5.66 per call) IntCtrl_Ip_SetTargetCores/19 (955630226 (estimated locally),5.66 per call) 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Platform_Ipw_InitIntCtrl.isra.0/21 (inlined) (574129753 (estimated locally),0.53 per call) 
+Platform_Ipw_InitIntCtrl/12 (Platform_Ipw_InitIntCtrl) @06eaee00
+  Type: function
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: prevailing_def_ironly
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: 
+Materializing clones
+cloning Platform_Ipw_InitIntCtrl/12 to Platform_Ipw_InitIntCtrl.isra/21
+    m_always_copy_start: 1
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+     Will SKIP return.
+Platform_Ipw_InitIntCtrl (const struct IntCtrl_Ip_CtrlConfigType * pIntCtrlCtrlConfig)
+{
+  uint32 irqIdx;
+
+  <bb 2> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG irqIdx => 0
+  goto <bb 7>; [100.00%]
+
+  <bb 3> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  _1 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _2 = irqIdx_15 * 8;
+  _3 = _1 + _2;
+  _4 = _3->eIrqNumber;
+  IntCtrl_Ip_ClearPending (_4);
+  # DEBUG BEGIN_STMT
+  _5 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _6 = _5 + _2;
+  _7 = _6->eIrqNumber;
+  _8 = _6->u8IrqPriority;
+  IntCtrl_Ip_SetPriority (_7, _8);
+  # DEBUG BEGIN_STMT
+  _9 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _10 = _9 + _2;
+  _11 = _10->bIrqEnabled;
+  if (_11 != 0)
+    goto <bb 4>; [50.00%]
+  else
+    goto <bb 5>; [50.00%]
+
+  <bb 4> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _12 = _10->eIrqNumber;
+  IntCtrl_Ip_EnableIrq (_12);
+  goto <bb 6>; [100.00%]
+
+  <bb 5> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _13 = _10->eIrqNumber;
+  IntCtrl_Ip_DisableIrq (_13);
+
+  <bb 6> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  irqIdx_24 = irqIdx_15 + 1;
+  # DEBUG irqIdx => irqIdx_24
+
+  <bb 7> [local count: 1073741824]:
+  # irqIdx_15 = PHI <0(2), irqIdx_24(6)>
+  # DEBUG irqIdx => irqIdx_15
+  # DEBUG BEGIN_STMT
+  _14 = pIntCtrlCtrlConfig_19(D)->u32ConfigIrqCount;
+  if (_14 > irqIdx_15)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 8>; [11.00%]
+
+  <bb 8> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  return 0;
+
+}
+
+
+Platform_Ipw_InitIntCtrl.isra (const struct IntCtrl_Ip_CtrlConfigType * pIntCtrlCtrlConfig)
+{
+  Std_ReturnType D.9236;
+  uint32 irqIdx;
+
+  <bb 9> [local count: 118111600]:
+
+  <bb 2> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG irqIdx => 0
+  goto <bb 7>; [100.00%]
+
+  <bb 3> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  _2 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _4 = irqIdx_3 * 8;
+  _5 = _2 + _4;
+  _6 = _5->eIrqNumber;
+  IntCtrl_Ip_ClearPending (_6);
+  # DEBUG BEGIN_STMT
+  _7 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _8 = _7 + _4;
+  _9 = _8->eIrqNumber;
+  _10 = _8->u8IrqPriority;
+  IntCtrl_Ip_SetPriority (_9, _10);
+  # DEBUG BEGIN_STMT
+  _11 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _12 = _11 + _4;
+  _13 = _12->bIrqEnabled;
+  if (_13 != 0)
+    goto <bb 4>; [50.00%]
+  else
+    goto <bb 5>; [50.00%]
+
+  <bb 4> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _14 = _12->eIrqNumber;
+  IntCtrl_Ip_EnableIrq (_14);
+  goto <bb 6>; [100.00%]
+
+  <bb 5> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _15 = _12->eIrqNumber;
+  IntCtrl_Ip_DisableIrq (_15);
+
+  <bb 6> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  irqIdx_16 = irqIdx_3 + 1;
+  # DEBUG irqIdx => irqIdx_16
+
+  <bb 7> [local count: 1073741824]:
+  # irqIdx_3 = PHI <0(2), irqIdx_16(6)>
+  # DEBUG irqIdx => irqIdx_3
+  # DEBUG BEGIN_STMT
+  _17 = pIntCtrlCtrlConfig_1(D)->u32ConfigIrqCount;
+  if (irqIdx_3 < _17)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 8>; [11.00%]
+
+  <bb 8> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Materialization Call site updates done.
+
+Reclaiming functions: Platform_Ipw_InitIntCtrl/12
+Reclaiming variables:
+Clearing address taken flags:
+updating call of Platform_Ipw_Init/13 -> Platform_Ipw_InitIntCtrl.isra/21: Platform_Ipw_InitIntCtrl (_1);
+    m_always_copy_start: 1
+    IPA adjusted parameters: 0. IPA_PARAM_OP_COPY , base_index: 0, prev_clone_index: 0
+     Will SKIP return.
+  updated to:Platform_Ipw_InitIntCtrl.isra (_1);
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+IntCtrl_Ip_InstallHandler/20 (IntCtrl_Ip_InstallHandler) @06eb6e00
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+IntCtrl_Ip_SetTargetCores/19 (IntCtrl_Ip_SetTargetCores) @06eb6d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+IntCtrl_Ip_DisableIrq/18 (IntCtrl_Ip_DisableIrq) @06eb6b60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+IntCtrl_Ip_EnableIrq/17 (IntCtrl_Ip_EnableIrq) @06eb6a80
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+IntCtrl_Ip_SetPriority/16 (IntCtrl_Ip_SetPriority) @06eb69a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+IntCtrl_Ip_ClearPending/15 (IntCtrl_Ip_ClearPending) @06eb68c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_InitNonCore/14 (Platform_Ipw_InitNonCore) @06eb62a0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:168730857 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Platform_Ipw_Init/13 (Platform_Ipw_Init) @06eb6000
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 

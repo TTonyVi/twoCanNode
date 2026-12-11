@@ -1,0 +1,51 @@
+Callgraph clone;Adc_CheckCurrentCoreId;13;../RTD/src/Adc.c;2092;30;Adc_CheckCurrentCoreId.part.0;45;../RTD/src/Adc.c;2092;30;part
+Callgraph clone;Adc_ValidateStateNotIdle;10;../RTD/src/Adc.c;1696;30;Adc_ValidateStateNotIdle.part.0;46;../RTD/src/Adc.c;1696;30;part
+Callgraph clone;Adc_ValidateStateNotIdle;10;../RTD/src/Adc.c;1696;30;Adc_ReadGroup;27;../RTD/src/Adc.c;3463;16;inlining to
+Callgraph clone;Adc_StopSwGroupConversion;15;../RTD/src/Adc.c;2321;30;Adc_StopSwGroupConversion.constprop.0;49;../RTD/src/Adc.c;2321;30;constprop
+Callgraph clone;Adc_ValidateStateNotIdle;10;../RTD/src/Adc.c;1696;30;Adc_ValidateStateNotIdle.constprop.0;50;../RTD/src/Adc.c;1696;30;constprop
+Callgraph clone;Adc_ValidateNotBusyNoPrio;5;../RTD/src/Adc.c;1399;30;Adc_ValidateNotBusyNoPrio.constprop.0;51;../RTD/src/Adc.c;1399;30;constprop
+Callgraph clone;Adc_ValidateStateNotIdle.constprop.0;50;../RTD/src/Adc.c;1696;30;Adc_StopGroupConversion;26;../RTD/src/Adc.c;3420;6;inlining to
+Callgraph clone;Adc_ValidateSetupBufferNotBusy;8;../RTD/src/Adc.c;1531;30;Adc_SetupResultBuffer;23;../RTD/src/Adc.c;3263;16;inlining to
+Callgraph clone;Adc_ValidateStateNotIdle.constprop.0;50;../RTD/src/Adc.c;1696;30;Adc_GetStreamLastPointer;31;../RTD/src/Adc.c;3693;25;inlining to
+Callgraph clone;Adc_ValidateNotBusyNoQueue;4;../RTD/src/Adc.c;1251;30;Adc_Calibrate;33;../RTD/src/Adc.c;4441;6;inlining to
+Callgraph clone;Adc_CheckCurrentCoreId.part.0;45;../RTD/src/Adc.c;2092;30;Adc_CheckCurrentCoreId;13;../RTD/src/Adc.c;2092;30;inlining to
+Callgraph clone;Adc_ValidateNotBusyNoQueue;4;../RTD/src/Adc.c;1251;30;Adc_ValidateDeInitNotBusy;7;../RTD/src/Adc.c;1492;30;inlining to
+Callgraph clone;Adc_ValidateNotBusyNoPrio.constprop.0;51;../RTD/src/Adc.c;1399;30;Adc_ValidateStateStartGroupConvNotBusy;9;../RTD/src/Adc.c;1559;30;inlining to
+Callgraph clone;Adc_StopSwGroupConversion.constprop.0;49;../RTD/src/Adc.c;2321;30;Adc_UpdateStatusStopConversion;16;../RTD/src/Adc.c;2401;20;inlining to
+Callgraph clone;Adc_ValidateStateStartGroupConvNotBusy;9;../RTD/src/Adc.c;1559;30;Adc_StartGroupConversion;25;../RTD/src/Adc.c;3375;6;inlining to
+Callgraph clone;Adc_InitUnitStatus;12;../RTD/src/Adc.c;2033;20;Adc_Init;22;../RTD/src/Adc.c;3182;6;inlining to
+Callgraph clone;Adc_UpdateStatusReadGroupInt;20;../RTD/src/Adc.c;2598;20;Adc_UpdateStatusReadGroup;17;../RTD/src/Adc.c;2486;20;inlining to
+Callgraph clone;Adc_ValidateDeInitNotBusy;7;../RTD/src/Adc.c;1492;30;Adc_DeInit;24;../RTD/src/Adc.c;3315;6;inlining to
+Callgraph clone;Adc_InitGroupsStatus;11;../RTD/src/Adc.c;1976;20;Adc_Init;22;../RTD/src/Adc.c;3182;6;inlining to
+Callgraph clone;Adc_UpdateStatusStartConversion;14;../RTD/src/Adc.c;2187;20;Adc_StartGroupConversion;25;../RTD/src/Adc.c;3375;6;inlining to
+Callgraph clone;Adc_UpdateStatusReadGroupNoInt;18;../RTD/src/Adc.c;2501;20;Adc_UpdateStatusReadGroup;17;../RTD/src/Adc.c;2486;20;inlining to
+Callgraph clone;Adc_UpdateStatusStopConversion;16;../RTD/src/Adc.c;2401;20;Adc_StopGroupConversion;26;../RTD/src/Adc.c;3420;6;inlining to
+Callgraph clone;Adc_UpdateStatusAfterGetStream;21;../RTD/src/Adc.c;2713;20;Adc_GetStreamLastPointer;31;../RTD/src/Adc.c;3693;25;inlining to
+Callgraph clone;Adc_UpdateSwQueueIndexNoInt;19;../RTD/src/Adc.c;2543;20;Adc_UpdateStatusReadGroup;17;../RTD/src/Adc.c;2486;20;inlining to
+Callgraph clone;Adc_ValidateStateNotIdle.part.0;46;../RTD/src/Adc.c;1696;30;Adc_ReadGroup;27;../RTD/src/Adc.c;3463;16;inlining to
+Callgraph clone;Adc_UpdateStatusReadGroup;17;../RTD/src/Adc.c;2486;20;Adc_ReadGroup;27;../RTD/src/Adc.c;3463;16;inlining to
+Callgraph clone;Adc_CheckCurrentCoreId;13;../RTD/src/Adc.c;2092;30;Adc_DeInit;24;../RTD/src/Adc.c;3315;6;inlining to
+Callgraph clone;Adc_CheckCurrentCoreId.part.0;45;../RTD/src/Adc.c;2092;30;Adc_DeInit;24;../RTD/src/Adc.c;3315;6;inlining to
+Callgraph clone;Adc_CheckCurrentCoreId;13;../RTD/src/Adc.c;2092;30;Adc_Init;22;../RTD/src/Adc.c;3182;6;inlining to
+Callgraph removal;Adc_StopSwGroupConversion;15;../RTD/src/Adc.c;2321;30
+Callgraph removal;Adc_ValidateStateNotIdle;10;../RTD/src/Adc.c;1696;30
+Callgraph removal;Adc_ValidateNotBusyNoPrio;5;../RTD/src/Adc.c;1399;30
+Callgraph removal;Adc_CheckCurrentCoreId;13;../RTD/src/Adc.c;2092;30
+Callgraph removal;Adc_CheckCurrentCoreId.part.0;45;../RTD/src/Adc.c;2092;30
+Callgraph removal;Adc_InitGroupsStatus;11;../RTD/src/Adc.c;1976;20
+Callgraph removal;Adc_InitUnitStatus;12;../RTD/src/Adc.c;2033;20
+Callgraph removal;Adc_ValidateSetupBufferNotBusy;8;../RTD/src/Adc.c;1531;30
+Callgraph removal;Adc_ValidateDeInitNotBusy;7;../RTD/src/Adc.c;1492;30
+Callgraph removal;Adc_ValidateNotBusyNoQueue;4;../RTD/src/Adc.c;1251;30
+Callgraph removal;Adc_ValidateStateStartGroupConvNotBusy;9;../RTD/src/Adc.c;1559;30
+Callgraph removal;Adc_ValidateNotBusyNoPrio.constprop.0;51;../RTD/src/Adc.c;1399;30
+Callgraph removal;Adc_UpdateStatusStartConversion;14;../RTD/src/Adc.c;2187;20
+Callgraph removal;Adc_UpdateStatusStopConversion;16;../RTD/src/Adc.c;2401;20
+Callgraph removal;Adc_StopSwGroupConversion.constprop.0;49;../RTD/src/Adc.c;2321;30
+Callgraph removal;Adc_ValidateStateNotIdle.part.0;46;../RTD/src/Adc.c;1696;30
+Callgraph removal;Adc_UpdateStatusReadGroup;17;../RTD/src/Adc.c;2486;20
+Callgraph removal;Adc_UpdateStatusReadGroupNoInt;18;../RTD/src/Adc.c;2501;20
+Callgraph removal;Adc_UpdateSwQueueIndexNoInt;19;../RTD/src/Adc.c;2543;20
+Callgraph removal;Adc_UpdateStatusReadGroupInt;20;../RTD/src/Adc.c;2598;20
+Callgraph removal;Adc_ValidateStateNotIdle.constprop.0;50;../RTD/src/Adc.c;1696;30
+Callgraph removal;Adc_UpdateStatusAfterGetStream;21;../RTD/src/Adc.c;2713;20

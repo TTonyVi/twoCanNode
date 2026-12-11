@@ -1,0 +1,291 @@
+Gpt_Ipw_EnableInterrupt (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig)
+{
+  <unnamed type> _1;
+  unsigned char _2;
+  unsigned char _3;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_6(D)->instanceType;
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  _2 = pHwChannelConfig_6(D)->instance;
+  _3 = pHwChannelConfig_6(D)->channel;
+  Pit_Ip_EnableChannelInterrupt (_2, _3);
+  # DEBUG BEGIN_STMT
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_Ipw_StopTimer (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig)
+{
+  <unnamed type> _1;
+  unsigned char _2;
+  unsigned char _3;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_6(D)->instanceType;
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  _2 = pHwChannelConfig_6(D)->instance;
+  _3 = pHwChannelConfig_6(D)->channel;
+  Pit_Ip_StopChannel (_2, _3);
+  # DEBUG BEGIN_STMT
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_Ipw_GetTimeElapsed (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig, struct Gpt_HwChannelInfoType * pReturnHwChannelInfo)
+{
+  uint32 returnValue;
+  <unnamed type> _1;
+  Gpt_ValueType _10;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  returnValue_4 = 0;
+  # DEBUG returnValue => returnValue_4
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_6(D)->instanceType;
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  returnValue_9 = Gpt_Ipw_PitGetTimeElapsed (pHwChannelConfig_6(D), pReturnHwChannelInfo_7(D));
+  # DEBUG returnValue => returnValue_9
+  # DEBUG BEGIN_STMT
+
+  <bb 4> :
+  # returnValue_2 = PHI <returnValue_9(3), returnValue_4(2)>
+  # DEBUG returnValue => returnValue_2
+  # DEBUG BEGIN_STMT
+  _10 = returnValue_2;
+  return _10;
+
+}
+
+
+Gpt_Ipw_StartTimer (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig, Gpt_ValueType uValue)
+{
+  Std_ReturnType returnValue;
+  <unnamed type> _1;
+  unsigned char _2;
+  unsigned char _3;
+  <unnamed type> _4;
+  Std_ReturnType _13;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  returnValue_7 = 1;
+  # DEBUG returnValue => returnValue_7
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_9(D)->instanceType;
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  _2 = pHwChannelConfig_9(D)->instance;
+  _3 = pHwChannelConfig_9(D)->channel;
+  _4 = Pit_Ip_StartChannel (_2, _3, uValue_10(D));
+  returnValue_12 = (Std_ReturnType) _4;
+  # DEBUG returnValue => returnValue_12
+  # DEBUG BEGIN_STMT
+
+  <bb 4> :
+  # returnValue_5 = PHI <returnValue_12(3), returnValue_7(2)>
+  # DEBUG returnValue => returnValue_5
+  # DEBUG BEGIN_STMT
+  _13 = returnValue_5;
+  return _13;
+
+}
+
+
+Gpt_Ipw_Init (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig)
+{
+  <unnamed type> _1;
+  unsigned char _2;
+  const struct Pit_Ip_ChannelConfigType * _3;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_6(D)->instanceType;
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+<L0>:
+  # DEBUG BEGIN_STMT
+  _2 = pHwChannelConfig_6(D)->instance;
+  _3 = pHwChannelConfig_6(D)->Gpt_Ipw_ChannelConfig.Pit_Ip_ChannelConfig;
+  Pit_Ip_InitChannel (_2, _3);
+  # DEBUG BEGIN_STMT
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_Ipw_InitInstances (const struct Gpt_ConfigType * configPtr)
+{
+  uint8 index;
+  struct Gpt_Ipw_HwInstanceConfigType[<unknown>] * _1;
+  int _2;
+  <unnamed type> _3;
+  struct Gpt_Ipw_HwInstanceConfigType[<unknown>] * _4;
+  int _5;
+  unsigned char _6;
+  struct Gpt_Ipw_HwInstanceConfigType[<unknown>] * _7;
+  int _8;
+  const struct Pit_Ip_InstanceConfigType * _9;
+  unsigned char index.0_10;
+  unsigned char _11;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  index_15 = 0;
+  # DEBUG index => index_15
+  # DEBUG BEGIN_STMT
+  index_16 = 0;
+  # DEBUG index => index_16
+  goto <bb 6>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _1 = configPtr_18(D)->Gpt_Ipw_HwInstanceConfig;
+  _2 = (int) index_12;
+  _3 = (*_1)[_2].instanceType;
+  if (_3 == 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+<L1>:
+  # DEBUG BEGIN_STMT
+  _4 = configPtr_18(D)->Gpt_Ipw_HwInstanceConfig;
+  _5 = (int) index_12;
+  _6 = (*_4)[_5].instance;
+  _7 = configPtr_18(D)->Gpt_Ipw_HwInstanceConfig;
+  _8 = (int) index_12;
+  _9 = (*_7)[_8].Gpt_Ipw_InstanceConfig.Pit_Ip_InstanceConfig;
+  Pit_Ip_Init (_6, _9);
+  # DEBUG BEGIN_STMT
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  index.0_10 = index_12;
+  index_20 = index.0_10 + 1;
+  # DEBUG index => index_20
+
+  <bb 6> :
+  # index_12 = PHI <index_16(2), index_20(5)>
+  # DEBUG index => index_12
+  # DEBUG BEGIN_STMT
+  _11 = configPtr_18(D)->instanceCount;
+  if (index_12 < _11)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_Ipw_PitGetTimeElapsed (const struct Gpt_Ipw_HwChannelConfigType * pHwChannelConfig, struct Gpt_HwChannelInfoType * pReturnHwChannelInfo)
+{
+  uint32 returnValue;
+  unsigned char _1;
+  unsigned char _2;
+  long unsigned int _3;
+  long unsigned int _4;
+  long unsigned int _5;
+  unsigned char _6;
+  unsigned char _7;
+  long long unsigned int _8;
+  long unsigned int _9;
+  unsigned char _10;
+  unsigned char _11;
+  long unsigned int _12;
+  Gpt_ValueType _25;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  returnValue_14 = 0;
+  # DEBUG returnValue => returnValue_14
+  # DEBUG BEGIN_STMT
+  _1 = pHwChannelConfig_16(D)->instance;
+  _2 = pHwChannelConfig_16(D)->channel;
+  _3 = Pit_Ip_GetLoadValue (_1, _2);
+  _4 = _3 + 1;
+  pReturnHwChannelInfo_18(D)->uTargetTime = _4;
+  # DEBUG BEGIN_STMT
+  _5 = pReturnHwChannelInfo_18(D)->uTargetTime;
+  _6 = pHwChannelConfig_16(D)->instance;
+  _7 = pHwChannelConfig_16(D)->channel;
+  _8 = Pit_Ip_GetCurrentTimer (_6, _7);
+  _9 = (long unsigned int) _8;
+  returnValue_21 = _5 - _9;
+  # DEBUG returnValue => returnValue_21
+  # DEBUG BEGIN_STMT
+  _10 = pHwChannelConfig_16(D)->instance;
+  _11 = pHwChannelConfig_16(D)->channel;
+  _12 = Pit_Ip_GetInterruptFlags (_10, _11);
+  if (_12 != 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  pReturnHwChannelInfo_18(D)->bChannelRollover = 1;
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  pReturnHwChannelInfo_18(D)->bChannelRollover = 0;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _25 = returnValue_21;
+  return _25;
+
+}
+
+

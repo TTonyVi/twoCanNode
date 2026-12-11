@@ -1,0 +1,56 @@
+
+Analyzing function: Bctu_0_Isr/0
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2
+;; 2 succs { 1 }
+
+Analyzing function body size: Bctu_0_Isr/0
+
+IPA function summary for Bctu_0_Isr/0 inlinable
+  global time:     13.000000
+  self size:       5
+  global size:     0
+  min size:       0
+  self stack:      0
+  global stack:    0
+    size:0.000000, time:0.000000
+    size:3.000000, time:2.000000,  executed if:(not inlined)
+  calls:
+    Bctu_Ip_IRQHandler/1 function body not available
+      freq:1.00 loop depth: 0 size: 2 time: 11
+       op0 is compile time invariant
+
+Symbol table:
+
+Bctu_Ip_IRQHandler/1 (Bctu_Ip_IRQHandler) @060d32a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Bctu_0_Isr/0 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Bctu_0_Isr/0 (Bctu_0_Isr) @05f06ee0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Bctu_Ip_IRQHandler/1 (1073741824 (estimated locally),1.00 per call) 
+Bctu_0_Isr ()
+{
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  Bctu_Ip_IRQHandler (0);
+  return;
+
+}
+
+

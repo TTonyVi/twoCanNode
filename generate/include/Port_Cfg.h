@@ -2699,17 +2699,23 @@ PORT_CONFIG_BOARD_InitPeripherals_PB \
 *
 *
 */
-#define PortConfigSet_PortContainer_0_PortPin_0 0
+#define PortConfigSet_PortContainer_0_CAN0_RX_PTA6 0
+#define PortConfigSet_PortContainer_0_CAN0_TX_PTA7 1
+#define PortConfigSet_PortContainer_0_POT_ADC0_P7_PTA9 2
+#define PortConfigSet_PortContainer_0_LPUART6_RX_PTA15 3
+#define PortConfigSet_PortContainer_0_LPUART6_TX_PTA16 4
+#define PortConfigSet_PortContainer_0_CAN0_STB_PTC20 5
+#define PortConfigSet_PortContainer_0_CAN0_EN_PTC21 6
 
 /**
 * @brief The maximum number of configured pins
 */
-#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)1)
+#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)7)
 
 /**
 * @brief Number of UnUsed pin array
 */
-#define PORT_MAX_UNUSED_PADS_U16    (217U)
+#define PORT_MAX_UNUSED_PADS_U16    (206U)
 /**
 * @brief Port driver Pre-Compile configuration switch
 */

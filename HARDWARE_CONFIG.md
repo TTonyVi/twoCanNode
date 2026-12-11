@@ -1,6 +1,6 @@
 # HARDWARE_CONFIG.md — Dual ECU CAN Speed Monitor
 
-Trạng thái: **Phase 0 – đã khảo sát, CHƯA cấu hình xong** (xem mục 6).
+Trạng thái: **cấu hình RTD đã hoàn tất và build được cả hai role** (xem mục 6, 7). Chưa test trên board thật.
 Cập nhật: 2026-12-11.
 
 ## 1. Board và tài liệu
@@ -27,8 +27,30 @@ Cập nhật: 2026-12-11.
 | LPUART6 TX | PTA16 | LPUART6_TX | CAN_GW | Table 1, §6.3 |
 | RGB LED R/G/B | PTA29/PTA30/PTA31 (active high) | GPIO | debug (tùy chọn) | Table 1 (trang 5) |
 
-**Trạng thái trong project:** chưa có pin nào trong danh sách trên được cấu hình
-(`board/Siul2_Port_Ip_Cfg.c` có `pin_list: []`; Port driver chỉ có 1 pad placeholder MSCR 0).
+**Trạng thái trong project:** đã cấu hình trong Port MCAL (`check.mex` → `generate/src/Port_BOARD_InitPeripherals_PBcfg.c`).
+Tên mode lấy từ dữ liệu silicon `Port_S32K344_Resource.js` (`SIUL2_0_PORTn_<mode>`), khớp UM12406:
+
+| Pin | MSCR | Mode | Hướng | Giá trị MSCR sinh ra |
+|---|---|---|---|---|
+| PTA6 | 6 | CAN0_CAN0_RX | in | 0x00080000 (IBE), IMCR 0 |
+| PTA7 | 7 | CAN0_CAN0_TX | out | 0x00200004 (OBE, SSS=4) |
+| PTA9 | 9 | ADC0_ADC0_P7 | analog (high-Z) | 0x00000000 |
+| PTA15 | 15 | LPUART6_LPUART6_RX | in | 0x00080000, IMCR 193 |
+| PTA16 | 16 | LPUART6_LPUART6_TX_OUT | out | 0x00200005 (OBE, SSS=5) |
+| PTC20 | 84 | GPIO (Dio `DioConf_DioChannel_CAN0_STB` = 0x54) | out, mức đầu High | 0x00200000 |
+| PTC21 | 85 | GPIO (Dio `DioConf_DioChannel_CAN0_EN` = 0x55) | out, mức đầu High | 0x00200000 |
+
+**Chân không được động tới (`UnTouchedPortPin`):** mọi chân không cấu hình đều bị `Port_Init` đặt về GPIO input (0x00080000). Để giữ debugger và nút reset, các chân sau nằm trong danh sách UnTouchedPortPin, giống ví dụ NXP RTD 2.0.0 `Eth_InternalLoopback_Q172_S32K344`; chức năng chân lấy từ `S32K344_172MQFP/signal_configuration.xml`:
+
+| Pin | MSCR | Chức năng |
+|---|---|---|
+| PTA5 | 5 | RESET_B |
+| PTA4 | 4 | JTAG TMS / SWDIO |
+| PTC4 | 68 | JTAG TCK / SWCLK |
+| PTA10 | 10 | JTAG TDO / SWO |
+| PTC5 | 69 | JTAG TDI |
+
+Thiếu danh sách này thì debugger mất kết nối ngay khi chạy qua `Port_Init` (PEmicro: `Failed to power up DAP`).
 
 ## 3. CAN physical layer (từ schematic Figure 14, trang 18)
 
@@ -60,24 +82,44 @@ Cập nhật: 2026-12-11.
 
 ## 5. Bitrate, clock
 
-| Mục | Giá trị hiện tại trong config | Yêu cầu |
+| Mục | Giá trị đã cấu hình | Căn cứ |
 |---|---|---|
-| CAN bitrate | **20 kbit/s** (`check.mex`: CanControllerBaudRate = 20, prescaler 10, prop 5, seg1 5, seg2 6) | 500 kbit/s |
-| FLEXCAN0_CLK | 24 MHz (theo Clock tool trong `check.mex`) | cần xác nhận lại khi đặt 500k |
-| UART baudrate | chưa có module | 115200 |
-| FXOSC | 16 MHz, PLL → CORE 160 MHz, AIPS_PLAT 80 MHz, AIPS_SLOW 40 MHz | giữ nguyên |
+| CAN bitrate | **500 kbit/s**: CanCpuClockRef = CORE_CLK 160 MHz, prescaler 20, 1+5+5+5 = 16 tq, SJW 1 (sample point 68.75 %) | giống hệt NXP `Can_example_S32K344` (RTD 2.0.0, cùng clock tree) |
+| CAN HOH | HOH0 RX standard, filter 0x100 / mask 0x7FF (MB0); HOH1 TX standard (MB1) | spec §7.1 |
+| LPUART6 | 115200 8N1, interrupt, clock AIPS_SLOW_CLK 40 MHz → baud thực 115942 (sai số +0.6 %) | NXP `Uart_Example_S32K344` |
+| OsIf | SysTick, `OsIfCounterFreq` = 160 MHz (= CORE_CLK) | |
+| Clock gate MC_ME | bật thêm FlexCAN_0, ADC_0, LPUART_6 | |
+| ADC | ADC0, channel P7 (`AdcChannelId` 7), 14 bit căn phải (0..16383), SW trigger, one-shot, calibration bật, IRQ ADC0 → `Adc_Sar_0_Isr` | NXP `Adc_example_S32K344` |
+| IRQ (Platform) | FlexCAN0_0 → `CAN0_ORED_IRQHandler`, FlexCAN0_1 → `CAN0_ORED_0_31_MB_IRQHandler`, LPUART6 → `LPUART_UART_IP_6_IRQHandler` | NXP FlexCAN/Uart examples |
+| FXOSC / PLL | 16 MHz, CORE 160, AIPS_PLAT 80, AIPS_SLOW 40 MHz (không đổi) | |
 
-## 6. Sai lệch giữa cấu hình hiện tại và yêu cầu (BLOCKER)
+Hai board build từ cùng một cấu hình nên bitrate CAN chắc chắn giống nhau.
 
-| # | Vấn đề | Hiện tại | Cần |
-|---|---|---|---|
-| B1 | Pins | trống | PTA6/PTA7 CAN0, PTA9 ADC0_P7 (analog), PTA15/PTA16 LPUART6, PTC20/PTC21 GPIO out |
-| B2 | ADC channel | ADC0 group 0 dùng **P0** (ChanNum0) | **ADC0_P7** |
-| B3 | CAN HOH | 1 HOH RECEIVE, **EXTENDED** ID | 1 HOH RX STANDARD (filter 0x100), 1 HOH TX STANDARD |
-| B4 | CAN bitrate | 20 kbit/s | 500 kbit/s |
-| B5 | Interrupt | Can/Adc cấu hình interrupt nhưng **không có module Platform/IntCtrl** → ISR không được cài | Thêm Platform module, hoặc chuyển Can sang polling |
-| B6 | UART | **không có module Uart/LPUART** | Thêm Uart (LPUART6, 115200 8N1) |
-| B7 | Dio | Dio_Cfg không có channel | DioChannel PTC20, PTC21 |
-| B8 | `check.mex` | tên file từ project khác ("check") | giữ/đổi tên tùy S32DS, xác nhận đây là file cấu hình đang dùng |
+## 6. Các mục cấu hình B1–B9
 
-Các mục B1–B7 là cấu hình S32DS Config Tools (.mex → generate). Theo spec mục 11 không sửa tay code generated.
+| # | Nội dung | Trạng thái |
+|---|---|---|
+| B1 | Pins/Port (7 pin) | ✅ xong |
+| B2 | ADC0 P7 | ✅ xong |
+| B3 | CAN HOH RX 0x100 + TX, standard | ✅ xong |
+| B4 | CAN 500 kbit/s | ✅ xong |
+| B5 | Platform + IRQ FlexCAN0, LPUART6 | ✅ xong |
+| B6 | Uart LPUART6 115200 | ✅ xong |
+| B7 | Dio PTC20/PTC21 | ✅ xong |
+| B8 | OsIf SysTick | ✅ xong |
+| B9 | 2 build configuration theo role | ✅ xong (BUILD_AND_FLASH.md §8) |
+| — | Lỗi build có sẵn: thiếu `EcuM.h`, `Os_cfg.h` (RTD/ đã có `Can_Ipw.c`, `Os_*.c` nhưng chưa có config) | ✅ thêm cấu hình stub EcuM, Os như NXP examples |
+
+## 7. Cách cấu hình được thực hiện / cách thay đổi sau này
+
+- Cấu hình được sửa trực tiếp trong `check.mex` bằng script có kiểm tra
+  (`tools/config_history/2026-12-11_apply_B1_B8.py`), các khối Platform/Uart/EcuM/Os lấy từ
+  file `.mex` ví dụ của chính RTD 2.0.0 rồi chỉnh. Code generated được sinh bởi **S32 Config Tools
+  chạy headless** (`eclipsec.exe -application com.nxp.swtools.framework.application -HeadlessTool Peripherals`),
+  không viết tay. Tool không báo lỗi validation nào.
+- Kiểm chứng phương pháp: sinh lại từ `check.mex` gốc cho kết quả **giống từng byte** với `generate/` cũ.
+- Lưu ý kỹ thuật: config_set có thuộc tính `quick_selection` sẽ bị tool nạp lại theo preset → đã bỏ
+  thuộc tính này ở osif, Port, Dio, Mcu, Adc, Can.
+- Bản sao lưu trước khi sửa: `.config_backup/2026-12-11_before_config/` (check.mex, generate/, board/, RTD/).
+- Thay đổi cấu hình sau này: sửa trong S32DS Config Tools như bình thường **hoặc** sửa `check.mex`
+  rồi chạy `bash tools/s32ct_generate.sh` (chạy được cả khi S32DS đang mở).

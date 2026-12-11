@@ -97,7 +97,7 @@ extern "C"{
 static const Adc_Sar_Ip_ChanConfigType AdcSarIpChansConfig_0_BOARD_INITPERIPHERALS[1] =
 {
     {
-        0U, /* ChanIndex */
+        7U, /* ChanIndex */
         (boolean)FALSE, /* PresamplingEnable */
     #if (STD_ON == ADC_SAR_IP_WDG_ENABLED)
         0U, /* WdgThreshRegIndex */

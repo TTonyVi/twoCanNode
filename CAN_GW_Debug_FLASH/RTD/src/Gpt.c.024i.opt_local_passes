@@ -1,0 +1,420 @@
+Gpt_ProcessCommonInterrupt (uint8 channel)
+{
+  uint8 ChannelIndex;
+  uint32 coreID;
+  const struct Gpt_ConfigType * _1;
+  const struct Gpt_ConfigType * _2;
+  const uint8[<unknown>] * _3;
+  int _4;
+  const struct Gpt_ConfigType * _5;
+  const struct Gpt_ChannelConfigType[<unknown>] * _6;
+  int _7;
+  <unnamed type> _8;
+  int _9;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  coreID_11 = 0;
+  # DEBUG coreID => coreID_11
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[coreID_11];
+  if (_1 != 0B)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _2 = Gpt_pConfig[coreID_11];
+  _3 = _2->u8GptChannelIdToIndexMap;
+  _4 = (int) channel_13(D);
+  ChannelIndex_14 = (*_3)[_4];
+  # DEBUG ChannelIndex => ChannelIndex_14
+  # DEBUG BEGIN_STMT
+  _5 = Gpt_pConfig[coreID_11];
+  _6 = _5->Gpt_pChannelConfig;
+  _7 = (int) ChannelIndex_14;
+  _8 = (*_6)[_7].Gpt_eChannelMode;
+  if (_8 == 1)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _9 = (int) channel_13(D);
+  Gpt_aChannelInfo[_9].eChannelStatus = 3;
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_StopTimer (Gpt_ChannelType channel)
+{
+  Gpt_ValueType uElapsedTime;
+  static struct Gpt_HwChannelInfoType returnHwChannelInfo;
+  uint8 ChannelIndex;
+  uint32 coreID;
+  const struct Gpt_ConfigType * _1;
+  const uint8[<unknown>] * _2;
+  int _3;
+  const struct Gpt_ConfigType * _4;
+  const struct Gpt_ChannelConfigType[<unknown>] * _5;
+  int _6;
+  struct Gpt_Ipw_HwChannelConfigType * _7;
+  int _8;
+  <unnamed type> _9;
+  const struct Gpt_ConfigType * _10;
+  const struct Gpt_ChannelConfigType[<unknown>] * _11;
+  int _12;
+  struct Gpt_Ipw_HwChannelConfigType * _13;
+  _Bool _14;
+  const struct Gpt_ConfigType * _15;
+  const struct Gpt_ChannelConfigType[<unknown>] * _16;
+  int _17;
+  <unnamed type> _18;
+  int _19;
+  int _20;
+  int _21;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  returnHwChannelInfo.bChannelRollover = 0;
+  # DEBUG BEGIN_STMT
+  returnHwChannelInfo.uTargetTime = 0;
+  # DEBUG BEGIN_STMT
+  coreID_26 = 0;
+  # DEBUG coreID => coreID_26
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[coreID_26];
+  _2 = _1->u8GptChannelIdToIndexMap;
+  _3 = (int) channel_27(D);
+  ChannelIndex_28 = (*_2)[_3];
+  # DEBUG ChannelIndex => ChannelIndex_28
+  # DEBUG BEGIN_STMT
+  _4 = Gpt_pConfig[coreID_26];
+  _5 = _4->Gpt_pChannelConfig;
+  _6 = (int) ChannelIndex_28;
+  _7 = (*_5)[_6].Gpt_Ipw_HwChannelConfig;
+  uElapsedTime_30 = Gpt_Ipw_GetTimeElapsed (_7, &returnHwChannelInfo);
+  # DEBUG uElapsedTime => uElapsedTime_30
+  # DEBUG BEGIN_STMT
+  _8 = (int) channel_27(D);
+  _9 = Gpt_aChannelInfo[_8].eChannelStatus;
+  if (_9 == 4)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _10 = Gpt_pConfig[coreID_26];
+  _11 = _10->Gpt_pChannelConfig;
+  _12 = (int) ChannelIndex_28;
+  _13 = (*_11)[_12].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_StopTimer (_13);
+  # DEBUG BEGIN_STMT
+  _14 = returnHwChannelInfo.bChannelRollover;
+  if (_14 != 0)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 4> :
+  _15 = Gpt_pConfig[coreID_26];
+  _16 = _15->Gpt_pChannelConfig;
+  _17 = (int) ChannelIndex_28;
+  _18 = (*_16)[_17].Gpt_eChannelMode;
+  if (_18 == 1)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _19 = (int) channel_27(D);
+  Gpt_aChannelInfo[_19].eChannelStatus = 3;
+  goto <bb 7>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  _20 = (int) channel_27(D);
+  Gpt_aStopTime[_20] ={v} uElapsedTime_30;
+  # DEBUG BEGIN_STMT
+  _21 = (int) channel_27(D);
+  Gpt_aChannelInfo[_21].eChannelStatus = 2;
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_StartTimer (Gpt_ChannelType channel, Gpt_ValueType value)
+{
+  Std_ReturnType returnValue;
+  uint8 ChannelIndex;
+  uint32 coreID;
+  unsigned char _1;
+  const struct Gpt_ConfigType * _2;
+  const uint8[<unknown>] * _3;
+  int _4;
+  const struct Gpt_ConfigType * _5;
+  const struct Gpt_ChannelConfigType[<unknown>] * _6;
+  int _7;
+  <unnamed type> _8;
+  const struct Gpt_ConfigType * _9;
+  const struct Gpt_ChannelConfigType[<unknown>] * _10;
+  int _11;
+  struct Gpt_Ipw_HwChannelConfigType * _12;
+  int _13;
+  const struct Gpt_ConfigType * _14;
+  const struct Gpt_ChannelConfigType[<unknown>] * _15;
+  int _16;
+  struct Gpt_Ipw_HwChannelConfigType * _17;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  coreID_20 = 0;
+  # DEBUG coreID => coreID_20
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_ValidateChannelStatus (5, channel_22(D), coreID_20);
+  if (_1 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _2 = Gpt_pConfig[coreID_20];
+  _3 = _2->u8GptChannelIdToIndexMap;
+  _4 = (int) channel_22(D);
+  ChannelIndex_24 = (*_3)[_4];
+  # DEBUG ChannelIndex => ChannelIndex_24
+  # DEBUG BEGIN_STMT
+  _5 = Gpt_pConfig[coreID_20];
+  _6 = _5->Gpt_pChannelConfig;
+  _7 = (int) ChannelIndex_24;
+  _8 = (*_6)[_7].Gpt_eChannelMode;
+  if (_8 == 1)
+    goto <bb 4>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _9 = Gpt_pConfig[coreID_20];
+  _10 = _9->Gpt_pChannelConfig;
+  _11 = (int) ChannelIndex_24;
+  _12 = (*_10)[_11].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_EnableInterrupt (_12);
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _13 = (int) channel_22(D);
+  Gpt_aChannelInfo[_13].eChannelStatus = 4;
+  # DEBUG BEGIN_STMT
+  _14 = Gpt_pConfig[coreID_20];
+  _15 = _14->Gpt_pChannelConfig;
+  _16 = (int) ChannelIndex_24;
+  _17 = (*_15)[_16].Gpt_Ipw_HwChannelConfig;
+  returnValue_29 = Gpt_Ipw_StartTimer (_17, value_27(D));
+  # DEBUG returnValue => returnValue_29
+  # DEBUG BEGIN_STMT
+  if (returnValue_29 != 0)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 7>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  Det_ReportRuntimeError (100, 0, 5, 43);
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_Init (const struct Gpt_ConfigType * configPtr)
+{
+  Gpt_ChannelType channel;
+  Gpt_ChannelType ChannelIndex;
+  uint32 coreID;
+  const struct Gpt_ConfigType * _1;
+  int _2;
+  int _3;
+  const struct Gpt_ConfigType * _4;
+  const struct Gpt_ChannelConfigType[<unknown>] * _5;
+  int _6;
+  struct Gpt_Ipw_HwChannelConfigType * _7;
+  unsigned char ChannelIndex.0_8;
+  const struct Gpt_ConfigType * _9;
+  unsigned char _10;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  coreID_13 = 0;
+  # DEBUG coreID => coreID_13
+  # DEBUG BEGIN_STMT
+  Gpt_pConfig[coreID_13] = configPtr_15(D);
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[coreID_13];
+  Gpt_Ipw_InitInstances (_1);
+  # DEBUG BEGIN_STMT
+  ChannelIndex_18 = 0;
+  # DEBUG ChannelIndex => ChannelIndex_18
+  goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  channel_21 = Gpt_ConvertChannelIndexToChannel (ChannelIndex_11, coreID_13);
+  # DEBUG channel => channel_21
+  # DEBUG BEGIN_STMT
+  _2 = (int) channel_21;
+  Gpt_aChannelInfo[_2].eChannelStatus = 1;
+  # DEBUG BEGIN_STMT
+  _3 = (int) channel_21;
+  Gpt_aStopTime[_3] ={v} 0;
+  # DEBUG BEGIN_STMT
+  _4 = Gpt_pConfig[coreID_13];
+  _5 = _4->Gpt_pChannelConfig;
+  _6 = (int) ChannelIndex_11;
+  _7 = (*_5)[_6].Gpt_Ipw_HwChannelConfig;
+  Gpt_Ipw_Init (_7);
+  # DEBUG BEGIN_STMT
+  ChannelIndex.0_8 = ChannelIndex_11;
+  ChannelIndex_25 = ChannelIndex.0_8 + 1;
+  # DEBUG ChannelIndex => ChannelIndex_25
+
+  <bb 4> :
+  # ChannelIndex_11 = PHI <ChannelIndex_18(2), ChannelIndex_25(3)>
+  # DEBUG ChannelIndex => ChannelIndex_11
+  # DEBUG BEGIN_STMT
+  _9 = Gpt_pConfig[coreID_13];
+  _10 = _9->channelCount;
+  if (ChannelIndex_11 < _10)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  Gpt_eMode ={v} 0;
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Gpt_ConvertChannelIndexToChannel (Gpt_ChannelType ChannelIndex, uint32 coreID)
+{
+  Gpt_ChannelType Channel;
+  const struct Gpt_ConfigType * _1;
+  const uint8[<unknown>] * _2;
+  int _3;
+  unsigned char _4;
+  unsigned char Channel.1_5;
+  Gpt_ChannelType _13;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  Channel_7 = 1;
+  # DEBUG Channel => Channel_7
+  # DEBUG BEGIN_STMT
+  Channel_8 = 0;
+  # DEBUG Channel => Channel_8
+  goto <bb 5>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _1 = Gpt_pConfig[coreID_10(D)];
+  _2 = _1->u8GptChannelIdToIndexMap;
+  _3 = (int) Channel_6;
+  _4 = (*_2)[_3];
+  if (ChannelIndex_11(D) == _4)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  Channel.1_5 = Channel_6;
+  Channel_12 = Channel.1_5 + 1;
+  # DEBUG Channel => Channel_12
+
+  <bb 5> :
+  # Channel_6 = PHI <Channel_8(2), Channel_12(4)>
+  # DEBUG Channel => Channel_6
+  # DEBUG BEGIN_STMT
+  if (Channel_6 == 0)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  _13 = Channel_6;
+  return _13;
+
+}
+
+
+Gpt_ValidateChannelStatus (uint8 u8ServiceId, Gpt_ChannelType channel, uint32 coreID)
+{
+  Std_ReturnType returnValue;
+  int _1;
+  <unnamed type> _2;
+  Std_ReturnType _11;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  returnValue_5 = 1;
+  # DEBUG returnValue => returnValue_5
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = (int) channel_6(D);
+  _2 = Gpt_aChannelInfo[_1].eChannelStatus;
+  if (_2 == 4)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  Det_ReportRuntimeError (100, 0, u8ServiceId_9(D), 11);
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  returnValue_8 = 0;
+  # DEBUG returnValue => returnValue_8
+
+  <bb 5> :
+  # returnValue_3 = PHI <returnValue_5(3), returnValue_8(4)>
+  # DEBUG returnValue => returnValue_3
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _11 = returnValue_3;
+  return _11;
+
+}
+
+

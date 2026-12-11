@@ -1,0 +1,1751 @@
+Trivially needed symbols: Adc_GetCoreID/14 Adc_Ipw_Calibrate/13 Adc_Ipw_CheckConversionValuesInRange/12 Adc_Ipw_ReadGroup/11 Adc_Ipw_StopCurrentConversion/10 Adc_Ipw_StartNormalConversion/9 Adc_Ipw_DeInit/8 Adc_Ipw_Init/7 Adc_Ipw_ClearValidBit/6 Adc_Ipw_GetCmrRegister/1 Adc_Ipw_RemoveFromQueue/0
+
+
+Initial Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Calibrate/13 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_CalculateLastChan/2 Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_DeInit/8 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_GetChanResultNoInt/3 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_DeInit/8 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Init/7 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ClearValidBit/6 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_PrepareGroupStart/5 (read) Adc_Ipw_StopCurrentConversion/10 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CheckConversionValuesInRange/12 (read) Adc_Ipw_Calibrate/13 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @01981040
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062ee000
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_DoCalibration/34 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d6b60
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d6620
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ReadGroupNoInt/4 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d60e0
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ClearValidBit/6 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_AbortChain/31 Adc_Sar_Ip_DisableNotifications/30 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d6d20
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_StartConversion/27 Adc_Sar_Ip_EnableNotifications/26 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_SetConversionMode/24 Adc_Sar_Ip_ChainConfig/23 Adc_Ipw_GetCmrRegister/1 Adc_Ipw_PrepareGroupStart/5 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d6a80
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Deinit/21 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d67e0
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Init/20 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d6540
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: Adc_Sar_Ip_GetConvData/19 
+Adc_Ipw_PrepareGroupStart/5 (Adc_Ipw_PrepareGroupStart) @062d6000
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062d6d20
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: Adc_Sar_Ip_SetSampleTimes/29 Adc_Sar_Ip_SetAveraging/28 
+Adc_Ipw_ReadGroupNoInt/4 (Adc_Ipw_ReadGroupNoInt) @0629db60
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062d6620
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroup/11 
+  Calls: Adc_Ipw_GetChanResultNoInt/3 Adc_Sar_Ip_GetStatusFlags/32 
+Adc_Ipw_GetChanResultNoInt/3 (Adc_Ipw_GetChanResultNoInt) @0629d620
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062d6620
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/12 Adc_Sar_Ip_GetConvResult/33 Adc_Ipw_CalculateLastChan/2 
+Adc_Ipw_CalculateLastChan/2 (Adc_Ipw_CalculateLastChan) @0629dd20
+  Type: function definition analyzed
+  Visibility:
+  Aux: @062d6620
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: Adc_Sar_Ip_GetConvResult/33 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @062d62a0
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: public
+  Aux: @0629da80
+  References: Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Calibrate/13 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_CalculateLastChan/2 Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_DeInit/8 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_GetChanResultNoInt/3 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_DeInit/8 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Init/7 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ClearValidBit/6 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_PrepareGroupStart/5 (read) Adc_Ipw_StopCurrentConversion/10 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CheckConversionValuesInRange/12 (read) Adc_Ipw_Calibrate/13 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_DoCalibration/34 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ReadGroupNoInt/4 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ClearValidBit/6 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_AbortChain/31 Adc_Sar_Ip_DisableNotifications/30 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_StartConversion/27 Adc_Sar_Ip_EnableNotifications/26 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_SetConversionMode/24 Adc_Sar_Ip_ChainConfig/23 Adc_Ipw_GetCmrRegister/1 Adc_Ipw_PrepareGroupStart/5 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Deinit/21 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Init/20 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: Adc_Sar_Ip_GetConvData/19 
+Adc_Ipw_PrepareGroupStart/5 (Adc_Ipw_PrepareGroupStart) @062d6000
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: Adc_Sar_Ip_SetSampleTimes/29 Adc_Sar_Ip_SetAveraging/28 
+Adc_Ipw_ReadGroupNoInt/4 (Adc_Ipw_ReadGroupNoInt) @0629db60
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroup/11 
+  Calls: Adc_Ipw_GetChanResultNoInt/3 Adc_Sar_Ip_GetStatusFlags/32 
+Adc_Ipw_GetChanResultNoInt/3 (Adc_Ipw_GetChanResultNoInt) @0629d620
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/12 Adc_Sar_Ip_GetConvResult/33 Adc_Ipw_CalculateLastChan/2 
+Adc_Ipw_CalculateLastChan/2 (Adc_Ipw_CalculateLastChan) @0629dd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: Adc_Sar_Ip_GetConvResult/33 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 
+
+
+Initial Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Calibrate/13 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_CalculateLastChan/2 Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_DeInit/8 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_GetChanResultNoInt/3 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_DeInit/8 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Init/7 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ClearValidBit/6 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_PrepareGroupStart/5 (read) Adc_Ipw_StopCurrentConversion/10 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CheckConversionValuesInRange/12 (read) Adc_Ipw_Calibrate/13 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_DoCalibration/34 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ReadGroupNoInt/4 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ClearValidBit/6 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_AbortChain/31 Adc_Sar_Ip_DisableNotifications/30 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_StartConversion/27 Adc_Sar_Ip_EnableNotifications/26 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_SetConversionMode/24 Adc_Sar_Ip_ChainConfig/23 Adc_Ipw_GetCmrRegister/1 Adc_Ipw_PrepareGroupStart/5 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Deinit/21 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Init/20 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: Adc_Sar_Ip_GetConvData/19 
+Adc_Ipw_PrepareGroupStart/5 (Adc_Ipw_PrepareGroupStart) @062d6000
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: Adc_Sar_Ip_SetSampleTimes/29 Adc_Sar_Ip_SetAveraging/28 
+Adc_Ipw_ReadGroupNoInt/4 (Adc_Ipw_ReadGroupNoInt) @0629db60
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroup/11 
+  Calls: Adc_Ipw_GetChanResultNoInt/3 Adc_Sar_Ip_GetStatusFlags/32 
+Adc_Ipw_GetChanResultNoInt/3 (Adc_Ipw_GetChanResultNoInt) @0629d620
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/12 Adc_Sar_Ip_GetConvResult/33 Adc_Ipw_CalculateLastChan/2 
+Adc_Ipw_CalculateLastChan/2 (Adc_Ipw_CalculateLastChan) @0629dd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: Adc_Sar_Ip_GetConvResult/33 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 
+
+Removing unused symbols:
+
+Reclaimed Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Calibrate/13 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_CalculateLastChan/2 Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_DeInit/8 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_GetChanResultNoInt/3 (write) 
+  Availability: not-ready
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_DeInit/8 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Init/7 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ClearValidBit/6 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_PrepareGroupStart/5 (read) Adc_Ipw_StopCurrentConversion/10 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_CheckConversionValuesInRange/12 (read) Adc_Ipw_Calibrate/13 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not-ready
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_DoCalibration/34 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ReadGroupNoInt/4 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ClearValidBit/6 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_AbortChain/31 Adc_Sar_Ip_DisableNotifications/30 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_StartConversion/27 Adc_Sar_Ip_EnableNotifications/26 Adc_Sar_Ip_ClearStatusFlags/25 Adc_Sar_Ip_SetConversionMode/24 Adc_Sar_Ip_ChainConfig/23 Adc_Ipw_GetCmrRegister/1 Adc_Ipw_PrepareGroupStart/5 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Deinit/21 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: public
+  References: 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Init/20 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 
+  Calls: Adc_Sar_Ip_GetConvData/19 
+Adc_Ipw_PrepareGroupStart/5 (Adc_Ipw_PrepareGroupStart) @062d6000
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: Adc_Sar_Ip_SetSampleTimes/29 Adc_Sar_Ip_SetAveraging/28 
+Adc_Ipw_ReadGroupNoInt/4 (Adc_Ipw_ReadGroupNoInt) @0629db60
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroup/11 
+  Calls: Adc_Ipw_GetChanResultNoInt/3 Adc_Sar_Ip_GetStatusFlags/32 
+Adc_Ipw_GetChanResultNoInt/3 (Adc_Ipw_GetChanResultNoInt) @0629d620
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/12 Adc_Sar_Ip_GetConvResult/33 Adc_Ipw_CalculateLastChan/2 
+Adc_Ipw_CalculateLastChan/2 (Adc_Ipw_CalculateLastChan) @0629dd20
+  Type: function definition analyzed
+  Visibility:
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 
+  Calls: Adc_Sar_Ip_GetConvResult/33 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: public
+  References: Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) 
+  Referring: 
+  Function flags: body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Optimized Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Calibrate/13 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 (77862831 (estimated locally),0.29 per call) Adc_Ipw_CalculateLastChan/2 (27107051 (estimated locally),0.10 per call) 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 (71806757 (estimated locally),0.26 per call) 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 (1073741824 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_PrepareGroupStart/5 (72260677 (estimated locally),0.07 per call) 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (117816321 (estimated locally),0.11 per call) 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 (1073741824 (estimated locally),1.00 per call) Adc_Ipw_StartNormalConversion/9 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_GetChanResultNoInt/3 (write) Adc_Ipw_DeInit/8 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not_available
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_DeInit/8 (71717363 (estimated locally),0.61 per call) 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_Init/7 (162994008 (estimated locally),0.61 per call) 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_ClearValidBit/6 (955630225 (estimated locally),8.09 per call) 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_PrepareGroupStart/5 (read) Adc_Ipw_ReadGroup/11 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_ReadGroupNoInt/4 (read) Adc_Ipw_GetChanResultNoInt/3 (read) Adc_Ipw_CalculateLastChan/2 (read) Adc_Ipw_DeInit/8 (read) Adc_Ipw_StopCurrentConversion/10 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_GetCmrRegister/1 (read) Adc_Ipw_CheckConversionValuesInRange/12 (read) Adc_Ipw_ClearValidBit/6 (read) Adc_Ipw_Calibrate/13 (read) 
+  Availability: not_available
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 (909950694 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_RemoveFromQueue/0 (read) Adc_Ipw_RemoveFromQueue/0 (write) Adc_Ipw_StartNormalConversion/9 (read) Adc_Ipw_ReadGroup/11 (read) 
+  Availability: not_available
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: Adc_Ipw_RemoveFromQueue/0 (909950694 (estimated locally),1.00 per call) 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_DoCalibration/34 (1073741824 (estimated locally),1.00 per call) 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 (77505695 (estimated locally),0.29 per call) 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:271146927 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ReadGroupNoInt/4 (inlined) (71806757 (estimated locally),0.26 per call) 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Ipw_ClearValidBit/6 (354334800 (estimated locally),0.33 per call) Adc_Sar_Ip_ClearStatusFlags/25 (1073741824 (estimated locally),1.00 per call) Adc_Sar_Ip_AbortChain/31 (1073741824 (estimated locally),1.00 per call) Adc_Sar_Ip_DisableNotifications/30 (1073741824 (estimated locally),1.00 per call) 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (read) Adc_axGroupStatus/22 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741823 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_StartConversion/27 (357019156 (estimated locally),0.33 per call) Adc_Sar_Ip_EnableNotifications/26 (117816321 (estimated locally),0.11 per call) Adc_Sar_Ip_ClearStatusFlags/25 (357019156 (estimated locally),0.33 per call) Adc_Sar_Ip_SetConversionMode/24 (357019156 (estimated locally),0.33 per call) Adc_Sar_Ip_ChainConfig/23 (357019156 (estimated locally),0.33 per call) Adc_Ipw_GetCmrRegister/1 (357019156 (estimated locally),0.33 per call) Adc_Ipw_PrepareGroupStart/5 (inlined) (357019156 (estimated locally),0.33 per call) 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Deinit/21 (71717363 (estimated locally),0.61 per call) 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:268435456 (estimated locally) body optimize_size
+  Called by: 
+  Calls: Adc_Sar_Ip_Init/20 (162994008 (estimated locally),0.61 per call) 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) body optimize_size
+  Called by: Adc_Ipw_StopCurrentConversion/10 (354334800 (estimated locally),0.33 per call) 
+  Calls: Adc_Sar_Ip_GetConvData/19 (955630225 (estimated locally),8.09 per call) 
+Adc_Ipw_PrepareGroupStart/5 (Adc_Ipw_PrepareGroupStart) @062d6000
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function Adc_Ipw_PrepareGroupStart/5 is inline copy in Adc_Ipw_StartNormalConversion/9
+  Availability: local
+  Function flags: count:357019156 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (inlined) (357019156 (estimated locally),0.33 per call) 
+  Calls: Adc_Sar_Ip_SetSampleTimes/29 (357019156 (estimated locally),0.33 per call) Adc_Sar_Ip_SetAveraging/28 (72260677 (estimated locally),0.07 per call) 
+Adc_Ipw_ReadGroupNoInt/4 (Adc_Ipw_ReadGroupNoInt) @0629db60
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function Adc_Ipw_ReadGroupNoInt/4 is inline copy in Adc_Ipw_ReadGroup/11
+  Availability: local
+  Function flags: count:71806757 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_ReadGroup/11 (inlined) (71806757 (estimated locally),0.26 per call) 
+  Calls: Adc_Ipw_GetChanResultNoInt/3 (inlined) (27107051 (estimated locally),0.10 per call) Adc_Sar_Ip_GetStatusFlags/32 (71806757 (estimated locally),0.26 per call) 
+Adc_Ipw_GetChanResultNoInt/3 (Adc_Ipw_GetChanResultNoInt) @0629d620
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/18 (read) Adc_axGroupStatus/22 (write) Adc_axGroupStatus/22 (write) 
+  Referring: 
+  Function Adc_Ipw_GetChanResultNoInt/3 is inline copy in Adc_Ipw_ReadGroup/11
+  Availability: local
+  Function flags: count:27107051 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_ReadGroupNoInt/4 (inlined) (27107051 (estimated locally),0.10 per call) 
+  Calls: Adc_Ipw_CheckConversionValuesInRange/12 (77505695 (estimated locally),0.29 per call) Adc_Sar_Ip_GetConvResult/33 (77862831 (estimated locally),0.29 per call) Adc_Ipw_CalculateLastChan/2 (inlined) (27107051 (estimated locally),0.10 per call) 
+Adc_Ipw_CalculateLastChan/2 (Adc_Ipw_CalculateLastChan) @0629dd20
+  Type: function definition analyzed
+  Visibility: prevailing_def_ironly
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Function Adc_Ipw_CalculateLastChan/2 is inline copy in Adc_Ipw_ReadGroup/11
+  Availability: local
+  Function flags: count:27107051 (estimated locally) body local optimize_size
+  Called by: Adc_Ipw_GetChanResultNoInt/3 (inlined) (27107051 (estimated locally),0.10 per call) 
+  Calls: Adc_Sar_Ip_GetConvResult/33 (27107051 (estimated locally),0.10 per call) 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_apxCfgPtr/18 (read) 
+  Referring: 
+  Availability: available
+  Function flags: count:268435456 (estimated locally) body nonfreeing_fn optimize_size
+  Called by: Adc_Ipw_StartNormalConversion/9 (357019156 (estimated locally),0.33 per call) 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: externally_visible public
+  References: Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) Adc_axUnitStatus/16 (read) Adc_axUnitStatus/16 (write) 
+  Referring: 
+  Availability: available
+  Function flags: count:909950694 (estimated locally) body optimize_size
+  Called by: 
+  Calls: SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (909950694 (estimated locally),1.00 per call) SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (909950694 (estimated locally),1.00 per call) 
+Materializing clones
+Materialization Call site updates done.
+
+Reclaiming functions:
+Reclaiming variables:
+Clearing address taken flags:
+Trivially needed variables:
+Removing variables:
+
+Final Symbol table:
+
+Adc_Sar_Ip_DoCalibration/34 (Adc_Sar_Ip_DoCalibration) @063ea540
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_GetConvResult/33 (Adc_Sar_Ip_GetConvResult) @04503ee0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_GetStatusFlags/32 (Adc_Sar_Ip_GetStatusFlags) @04503d20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_AbortChain/31 (Adc_Sar_Ip_AbortChain) @045039a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_DisableNotifications/30 (Adc_Sar_Ip_DisableNotifications) @045038c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_SetSampleTimes/29 (Adc_Sar_Ip_SetSampleTimes) @04503700
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_SetAveraging/28 (Adc_Sar_Ip_SetAveraging) @04503620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_StartConversion/27 (Adc_Sar_Ip_StartConversion) @04503460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_EnableNotifications/26 (Adc_Sar_Ip_EnableNotifications) @04503380
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_ClearStatusFlags/25 (Adc_Sar_Ip_ClearStatusFlags) @045032a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_SetConversionMode/24 (Adc_Sar_Ip_SetConversionMode) @045031c0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_ChainConfig/23 (Adc_Sar_Ip_ChainConfig) @045030e0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_axGroupStatus/22 (Adc_axGroupStatus) @062f3ab0
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+Adc_Sar_Ip_Deinit/21 (Adc_Sar_Ip_Deinit) @062eed20
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_Init/20 (Adc_Sar_Ip_Init) @062eeb60
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_Sar_Ip_GetConvData/19 (Adc_Sar_Ip_GetConvData) @062ee9a0
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_apxCfgPtr/18 (Adc_apxCfgPtr) @062f3048
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00/17 (SchM_Exit_Adc_ADC_EXCLUSIVE_AREA_00) @062ee620
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_axUnitStatus/16 (Adc_axUnitStatus) @062e7c60
+  Type: variable
+  Body removed by symtab_remove_unreachable_nodes
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Varpool flags:
+SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00/15 (SchM_Enter_Adc_ADC_EXCLUSIVE_AREA_00) @062ee460
+  Type: function
+  Visibility: external public
+  References: 
+  Referring: 
+  Availability: not_available
+  Function flags: optimize_size
+  Called by: 
+  Calls: 
+Adc_GetCoreID/14 (Adc_GetCoreID) @062ee000
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Calibrate/13 (Adc_Ipw_Calibrate) @062d6b60
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_CheckConversionValuesInRange/12 (Adc_Ipw_CheckConversionValuesInRange) @062d6620
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_ReadGroup/11 (Adc_Ipw_ReadGroup) @062d60e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:271146927 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_StopCurrentConversion/10 (Adc_Ipw_StopCurrentConversion) @062d6d20
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741824 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_StartNormalConversion/9 (Adc_Ipw_StartNormalConversion) @062d6a80
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:1073741823 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_DeInit/8 (Adc_Ipw_DeInit) @062d67e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_Init/7 (Adc_Ipw_Init) @062d6540
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:268435456 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_ClearValidBit/6 (Adc_Ipw_ClearValidBit) @062d62a0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:118111600 (estimated locally) optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_GetCmrRegister/1 (Adc_Ipw_GetCmrRegister) @0629da80
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:268435456 (estimated locally) nonfreeing_fn optimize_size
+  Called by: 
+  Calls: 
+Adc_Ipw_RemoveFromQueue/0 (Adc_Ipw_RemoveFromQueue) @0629d7e0
+  Type: function definition analyzed
+  Visibility: externally_visible asm_written public
+  References: 
+  Referring: 
+  Availability: available
+  Function flags: count:909950694 (estimated locally) optimize_size
+  Called by: 
+  Calls: 

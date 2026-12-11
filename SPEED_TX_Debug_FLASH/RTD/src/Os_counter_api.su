@@ -1,0 +1,2 @@
+../RTD/src/Os_counter_api.c:58:12:GetCounterValue	0	static
+../RTD/src/Os_counter_api.c:65:12:GetElapsedValue	0	static

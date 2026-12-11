@@ -1,0 +1,221 @@
+Power_Ip_PMC_PowerInit (const struct Power_Ip_PMC_ConfigType * ConfigPtr)
+{
+  uint32 ConfigValue;
+  uint32 LastMileRegValue;
+  uint32 LvscValue;
+  boolean TimeoutOccurred;
+  uint32 TimeoutTicks;
+  uint32 ElapsedTime;
+  uint32 StartTime;
+  struct PMC_Type * _1;
+  long unsigned int _2;
+  long unsigned int _3;
+  struct PMC_Type * _4;
+  long unsigned int _5;
+  long unsigned int _6;
+  long unsigned int _7;
+  struct PMC_Type * _8;
+  long unsigned int _9;
+  long unsigned int _10;
+  long unsigned int _11;
+  long unsigned int TimeoutTicks.0_12;
+  struct PMC_Type * _13;
+  long unsigned int _14;
+  _Bool _15;
+  _Bool _16;
+  struct PMC_Type * _17;
+  struct PMC_Type * _18;
+  struct PMC_Type * _19;
+  struct PMC_Type * _20;
+  struct PMC_Type * _21;
+  long unsigned int _22;
+  long unsigned int _23;
+  long unsigned int _24;
+  long unsigned int TimeoutTicks.1_25;
+  struct PMC_Type * _26;
+  long unsigned int _27;
+  _Bool _28;
+
+  <bb 2> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  TimeoutOccurred_33 = 0;
+  # DEBUG TimeoutOccurred => TimeoutOccurred_33
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = 1076789248B;
+  _2 ={v} _1->LVSC;
+  _3 = _2 & 2164195328;
+  if (_3 == 2164195328)
+    goto <bb 3>; [INV]
+  else
+    goto <bb 4>; [INV]
+
+  <bb 3> :
+  # DEBUG BEGIN_STMT
+  _4 = 1076789248B;
+  _4->LVSC ={v} 2214527039;
+
+  <bb 4> :
+  # DEBUG BEGIN_STMT
+  _5 = ConfigPtr_36(D)->ConfigRegister;
+  _6 = _5 & 1;
+  if (_6 != 0)
+    goto <bb 5>; [INV]
+  else
+    goto <bb 13>; [INV]
+
+  <bb 5> :
+  # DEBUG BEGIN_STMT
+  _7 = ConfigPtr_36(D)->ConfigRegister;
+  _8 = 1076789248B;
+  _9 = _7 & 4294967294;
+  _8->CONFIG ={v} _9;
+  # DEBUG BEGIN_STMT
+  _10 = ConfigPtr_36(D)->ConfigRegister;
+  _11 = _10 & 2;
+  if (_11 != 0)
+    goto <bb 6>; [INV]
+  else
+    goto <bb 12>; [INV]
+
+  <bb 6> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_StartTimeout (&StartTime, &ElapsedTime, &TimeoutTicks, 50000);
+
+  <bb 7> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  TimeoutTicks.0_12 = TimeoutTicks;
+  TimeoutOccurred_50 = Power_Ip_TimeoutExpired (&StartTime, &ElapsedTime, TimeoutTicks.0_12);
+  # DEBUG TimeoutOccurred => TimeoutOccurred_50
+  # DEBUG BEGIN_STMT
+  _13 = 1076789248B;
+  LvscValue_51 ={v} _13->LVSC;
+  # DEBUG LvscValue => LvscValue_51
+  # DEBUG BEGIN_STMT
+  _14 = LvscValue_51 & 8192;
+  if (_14 != 0)
+    goto <bb 8>; [INV]
+  else
+    goto <bb 9>; [INV]
+
+  <bb 8> :
+  _15 = ~TimeoutOccurred_50;
+  if (_15 != 0)
+    goto <bb 7>; [INV]
+  else
+    goto <bb 9>; [INV]
+
+  <bb 9> :
+  # DEBUG BEGIN_STMT
+  _16 = ~TimeoutOccurred_50;
+  if (_16 != 0)
+    goto <bb 10>; [INV]
+  else
+    goto <bb 11>; [INV]
+
+  <bb 10> :
+  # DEBUG BEGIN_STMT
+  _17 = 1076789248B;
+  ConfigValue_53 ={v} _17->CONFIG;
+  # DEBUG ConfigValue => ConfigValue_53
+  # DEBUG BEGIN_STMT
+  ConfigValue_54 = ConfigValue_53 & 4294967294;
+  # DEBUG ConfigValue => ConfigValue_54
+  # DEBUG BEGIN_STMT
+  ConfigValue_55 = ConfigValue_54 | 1;
+  # DEBUG ConfigValue => ConfigValue_55
+  # DEBUG BEGIN_STMT
+  _18 = 1076789248B;
+  _18->CONFIG ={v} ConfigValue_55;
+  goto <bb 19>; [INV]
+
+  <bb 11> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_ReportPowerErrors (0, 255);
+  goto <bb 19>; [INV]
+
+  <bb 12> :
+  # DEBUG BEGIN_STMT
+  _19 = 1076789248B;
+  ConfigValue_44 ={v} _19->CONFIG;
+  # DEBUG ConfigValue => ConfigValue_44
+  # DEBUG BEGIN_STMT
+  ConfigValue_45 = ConfigValue_44 & 4294967294;
+  # DEBUG ConfigValue => ConfigValue_45
+  # DEBUG BEGIN_STMT
+  ConfigValue_46 = ConfigValue_45 | 1;
+  # DEBUG ConfigValue => ConfigValue_46
+  # DEBUG BEGIN_STMT
+  _20 = 1076789248B;
+  _20->CONFIG ={v} ConfigValue_46;
+  goto <bb 19>; [INV]
+
+  <bb 13> :
+  # DEBUG BEGIN_STMT
+  _21 = 1076789248B;
+  _22 = ConfigPtr_36(D)->ConfigRegister;
+  _21->CONFIG ={v} _22;
+  # DEBUG BEGIN_STMT
+  _23 = ConfigPtr_36(D)->ConfigRegister;
+  _24 = _23 & 65536;
+  if (_24 != 0)
+    goto <bb 14>; [INV]
+  else
+    goto <bb 19>; [INV]
+
+  <bb 14> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_StartTimeout (&StartTime, &ElapsedTime, &TimeoutTicks, 50000);
+
+  <bb 15> :
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  TimeoutTicks.1_25 = TimeoutTicks;
+  TimeoutOccurred_40 = Power_Ip_TimeoutExpired (&StartTime, &ElapsedTime, TimeoutTicks.1_25);
+  # DEBUG TimeoutOccurred => TimeoutOccurred_40
+  # DEBUG BEGIN_STMT
+  _26 = 1076789248B;
+  _27 ={v} _26->CONFIG;
+  LastMileRegValue_41 = _27 & 131072;
+  # DEBUG LastMileRegValue => LastMileRegValue_41
+  # DEBUG BEGIN_STMT
+  if (LastMileRegValue_41 != 131072)
+    goto <bb 16>; [INV]
+  else
+    goto <bb 17>; [INV]
+
+  <bb 16> :
+  _28 = ~TimeoutOccurred_40;
+  if (_28 != 0)
+    goto <bb 15>; [INV]
+  else
+    goto <bb 17>; [INV]
+
+  <bb 17> :
+  # DEBUG BEGIN_STMT
+  if (TimeoutOccurred_40 != 0)
+    goto <bb 18>; [INV]
+  else
+    goto <bb 19>; [INV]
+
+  <bb 18> :
+  # DEBUG BEGIN_STMT
+  Power_Ip_ReportPowerErrors (0, 255);
+
+  <bb 19> :
+  # DEBUG BEGIN_STMT
+  StartTime ={v} {CLOBBER};
+  ElapsedTime ={v} {CLOBBER};
+  TimeoutTicks ={v} {CLOBBER};
+  return;
+
+}
+
+

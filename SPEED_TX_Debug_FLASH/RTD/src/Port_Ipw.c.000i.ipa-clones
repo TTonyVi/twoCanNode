@@ -1,0 +1,14 @@
+Callgraph clone;Port_Ipw_Init_UnusedPins;2;../RTD/src/Port_Ipw.c;387;20;Port_Ipw_Init;3;../RTD/src/Port_Ipw.c;452;6;inlining to
+Callgraph clone;Port_Ipw_GetIndexForInoutEntry;5;../RTD/src/Port_Ipw.c;678;15;Port_Ipw_SetInoutMode;6;../RTD/src/Port_Ipw.c;713;20;inlining to
+Callgraph clone;Port_Ipw_SetAltMode;10;../RTD/src/Port_Ipw.c;989;20;Port_Ipw_SetPinMode;11;../RTD/src/Port_Ipw.c;1045;16;inlining to
+Callgraph clone;Port_Ipw_SetOnlyInputMode;9;../RTD/src/Port_Ipw.c;938;20;Port_Ipw_SetPinMode;11;../RTD/src/Port_Ipw.c;1045;16;inlining to
+Callgraph clone;Port_Ipw_SetGpioMode;8;../RTD/src/Port_Ipw.c;861;20;Port_Ipw_SetPinMode;11;../RTD/src/Port_Ipw.c;1045;16;inlining to
+Callgraph clone;Port_Ipw_SetInputMode;7;../RTD/src/Port_Ipw.c;788;20;Port_Ipw_SetPinMode;11;../RTD/src/Port_Ipw.c;1045;16;inlining to
+Callgraph clone;Port_Ipw_SetInoutMode;6;../RTD/src/Port_Ipw.c;713;20;Port_Ipw_SetPinMode;11;../RTD/src/Port_Ipw.c;1045;16;inlining to
+Callgraph removal;Port_Ipw_Init_UnusedPins;2;../RTD/src/Port_Ipw.c;387;20
+Callgraph removal;Port_Ipw_SetInoutMode;6;../RTD/src/Port_Ipw.c;713;20
+Callgraph removal;Port_Ipw_GetIndexForInoutEntry;5;../RTD/src/Port_Ipw.c;678;15
+Callgraph removal;Port_Ipw_SetInputMode;7;../RTD/src/Port_Ipw.c;788;20
+Callgraph removal;Port_Ipw_SetGpioMode;8;../RTD/src/Port_Ipw.c;861;20
+Callgraph removal;Port_Ipw_SetOnlyInputMode;9;../RTD/src/Port_Ipw.c;938;20
+Callgraph removal;Port_Ipw_SetAltMode;10;../RTD/src/Port_Ipw.c;989;20

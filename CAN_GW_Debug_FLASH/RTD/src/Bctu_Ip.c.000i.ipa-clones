@@ -1,0 +1,30 @@
+Callgraph clone;Bctu_GetBitmask;26;../RTD/src/Bctu_Ip.c;1244;22;Bctu_CollectMcrMasks;25;../RTD/src/Bctu_Ip.c;1211;22;inlining to
+Callgraph clone;Bctu_CheckAndCallNotification;31;../RTD/src/Bctu_Ip.c;1405;20;Bctu_CheckAndCallNotification.part.0;78;../RTD/src/Bctu_Ip.c;1405;20;part
+Callgraph clone;Bctu_GetBitmask;26;../RTD/src/Bctu_Ip.c;1244;22;Bctu_Ip_ConfigTrigger;8;../RTD/src/Bctu_Ip.c;546;20;inlining to
+Callgraph clone;Bctu_Ip_ConfigTrigger;8;../RTD/src/Bctu_Ip.c;546;20;Bctu_Ip_ConfigTrigger.part.0;80;../RTD/src/Bctu_Ip.c;546;20;part
+Callgraph clone;Bctu_GetBitmask;26;../RTD/src/Bctu_Ip.c;1244;22;Bctu_Ip_SwTriggerConversion;16;../RTD/src/Bctu_Ip.c;850;6;inlining to
+Callgraph removal;Bctu_GetBitmask;26;../RTD/src/Bctu_Ip.c;1244;22
+Callgraph clone;Bctu_PrepareReconfigBlocking;28;../RTD/src/Bctu_Ip.c;1296;34;Bctu_PrepareReconfigBlocking.constprop.0;81;../RTD/src/Bctu_Ip.c;1296;34;constprop
+Callgraph clone;Bctu_PrepareReconfigNonBlocking;27;../RTD/src/Bctu_Ip.c;1257;34;Bctu_PrepareReconfigNonBlocking.constprop.0;82;../RTD/src/Bctu_Ip.c;1257;34;constprop
+Callgraph clone;Bctu_SetConvListElemWithTag;29;../RTD/src/Bctu_Ip.c;1343;20;Bctu_SetConvListElemWithTag.constprop.0;83;../RTD/src/Bctu_Ip.c;1343;20;constprop
+Callgraph clone;Bctu_SetConvListLastElement;30;../RTD/src/Bctu_Ip.c;1379;20;Bctu_SetConvListLastElement.constprop.0;84;../RTD/src/Bctu_Ip.c;1379;20;constprop
+Callgraph clone;Bctu_ConfigMultiAdcSubLists;15;../RTD/src/Bctu_Ip.c;819;20;Bctu_ConfigMultiAdcSubLists.isra.0;85;../RTD/src/Bctu_Ip.c;819;20;isra
+Callgraph clone;Bctu_PrepareReconfigBlocking.constprop.0;81;../RTD/src/Bctu_Ip.c;1296;34;Bctu_Ip_Deinit;3;../RTD/src/Bctu_Ip.c;278;20;inlining to
+Callgraph clone;Bctu_CollectMcrMasks;25;../RTD/src/Bctu_Ip.c;1211;22;Bctu_Ip_Init;2;../RTD/src/Bctu_Ip.c;219;6;inlining to
+Callgraph clone;Bctu_CheckAndCallFifoNotification;32;../RTD/src/Bctu_Ip.c;1430;20;Bctu_Ip_IRQHandler;33;../RTD/src/Bctu_Ip.c;1564;6;inlining to
+Callgraph clone;Bctu_ConfigMultiAdcSubLists.isra.0;85;../RTD/src/Bctu_Ip.c;819;20;Bctu_Ip_Init;2;../RTD/src/Bctu_Ip.c;219;6;inlining to
+Callgraph clone;Bctu_ConfigAndUpdateFifoNotification;34;../RTD/src/Bctu_Ip.c;1616;20;Bctu_Ip_Init;2;../RTD/src/Bctu_Ip.c;219;6;inlining to
+Callgraph clone;Bctu_CheckAndCallNotification.part.0;78;../RTD/src/Bctu_Ip.c;1405;20;Bctu_CheckAndCallNotification;31;../RTD/src/Bctu_Ip.c;1405;20;inlining to
+Callgraph clone;Bctu_Ip_ConfigTrigger.part.0;80;../RTD/src/Bctu_Ip.c;546;20;Bctu_Ip_ConfigTrigger;8;../RTD/src/Bctu_Ip.c;546;20;inlining to
+Callgraph removal;Bctu_SetConvListLastElement;30;../RTD/src/Bctu_Ip.c;1379;20
+Callgraph removal;Bctu_SetConvListElemWithTag;29;../RTD/src/Bctu_Ip.c;1343;20
+Callgraph removal;Bctu_PrepareReconfigBlocking;28;../RTD/src/Bctu_Ip.c;1296;34
+Callgraph removal;Bctu_PrepareReconfigNonBlocking;27;../RTD/src/Bctu_Ip.c;1257;34
+Callgraph removal;Bctu_ConfigMultiAdcSubLists;15;../RTD/src/Bctu_Ip.c;819;20
+Callgraph removal;Bctu_CheckAndCallNotification.part.0;78;../RTD/src/Bctu_Ip.c;1405;20
+Callgraph removal;Bctu_Ip_ConfigTrigger.part.0;80;../RTD/src/Bctu_Ip.c;546;20
+Callgraph removal;Bctu_CollectMcrMasks;25;../RTD/src/Bctu_Ip.c;1211;22
+Callgraph removal;Bctu_ConfigMultiAdcSubLists.isra.0;85;../RTD/src/Bctu_Ip.c;819;20
+Callgraph removal;Bctu_ConfigAndUpdateFifoNotification;34;../RTD/src/Bctu_Ip.c;1616;20
+Callgraph removal;Bctu_PrepareReconfigBlocking.constprop.0;81;../RTD/src/Bctu_Ip.c;1296;34
+Callgraph removal;Bctu_CheckAndCallFifoNotification;32;../RTD/src/Bctu_Ip.c;1430;20

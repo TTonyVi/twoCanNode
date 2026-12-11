@@ -1,0 +1,188 @@
+;; 1 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1
+
+Symbols to be put in SSA form
+{ D.9233 }
+Incremental SSA update started at block: 0
+Number of blocks in CFG: 10
+Number of blocks to update: 9 ( 90%)
+
+
+Platform_Ipw_InitIntCtrl.isra (const struct IntCtrl_Ip_CtrlConfigType * pIntCtrlCtrlConfig)
+{
+  Std_ReturnType D.9236;
+  uint32 irqIdx;
+  const struct IntCtrl_Ip_IrqConfigType * _2;
+  long unsigned int _4;
+  const struct IntCtrl_Ip_IrqConfigType * _5;
+  <unnamed type> _6;
+  const struct IntCtrl_Ip_IrqConfigType * _7;
+  const struct IntCtrl_Ip_IrqConfigType * _8;
+  <unnamed type> _9;
+  unsigned char _10;
+  const struct IntCtrl_Ip_IrqConfigType * _11;
+  const struct IntCtrl_Ip_IrqConfigType * _12;
+  _Bool _13;
+  <unnamed type> _14;
+  <unnamed type> _15;
+  long unsigned int _17;
+
+  <bb 9> [local count: 118111600]:
+
+  <bb 2> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG irqIdx => 0
+  goto <bb 7>; [100.00%]
+
+  <bb 3> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  _2 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _4 = irqIdx_3 * 8;
+  _5 = _2 + _4;
+  _6 = _5->eIrqNumber;
+  IntCtrl_Ip_ClearPending (_6);
+  # DEBUG BEGIN_STMT
+  _7 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _8 = _7 + _4;
+  _9 = _8->eIrqNumber;
+  _10 = _8->u8IrqPriority;
+  IntCtrl_Ip_SetPriority (_9, _10);
+  # DEBUG BEGIN_STMT
+  _11 = pIntCtrlCtrlConfig_1(D)->aIrqConfig;
+  _12 = _11 + _4;
+  _13 = _12->bIrqEnabled;
+  if (_13 != 0)
+    goto <bb 4>; [50.00%]
+  else
+    goto <bb 5>; [50.00%]
+
+  <bb 4> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _14 = _12->eIrqNumber;
+  IntCtrl_Ip_EnableIrq (_14);
+  goto <bb 6>; [100.00%]
+
+  <bb 5> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _15 = _12->eIrqNumber;
+  IntCtrl_Ip_DisableIrq (_15);
+
+  <bb 6> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  irqIdx_16 = irqIdx_3 + 1;
+  # DEBUG irqIdx => irqIdx_16
+
+  <bb 7> [local count: 1073741824]:
+  # irqIdx_3 = PHI <0(2), irqIdx_16(6)>
+  # DEBUG irqIdx => irqIdx_3
+  # DEBUG BEGIN_STMT
+  _17 = pIntCtrlCtrlConfig_1(D)->u32ConfigIrqCount;
+  if (irqIdx_3 < _17)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 8>; [11.00%]
+
+  <bb 8> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Platform_Ipw_InitNonCore (const struct Platform_Ipw_NonCoreConfigType * pConfig)
+{
+  uint32 irqIdx;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _1;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _2;
+  long unsigned int _3;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _4;
+  <unnamed type> _5;
+  unsigned char _6;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _7;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _8;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _9;
+  <unnamed type> _10;
+  void (*<T51f>) (void) _11;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _12;
+  long unsigned int _13;
+
+  <bb 2> [local count: 168730857]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_18(D)->pIntRouteConfig;
+  if (_1 != 0B)
+    goto <bb 6>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 6> [local count: 118111600]:
+  goto <bb 4>; [100.00%]
+
+  <bb 3> [local count: 955630226]:
+  # DEBUG BEGIN_STMT
+  _2 = _12->aIrqConfig;
+  _3 = irqIdx_14 * 12;
+  _4 = _2 + _3;
+  _5 = _4->eIrqNumber;
+  _6 = _4->u8TargetCores;
+  IntCtrl_Ip_SetTargetCores (_5, _6);
+  # DEBUG BEGIN_STMT
+  _7 = pConfig_18(D)->pIntRouteConfig;
+  _8 = _7->aIrqConfig;
+  _9 = _8 + _3;
+  _10 = _9->eIrqNumber;
+  _11 = _9->pfHandler;
+  IntCtrl_Ip_InstallHandler (_10, _11, 0B);
+  # DEBUG BEGIN_STMT
+  irqIdx_21 = irqIdx_14 + 1;
+  # DEBUG irqIdx => irqIdx_21
+
+  <bb 4> [local count: 1073741824]:
+  # irqIdx_14 = PHI <irqIdx_21(3), 0(6)>
+  # DEBUG irqIdx => irqIdx_14
+  # DEBUG BEGIN_STMT
+  _12 = pConfig_18(D)->pIntRouteConfig;
+  _13 = _12->u32ConfigIrqCount;
+  if (_13 > irqIdx_14)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 5>; [11.00%]
+
+  <bb 5> [local count: 168730857]:
+  return;
+
+}
+
+
+Platform_Ipw_Init (const struct Platform_Ipw_ConfigType * pConfig)
+{
+  const struct IntCtrl_Ip_CtrlConfigType * _1;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ret => 0
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_4(D)->pIntCtrlConfig;
+  if (_1 != 0B)
+    goto <bb 3>; [53.47%]
+  else
+    goto <bb 4>; [46.53%]
+
+  <bb 3> [local count: 574129753]:
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_InitIntCtrl (_1);
+  # DEBUG ret => NULL
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+

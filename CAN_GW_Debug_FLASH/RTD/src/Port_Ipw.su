@@ -1,0 +1,6 @@
+../RTD/src/Port_Ipw.c:452:6:Port_Ipw_Init	24	static
+../RTD/src/Port_Ipw.c:566:16:Port_Ipw_SetPinDirection	16	static
+../RTD/src/Port_Ipw.c:1189:6:Port_Ipw_SetGpioDirChangeability	24	static
+../RTD/src/Port_Ipw.c:1240:6:Port_Ipw_SetGpioPadOutput	8	static
+../RTD/src/Port_Ipw.c:1045:16:Port_Ipw_SetPinMode	40	static
+../RTD/src/Port_Ipw.c:1286:6:Port_Ipw_RefreshPortDirection	40	static

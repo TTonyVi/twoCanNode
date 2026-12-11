@@ -1,0 +1,14 @@
+Callgraph clone;Power_Ip_MC_ME_TriggerPartitionUpdate;3;../RTD/src/Power_Ip_MC_ME.c;266;20;Power_Ip_MC_ME_TriggerPartitionUpdate.constprop.0;16;../RTD/src/Power_Ip_MC_ME.c;266;20;constprop
+Callgraph clone;Power_Ip_MC_ME_TriggerModeUpdate;2;../RTD/src/Power_Ip_MC_ME.c;248;20;Power_Ip_MC_ME_SocTriggerResetEvent;12;../RTD/src/Power_Ip_MC_ME.c;644;6;inlining to
+Callgraph clone;Power_Ip_MC_ME_TriggerCofbUpdate;4;../RTD/src/Power_Ip_MC_ME.c;287;20;Power_Ip_MC_ME_ConfigureCOFB;7;../RTD/src/Power_Ip_MC_ME.c;382;13;inlining to
+Callgraph clone;Power_Ip_MC_ME_TriggerPartitionUpdate.constprop.0;16;../RTD/src/Power_Ip_MC_ME.c;266;20;Power_Ip_MC_ME_ConfigurePartitionClock;6;../RTD/src/Power_Ip_MC_ME.c;329;13;inlining to
+Callgraph clone;Power_Ip_MC_ME_TriggerCoreUpdate;5;../RTD/src/Power_Ip_MC_ME.c;308;20;Power_Ip_MC_ME_ConfigureCore;8;../RTD/src/Power_Ip_MC_ME.c;438;13;inlining to
+Callgraph clone;Power_Ip_MC_ME_ConfigureCOFB;7;../RTD/src/Power_Ip_MC_ME.c;382;13;Power_Ip_MC_ME_ConfigCoreCOFBClock;9;../RTD/src/Power_Ip_MC_ME.c;535;6;inlining to
+Callgraph clone;Power_Ip_MC_ME_ConfigureCore;8;../RTD/src/Power_Ip_MC_ME.c;438;13;Power_Ip_MC_ME_ConfigCoreCOFBClock;9;../RTD/src/Power_Ip_MC_ME.c;535;6;inlining to
+Callgraph removal;Power_Ip_MC_ME_TriggerPartitionUpdate;3;../RTD/src/Power_Ip_MC_ME.c;266;20
+Callgraph removal;Power_Ip_MC_ME_TriggerPartitionUpdate.constprop.0;16;../RTD/src/Power_Ip_MC_ME.c;266;20
+Callgraph removal;Power_Ip_MC_ME_ConfigureCOFB;7;../RTD/src/Power_Ip_MC_ME.c;382;13
+Callgraph removal;Power_Ip_MC_ME_TriggerCofbUpdate;4;../RTD/src/Power_Ip_MC_ME.c;287;20
+Callgraph removal;Power_Ip_MC_ME_ConfigureCore;8;../RTD/src/Power_Ip_MC_ME.c;438;13
+Callgraph removal;Power_Ip_MC_ME_TriggerCoreUpdate;5;../RTD/src/Power_Ip_MC_ME.c;308;20
+Callgraph removal;Power_Ip_MC_ME_TriggerModeUpdate;2;../RTD/src/Power_Ip_MC_ME.c;248;20

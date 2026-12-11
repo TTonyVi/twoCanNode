@@ -1,0 +1,7 @@
+../RTD/src/Power_Ip.c:374:6:Power_Ip_SetMode	16	static
+../RTD/src/Power_Ip.c:526:20:Power_Ip_GetResetReason	0	static
+../RTD/src/Power_Ip.c:582:23:Power_Ip_GetResetRawValue	0	static
+../RTD/src/Power_Ip.c:602:6:Power_Ip_Init	8	static
+../RTD/src/Power_Ip.c:638:6:Power_Ip_InstallNotificationsCallback	0	static
+../RTD/src/Power_Ip.c:655:6:Power_Ip_EnableSleepOnExit	0	static
+../RTD/src/Power_Ip.c:668:6:Power_Ip_DisableSleepOnExit	0	static

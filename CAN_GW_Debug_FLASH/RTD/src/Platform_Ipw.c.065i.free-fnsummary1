@@ -1,0 +1,171 @@
+Platform_Ipw_InitNonCore (const struct Platform_Ipw_NonCoreConfigType * pConfig)
+{
+  uint32 irqIdx;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _1;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _2;
+  long unsigned int _3;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _4;
+  <unnamed type> _5;
+  unsigned char _6;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _7;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _8;
+  const struct IntCtrl_Ip_IrqRouteConfigType * _9;
+  <unnamed type> _10;
+  void (*<T51f>) (void) _11;
+  const struct IntCtrl_Ip_GlobalRouteConfigType * _12;
+  long unsigned int _13;
+
+  <bb 2> [local count: 168730857]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_18(D)->pIntRouteConfig;
+  if (_1 != 0B)
+    goto <bb 6>; [70.00%]
+  else
+    goto <bb 5>; [30.00%]
+
+  <bb 6> [local count: 118111600]:
+  goto <bb 4>; [100.00%]
+
+  <bb 3> [local count: 955630226]:
+  # DEBUG BEGIN_STMT
+  _2 = _12->aIrqConfig;
+  _3 = irqIdx_14 * 12;
+  _4 = _2 + _3;
+  _5 = _4->eIrqNumber;
+  _6 = _4->u8TargetCores;
+  IntCtrl_Ip_SetTargetCores (_5, _6);
+  # DEBUG BEGIN_STMT
+  _7 = pConfig_18(D)->pIntRouteConfig;
+  _8 = _7->aIrqConfig;
+  _9 = _8 + _3;
+  _10 = _9->eIrqNumber;
+  _11 = _9->pfHandler;
+  IntCtrl_Ip_InstallHandler (_10, _11, 0B);
+  # DEBUG BEGIN_STMT
+  irqIdx_21 = irqIdx_14 + 1;
+  # DEBUG irqIdx => irqIdx_21
+
+  <bb 4> [local count: 1073741824]:
+  # irqIdx_14 = PHI <irqIdx_21(3), 0(6)>
+  # DEBUG irqIdx => irqIdx_14
+  # DEBUG BEGIN_STMT
+  _12 = pConfig_18(D)->pIntRouteConfig;
+  _13 = _12->u32ConfigIrqCount;
+  if (_13 > irqIdx_14)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 5>; [11.00%]
+
+  <bb 5> [local count: 168730857]:
+  return;
+
+}
+
+
+Platform_Ipw_Init (const struct Platform_Ipw_ConfigType * pConfig)
+{
+  const struct IntCtrl_Ip_CtrlConfigType * _1;
+
+  <bb 2> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG ret => 0
+  # DEBUG BEGIN_STMT
+  _1 = pConfig_4(D)->pIntCtrlConfig;
+  if (_1 != 0B)
+    goto <bb 3>; [53.47%]
+  else
+    goto <bb 4>; [46.53%]
+
+  <bb 3> [local count: 574129753]:
+  # DEBUG BEGIN_STMT
+  Platform_Ipw_InitIntCtrl (_1);
+  # DEBUG ret => NULL
+
+  <bb 4> [local count: 1073741824]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  return;
+
+}
+
+
+Platform_Ipw_InitIntCtrl (const struct IntCtrl_Ip_CtrlConfigType * pIntCtrlCtrlConfig)
+{
+  uint32 irqIdx;
+  const struct IntCtrl_Ip_IrqConfigType * _1;
+  long unsigned int _2;
+  const struct IntCtrl_Ip_IrqConfigType * _3;
+  <unnamed type> _4;
+  const struct IntCtrl_Ip_IrqConfigType * _5;
+  const struct IntCtrl_Ip_IrqConfigType * _6;
+  <unnamed type> _7;
+  unsigned char _8;
+  const struct IntCtrl_Ip_IrqConfigType * _9;
+  const struct IntCtrl_Ip_IrqConfigType * _10;
+  _Bool _11;
+  <unnamed type> _12;
+  <unnamed type> _13;
+  long unsigned int _14;
+
+  <bb 2> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  # DEBUG BEGIN_STMT
+  # DEBUG irqIdx => 0
+  goto <bb 7>; [100.00%]
+
+  <bb 3> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  _1 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _2 = irqIdx_15 * 8;
+  _3 = _1 + _2;
+  _4 = _3->eIrqNumber;
+  IntCtrl_Ip_ClearPending (_4);
+  # DEBUG BEGIN_STMT
+  _5 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _6 = _5 + _2;
+  _7 = _6->eIrqNumber;
+  _8 = _6->u8IrqPriority;
+  IntCtrl_Ip_SetPriority (_7, _8);
+  # DEBUG BEGIN_STMT
+  _9 = pIntCtrlCtrlConfig_19(D)->aIrqConfig;
+  _10 = _9 + _2;
+  _11 = _10->bIrqEnabled;
+  if (_11 != 0)
+    goto <bb 4>; [50.00%]
+  else
+    goto <bb 5>; [50.00%]
+
+  <bb 4> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _12 = _10->eIrqNumber;
+  IntCtrl_Ip_EnableIrq (_12);
+  goto <bb 6>; [100.00%]
+
+  <bb 5> [local count: 477815112]:
+  # DEBUG BEGIN_STMT
+  _13 = _10->eIrqNumber;
+  IntCtrl_Ip_DisableIrq (_13);
+
+  <bb 6> [local count: 955630225]:
+  # DEBUG BEGIN_STMT
+  irqIdx_24 = irqIdx_15 + 1;
+  # DEBUG irqIdx => irqIdx_24
+
+  <bb 7> [local count: 1073741824]:
+  # irqIdx_15 = PHI <0(2), irqIdx_24(6)>
+  # DEBUG irqIdx => irqIdx_15
+  # DEBUG BEGIN_STMT
+  _14 = pIntCtrlCtrlConfig_19(D)->u32ConfigIrqCount;
+  if (_14 > irqIdx_15)
+    goto <bb 3>; [89.00%]
+  else
+    goto <bb 8>; [11.00%]
+
+  <bb 8> [local count: 118111600]:
+  # DEBUG BEGIN_STMT
+  return 0;
+
+}
+
+
