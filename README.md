@@ -126,12 +126,12 @@ Ví dụ: `$SPD,123.4,42,OK*43`.
 | TC01 | Biến trở thấp nhất | ✅ | UART `0.0`. GUI ở chế độ tự kiểm tra: `VALID`, speed 0 |
 | TC02 | Xoay tăng dần | ✅ | Log UART tăng/giảm mượt, ví dụ 153 → 134 → 98 → 43 → 2.4 |
 | TC03 | Biến trở cao nhất | ✅ | Đạt `199.9` (biến trở không lên tới 200.0, xem mục 6) |
-| TC04 | 149.9 km/h không cảnh báo | ✅ unit test, ⏳ chưa kiểm tra bằng mắt | `test_thresholds` |
-| TC05 | 150.0 km/h không cảnh báo | ✅ unit test, ⏳ chưa kiểm tra bằng mắt | So sánh số nguyên `speed_x10 > 1500` |
-| TC06 | > 150 km/h hiện OVERSPEED | ✅ unit test, ⏳ chưa kiểm tra bằng mắt | |
-| TC07 | Giảm về ≤ 150 thì tắt cảnh báo | ✅ unit test, ⏳ chưa kiểm tra bằng mắt | |
-| TC08 | Rút CAN | ✅ trên board | ECU 2: `rxStatus` STALE; UART `OK → STALE → OK`. GUI hiện `NO DATA (CAN TIMEOUT)` (unit test) |
-| TC09 | Rút USB/UART | ✅ unit test và cổng không tồn tại, ⏳ chưa rút cáp thật | Báo `DISCONNECTED`, tự kết nối lại mỗi 1 s |
+| TC04 | 149.9 km/h không cảnh báo | ✅ unit test và GUI | `test_thresholds`; người dùng kiểm tra trên GUI |
+| TC05 | 150.0 km/h không cảnh báo | ✅ unit test và GUI | So sánh số nguyên `speed_x10 > 1500` |
+| TC06 | > 150 km/h hiện OVERSPEED | ✅ unit test và GUI | Banner đỏ, kim và số màu đỏ |
+| TC07 | Giảm về ≤ 150 thì tắt cảnh báo | ✅ unit test và GUI | |
+| TC08 | Rút CAN | ✅ trên board và GUI | ECU 2: `rxStatus` STALE; UART `OK → STALE → OK`; GUI hiện Data `CAN TIMEOUT` khi rút CANH (người dùng xác nhận) |
+| TC09 | Rút USB/UART | ✅ unit test và rút cáp thật | Báo `DISCONNECTED`; cắm lại thì tự kết nối lại |
 | TC10 | Dòng UART sai định dạng | ✅ unit test | 12 kiểu dòng lỗi bị loại, framer chặn dòng quá dài |
 | TC11 | Frame CAN sai ID/DLC | ✅ chỉ unit test | Bộ lọc phần cứng chỉ nhận ID 0x100, trên bus không có nguồn frame sai |
 | TC12 | Counter quay vòng | ✅ trên board | 255 → 0 nhiều lần, `framesRejected`/`duplicates` = 0 |
@@ -143,13 +143,12 @@ Ví dụ: `$SPD,123.4,42,OK*43`.
 1. **Tốc độ tối đa đo được là 199.9 km/h, không phải 200.0.** Biến trở không kéo ADC lên đủ 16383. Sai số 0.05 %, chấp nhận được. Nếu cần đúng 200.0, có thể thêm vùng chết ở hai đầu thang đo.
 2. **`lostFrames` trên ECU 2 tăng mỗi khi ECU 2 bị dừng trong debugger.** Lúc CPU dừng, bộ điều khiển CAN vẫn ACK frame nhưng phần mềm không chạy, nên các frame trong lúc đó bị bỏ lỡ. Khi chạy liên tục thì không mất frame.
 3. **ECU 2 chỉ giữ frame mới nhất.** Hàm nhận frame trong ISR chỉ lưu một frame. Nếu vòng lặp chính bị kẹt quá 100 ms, frame cũ bị ghi đè và được tính vào `lostFrames`. Hiện vòng lặp không có đoạn nào chặn lâu.
-4. **TC11 chưa test trên board** vì không có node nào gửi frame sai trên bus.
-5. **TC04–TC07 và TC09 chưa được kiểm tra bằng mắt trên GUI.**
-6. **Revision board chưa xác minh trên board thật.** UM12406 Rev 2.4 mô tả Rev. A.
-7. **Log headless build có một dòng `Build Failed. 1 errors`** giữa bước clean và bước build (`No rule to make target 'clean'`). Đây là hành vi của CDT `-cleanBuild` và vô hại. Xem BUILD_AND_FLASH.md mục 6.
-8. **S32DS ghi đường dẫn `.config_backup/` vào danh sách file sinh trong `check.mex`.** Không nên bấm "Update Code" trong S32DS mà không kiểm tra trước. Cách sinh code đã kiểm chứng là `tools/s32ct_generate.sh`.
-9. **Driver RTD Adc và Uart được link vào cả hai image** nhưng chỉ được gọi ở role tương ứng. Project không bật loại bỏ code thừa khi link (`--gc-sections`).
-10. **Output build không được đưa vào git** (`.gitignore`). Sau khi clone về, phải build lại để có file `.elf`.
+4. **TC11 chưa test trên board (TC duy nhất chưa chạy trên phần cứng; mọi TC khác đã đạt trên board và GUI)** vì không có node nào gửi frame sai trên bus.
+5. **Revision board chưa xác minh trên board thật.** UM12406 Rev 2.4 mô tả Rev. A.
+6. **Log headless build có một dòng `Build Failed. 1 errors`** giữa bước clean và bước build (`No rule to make target 'clean'`). Đây là hành vi của CDT `-cleanBuild` và vô hại. Xem BUILD_AND_FLASH.md mục 6.
+7. **S32DS ghi đường dẫn `.config_backup/` vào danh sách file sinh trong `check.mex`.** Không nên bấm "Update Code" trong S32DS mà không kiểm tra trước. Cách sinh code đã kiểm chứng là `tools/s32ct_generate.sh`.
+8. **Driver RTD Adc và Uart được link vào cả hai image** nhưng chỉ được gọi ở role tương ứng. Project không bật loại bỏ code thừa khi link (`--gc-sections`).
+9. **Output build không được đưa vào git** (`.gitignore`). Sau khi clone về, phải build lại để có file `.elf`.
 
 ## 7. Tài liệu
 

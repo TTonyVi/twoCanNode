@@ -31,7 +31,8 @@
 - **Added** Makefile targets `gui-test`, `gui PORT=...`; `PYTHON` skips the Windows Store alias.
 - Result: 9/9 Python unit tests (incl. TC04–TC07 thresholds, TC09/TC10). Smoke run against ECU 2 (COM8):
   CONNECTED, VALID, 59 lines in ~6 s, 0 bad. Missing port: DISCONNECTED with reason, no crash.
-  Visual test by the user pending.
+  Visual test by the user: TC04–TC07 (overspeed banner at > 150.0 only), TC08 (`CAN TIMEOUT` on CANH
+  unplugged), TC09 (USB unplugged → `DISCONNECTED`, auto-reconnect) all passed.
 
 ## 2026-12-11 — Phase 4: UART gateway (ECU 2)
 
